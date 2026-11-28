@@ -439,7 +439,8 @@
     "notes": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
     "stars_at_add": 36541,
     "stars_per_day_at_add": 114.2,
-    "created_at": "2025-07-08"
+    "created_at": "2025-07-08",
+    "status": "stalled"
   },
   {
     "owner": "wshobson",
@@ -874,7 +875,8 @@
     "notes": "💻 vibe coding 2026 | Your first modern Coding course beginners to master step by step.",
     "stars_at_add": 16941,
     "stars_per_day_at_add": 100.8,
-    "created_at": "2025-12-28"
+    "created_at": "2025-12-28",
+    "status": "stalled"
   },
   {
     "owner": "jundot",
@@ -1886,8 +1888,7 @@
     "notes": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
     "stars_at_add": 26474,
     "stars_per_day_at_add": 1103.1,
-    "created_at": "2026-09-24",
-    "status": "spike"
+    "created_at": "2026-09-24"
   },
   {
     "owner": "trailhq",

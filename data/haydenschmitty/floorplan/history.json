@@ -108,5 +108,27 @@
       "openai",
       "vibe-coding"
     ]
+  },
+  {
+    "date": "2026-11-28",
+    "stars": 7083,
+    "forks": 655,
+    "watchers": 22,
+    "open_issues": 97,
+    "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
+    "topics": [
+      "ai-coding",
+      "architecture-diagram",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "codebase-visualization",
+      "codex",
+      "codex-plugin",
+      "developer-tools",
+      "onboarding",
+      "openai",
+      "vibe-coding"
+    ]
   }
 ]

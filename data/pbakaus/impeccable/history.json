@@ -276,5 +276,20 @@
       "design",
       "slop"
     ]
+  },
+  {
+    "date": "2026-11-28",
+    "stars": 118337,
+    "forks": 7083,
+    "watchers": 223,
+    "open_issues": 78,
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "anti-slop",
+      "design",
+      "slop"
+    ]
   }
 ]
