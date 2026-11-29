@@ -1299,5 +1299,20 @@
       "mimo",
       "mimo-code"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "stars": 13800,
+    "forks": 1477,
+    "watchers": 76,
+    "open_issues": 1209,
+    "description": "MiMo Code: Where Models and Agents Co-Evolve",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "cli",
+      "mimo",
+      "mimo-code"
+    ]
   }
 ]

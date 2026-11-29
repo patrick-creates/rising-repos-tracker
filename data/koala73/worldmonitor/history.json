@@ -1723,5 +1723,28 @@
       "palantir",
       "situation"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "stars": 91314,
+    "forks": 14200,
+    "watchers": 515,
+    "open_issues": 326,
+    "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+    "topics": [
+      "agent",
+      "ai",
+      "dashboard",
+      "gemini-cli-extension",
+      "geopolitics",
+      "mcp",
+      "mcp-server",
+      "monitoring",
+      "news",
+      "opensource",
+      "osint",
+      "palantir",
+      "situation"
+    ]
   }
 ]

@@ -624,5 +624,35 @@
       "touhou",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "stars": 482875,
+    "forks": 117174,
+    "watchers": 1808,
+    "open_issues": 1122,
+    "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "android",
+      "claude-code",
+      "cli",
+      "cpp",
+      "dsh-plugin",
+      "html",
+      "java",
+      "javascript",
+      "linux",
+      "mcp",
+      "nodejs",
+      "python",
+      "rea",
+      "react",
+      "rust",
+      "security",
+      "touhou",
+      "typescript"
+    ]
   }
 ]

@@ -1733,5 +1733,34 @@
       "wifi",
       "wifi-security"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "stars": 105476,
+    "forks": 13690,
+    "watchers": 911,
+    "open_issues": 663,
+    "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+    "topics": [
+      "claude",
+      "claude-code",
+      "esp32",
+      "firmware",
+      "home-assistant",
+      "home-automation",
+      "iot",
+      "mcp",
+      "monitoring",
+      "networking",
+      "pose-estimation",
+      "react",
+      "rf",
+      "self-learning",
+      "spatial-intelligence",
+      "typescript",
+      "webassembly",
+      "wifi",
+      "wifi-security"
+    ]
   }
 ]

@@ -1741,5 +1741,26 @@
       "openai",
       "python"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "stars": 188218,
+    "forks": 45820,
+    "watchers": 1520,
+    "open_issues": 795,
+    "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+    "topics": [
+      "agentic-ai",
+      "agents",
+      "ai",
+      "artificial-intelligence",
+      "autonomous-agents",
+      "claude",
+      "gpt",
+      "llama-api",
+      "llm",
+      "openai",
+      "python"
+    ]
   }
 ]
