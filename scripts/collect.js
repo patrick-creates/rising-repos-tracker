@@ -163,6 +163,8 @@ async function main() {
     errors.forEach((e) => console.log(`   - ${e.repo}: ${e.error}`));
   }
   console.log(`\n✓ Successfully updated ${repos.length - errors.length}/${repos.length} repos`);
+  // Every repo failing means a bad token or no network: fail loudly so cron/Actions shows it
+  if (repos.length && errors.length === repos.length) process.exit(1);
 }
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
