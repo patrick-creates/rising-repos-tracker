@@ -2150,5 +2150,122 @@
     "stars_at_add": 6303,
     "stars_per_day_at_add": 33.9,
     "created_at": "2026-05-21"
+  },
+  {
+    "owner": "erkamyaman",
+    "repo": "rust-anything",
+    "added": "2026-11-30",
+    "notes": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+    "stars_at_add": 11920,
+    "stars_per_day_at_add": 851.4,
+    "created_at": "2026-11-16"
+  },
+  {
+    "owner": "BaaRai",
+    "repo": "ARTEX",
+    "added": "2026-11-30",
+    "notes": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "stars_at_add": 26578,
+    "stars_per_day_at_add": 511.1,
+    "created_at": "2026-10-08"
+  },
+  {
+    "owner": "google",
+    "repo": "elephant-goldfish-model",
+    "added": "2026-11-30",
+    "notes": "Open-source plugin for designing and reviewing software with agents",
+    "stars_at_add": 24165,
+    "stars_per_day_at_add": 313.8,
+    "created_at": "2026-09-13"
+  },
+  {
+    "owner": "vercel-labs",
+    "repo": "ui",
+    "added": "2026-11-30",
+    "notes": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+    "stars_at_add": 8106,
+    "stars_per_day_at_add": 238.4,
+    "created_at": "2026-10-26"
+  },
+  {
+    "owner": "elementalsouls",
+    "repo": "Claude-BugHunter",
+    "added": "2026-11-30",
+    "notes": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "stars_at_add": 29685,
+    "stars_per_day_at_add": 142,
+    "created_at": "2026-05-05"
+  },
+  {
+    "owner": "n8n-io",
+    "repo": "nod",
+    "added": "2026-11-30",
+    "notes": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+    "stars_at_add": 5526,
+    "stars_per_day_at_add": 83.7,
+    "created_at": "2026-09-25"
+  },
+  {
+    "owner": "pixel-agents-hq",
+    "repo": "pixel-agents",
+    "added": "2026-11-30",
+    "notes": "A playful way to manage your AI workforce",
+    "stars_at_add": 10469,
+    "stars_per_day_at_add": 35.6,
+    "created_at": "2026-02-08"
+  },
+  {
+    "owner": "open-multi-agent",
+    "repo": "open-multi-agent",
+    "added": "2026-11-30",
+    "notes": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
+    "stars_at_add": 7088,
+    "stars_per_day_at_add": 29.2,
+    "created_at": "2026-03-31"
+  },
+  {
+    "owner": "wuyoscar",
+    "repo": "GPT-Image2-Skill",
+    "added": "2026-11-30",
+    "notes": "GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing",
+    "stars_at_add": 6229,
+    "stars_per_day_at_add": 28.1,
+    "created_at": "2026-04-22"
+  },
+  {
+    "owner": "BlockRunAI",
+    "repo": "ClawRouter",
+    "added": "2026-11-30",
+    "notes": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
+    "stars_at_add": 6672,
+    "stars_per_day_at_add": 22.3,
+    "created_at": "2026-02-03"
+  },
+  {
+    "owner": "heilcheng",
+    "repo": "awesome-agent-skills",
+    "added": "2026-11-30",
+    "notes": "Tutorials, Guides and Agent Skills Directories",
+    "stars_at_add": 6446,
+    "stars_per_day_at_add": 19.2,
+    "created_at": "2025-12-29"
+  },
+  {
+    "owner": "CookSleep",
+    "repo": "gpt_image_playground",
+    "added": "2026-11-30",
+    "notes": "支持 GPT Image、Gemini（Nano Banana）、Grok 和 Seedream 5.5 的图片生成与编辑工具",
+    "stars_at_add": 4163,
+    "stars_per_day_at_add": 18.9,
+    "created_at": "2026-04-23"
+  },
+  {
+    "owner": "heartleo",
+    "repo": "zlib",
+    "added": "2026-11-30",
+    "notes": "A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.",
+    "stars_at_add": 4285,
+    "stars_per_day_at_add": 18.3,
+    "created_at": "2026-04-10"
   }
 ]
