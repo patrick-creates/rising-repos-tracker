@@ -1,0 +1,28 @@
+[
+  {
+    "date": "2026-11-30",
+    "stars": 6446,
+    "forks": 892,
+    "watchers": 35,
+    "open_issues": 349,
+    "description": "Tutorials, Guides and Agent Skills Directories",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-development",
+      "anthropic",
+      "automation",
+      "awesome",
+      "awesome-list",
+      "claude",
+      "codex",
+      "github-copilot",
+      "llm",
+      "mcp",
+      "openai",
+      "productivity",
+      "skill-md",
+      "vscode"
+    ]
+  }
+]

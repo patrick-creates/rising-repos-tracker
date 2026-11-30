@@ -1426,5 +1426,20 @@
       "mlops",
       "reinforcement-learning"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "stars": 19015,
+    "forks": 1734,
+    "watchers": 78,
+    "open_issues": 189,
+    "description": "The absolute trainer to light up AI agents.",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "llm",
+      "mlops",
+      "reinforcement-learning"
+    ]
   }
 ]

@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-11-30",
+    "stars": 26617,
+    "forks": 9648,
+    "watchers": 172,
+    "open_issues": 63,
+    "description": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "artex",
+      "autonomous-agents",
+      "bug-bounty",
+      "docker",
+      "golang",
+      "linux",
+      "llm",
+      "mcp",
+      "nextjs",
+      "penetration-testing",
+      "pentest",
+      "postgresql",
+      "rea",
+      "red-team",
+      "security",
+      "security-automation",
+      "sqlite",
+      "typescript"
+    ]
+  }
+]

@@ -542,5 +542,35 @@
       "sft",
       "transformers"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "stars": 10976,
+    "forks": 1817,
+    "watchers": 65,
+    "open_issues": 314,
+    "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
+    "topics": [
+      "cli",
+      "consumer-gpu",
+      "dpo",
+      "fine-tuning",
+      "gguf",
+      "huggingface",
+      "llm",
+      "llmops",
+      "local-ai",
+      "local-llm",
+      "lora",
+      "low-vram",
+      "machine-learning",
+      "ollama",
+      "peft",
+      "python",
+      "pytorch",
+      "qlora",
+      "sft",
+      "transformers"
+    ]
   }
 ]

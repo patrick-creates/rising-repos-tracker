@@ -1,0 +1,28 @@
+[
+  {
+    "date": "2026-11-30",
+    "stars": 24169,
+    "forks": 1791,
+    "watchers": 82,
+    "open_issues": 167,
+    "description": "Open-source plugin for designing and reviewing software with agents",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "codex-plugin",
+      "coding-agents",
+      "context-engineering",
+      "developer-tools",
+      "gemini",
+      "llm",
+      "multi-agent",
+      "prompt-engineering",
+      "spec-driven-development"
+    ]
+  }
+]

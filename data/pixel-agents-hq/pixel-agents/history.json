@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-11-30",
+    "stars": 10469,
+    "forks": 1777,
+    "watchers": 38,
+    "open_issues": 132,
+    "description": "A playful way to manage your AI workforce",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "pixel-art",
+      "vscode-extension"
+    ]
+  }
+]

@@ -1458,5 +1458,32 @@
       "rag",
       "skills"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "stars": 14032,
+    "forks": 987,
+    "watchers": 107,
+    "open_issues": 59,
+    "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
+    "topics": [
+      "agent-memory",
+      "agentic-ai",
+      "ai",
+      "chats",
+      "clawdbot",
+      "clawdbot-skill",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "llm",
+      "long-term-memory",
+      "mcp",
+      "memory",
+      "memory-management",
+      "python3",
+      "rag",
+      "skills"
+    ]
   }
 ]

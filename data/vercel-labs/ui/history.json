@@ -1,0 +1,28 @@
+[
+  {
+    "date": "2026-11-30",
+    "stars": 8108,
+    "forks": 292,
+    "watchers": 12,
+    "open_issues": 195,
+    "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+    "topics": [
+      "accessibility",
+      "agent",
+      "agents",
+      "ai",
+      "aria",
+      "behaviors",
+      "component",
+      "component-library",
+      "headless",
+      "mcp",
+      "react",
+      "solid",
+      "svelte",
+      "vue",
+      "web-components",
+      "webmcp"
+    ]
+  }
+]

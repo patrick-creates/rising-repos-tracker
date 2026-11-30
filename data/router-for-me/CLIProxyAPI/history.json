@@ -1630,5 +1630,23 @@
       "muse",
       "openai"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "stars": 59768,
+    "forks": 9169,
+    "watchers": 118,
+    "open_issues": 138,
+    "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
+    "topics": [
+      "antigravity",
+      "claude",
+      "claude-code",
+      "codex",
+      "devin",
+      "gemini",
+      "muse",
+      "openai"
+    ]
   }
 ]

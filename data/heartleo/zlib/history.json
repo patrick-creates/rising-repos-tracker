@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-11-30",
+    "stars": 4289,
+    "forks": 338,
+    "watchers": 9,
+    "open_issues": 0,
+    "description": "A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.",
+    "topics": [
+      "annas-archive",
+      "book",
+      "calibre",
+      "calibre-web",
+      "chatgpt",
+      "claude",
+      "cli",
+      "codex",
+      "command-line",
+      "ebook",
+      "gemini",
+      "go",
+      "golang",
+      "kindle",
+      "koreader",
+      "openai",
+      "tui",
+      "weread",
+      "z-library",
+      "zlibrary"
+    ]
+  }
+]
