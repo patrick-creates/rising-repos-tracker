@@ -1692,5 +1692,35 @@
       "twitter",
       "youtube"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "stars": 78914,
+    "forks": 7146,
+    "watchers": 234,
+    "open_issues": 86,
+    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+    "topics": [
+      "agent-skills",
+      "artificial-intelligence",
+      "automation",
+      "bot",
+      "command-line",
+      "data-science",
+      "dsh",
+      "dsh-plugin",
+      "golang",
+      "instagram",
+      "llms",
+      "nlp",
+      "osint",
+      "polymarket",
+      "python3",
+      "reddit",
+      "terminal",
+      "tiktok",
+      "twitter",
+      "youtube"
+    ]
   }
 ]

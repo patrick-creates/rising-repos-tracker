@@ -1511,5 +1511,34 @@
       "video-generation",
       "video-production"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "stars": 84908,
+    "forks": 11593,
+    "watchers": 420,
+    "open_issues": 369,
+    "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "ai",
+      "claude",
+      "copilot",
+      "cursor",
+      "elevenlabs",
+      "ffmpeg",
+      "flux",
+      "image-generation",
+      "open-source",
+      "openai",
+      "python",
+      "remotion",
+      "stable-diffusion",
+      "text-to-speech",
+      "text-to-video",
+      "video-generation",
+      "video-production"
+    ]
   }
 ]

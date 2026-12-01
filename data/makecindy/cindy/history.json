@@ -425,5 +425,28 @@
       "typescript",
       "windows"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "stars": 10884,
+    "forks": 1424,
+    "watchers": 29,
+    "open_issues": 4342,
+    "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
+    "topics": [
+      "agent",
+      "ai-agent",
+      "ai-assistant",
+      "android",
+      "claude-code",
+      "codex",
+      "electron",
+      "ios",
+      "llm",
+      "macos",
+      "react-native",
+      "typescript",
+      "windows"
+    ]
   }
 ]

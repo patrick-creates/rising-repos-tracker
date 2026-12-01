@@ -1730,5 +1730,25 @@
       "teaching",
       "tutorial"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "stars": 81193,
+    "forks": 12943,
+    "watchers": 306,
+    "open_issues": 109,
+    "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
+    "topics": [
+      "agent",
+      "agent-development",
+      "ai-agent",
+      "claude",
+      "claude-code",
+      "educational",
+      "llm",
+      "python",
+      "teaching",
+      "tutorial"
+    ]
   }
 ]

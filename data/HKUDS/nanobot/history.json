@@ -1860,5 +1860,35 @@
       "webui",
       "workflow-automation"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "stars": 50483,
+    "forks": 8789,
+    "watchers": 214,
+    "open_issues": 866,
+    "description": "Your lightweight open-source personal agent.",
+    "topics": [
+      "agent-framework",
+      "ai-agent",
+      "ai-agents",
+      "chatbot",
+      "chatops",
+      "discord-bot",
+      "llm-agents",
+      "llms",
+      "local-llm",
+      "mcp",
+      "model-context-protocol",
+      "multi-agent",
+      "openai-compatible",
+      "openclaw",
+      "personal-ai-assistant",
+      "python",
+      "self-hosted",
+      "telegram-bot-ai-assistant",
+      "webui",
+      "workflow-automation"
+    ]
   }
 ]

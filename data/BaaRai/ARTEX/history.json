@@ -28,5 +28,35 @@
       "sqlite",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "stars": 28520,
+    "forks": 10282,
+    "watchers": 187,
+    "open_issues": 62,
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "artex",
+      "autonomous-agents",
+      "bug-bounty",
+      "docker",
+      "golang",
+      "linux",
+      "llm",
+      "mcp",
+      "nextjs",
+      "penetration-testing",
+      "pentest",
+      "postgresql",
+      "rea",
+      "red-team",
+      "security",
+      "security-automation",
+      "sqlite",
+      "typescript"
+    ]
   }
 ]
