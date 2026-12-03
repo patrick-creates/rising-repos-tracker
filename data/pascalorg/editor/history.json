@@ -1218,5 +1218,35 @@
       "threejs",
       "webgpu"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "stars": 25955,
+    "forks": 3239,
+    "watchers": 131,
+    "open_issues": 46,
+    "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+    "topics": [
+      "3d",
+      "3d-scanning",
+      "aec",
+      "agent-skills",
+      "ai-agents",
+      "bim",
+      "building-design",
+      "cad",
+      "cli",
+      "floor-plan",
+      "ifc",
+      "interior-design",
+      "local-first",
+      "mcp",
+      "mcp-server",
+      "openbim",
+      "point-cloud",
+      "scan-to-bim",
+      "threejs",
+      "webgpu"
+    ]
   }
 ]

@@ -1414,5 +1414,25 @@
       "terminal",
       "themeing"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "stars": 13727,
+    "forks": 619,
+    "watchers": 26,
+    "open_issues": 152,
+    "description": "🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more.",
+    "topics": [
+      "ai-tools",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "git",
+      "powerline",
+      "statusbar",
+      "statusline",
+      "terminal",
+      "themeing"
+    ]
   }
 ]

@@ -1666,5 +1666,19 @@
       "rag",
       "tutorial"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "stars": 88538,
+    "forks": 11064,
+    "watchers": 244,
+    "open_issues": 194,
+    "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+    "topics": [
+      "agent",
+      "llm",
+      "rag",
+      "tutorial"
+    ]
   }
 ]

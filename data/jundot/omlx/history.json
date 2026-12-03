@@ -1462,5 +1462,21 @@
       "mlx",
       "openai-api"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "stars": 24172,
+    "forks": 2251,
+    "watchers": 114,
+    "open_issues": 412,
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "topics": [
+      "apple-silicon",
+      "inference-server",
+      "llm",
+      "macos",
+      "mlx",
+      "openai-api"
+    ]
   }
 ]
