@@ -11,8 +11,20 @@ async function fetchRepo(owner, repo) {
       Accept: "application/vnd.github+json",
     },
   });
-  if (!res.ok) throw new Error(`Failed: ${owner}/${repo} — ${res.status}`);
+  if (!res.ok) throw Object.assign(new Error(`Failed: ${owner}/${repo} — ${res.status}`), { status: res.status });
   return res.json();
+}
+
+const GONE_STATUSES = [404, 451]; // deleted, made private or blocked: stop counting it, recheck every run
+const STALE_DAYS = 3; // a repo without a fresh snapshot this long fails the run (transient errors heal before)
+
+// Repos (not gone) whose last snapshot is more than STALE_DAYS before `today`. No history yet = not stale.
+function staleRepos(entries, today, lastDate) {
+  return entries.filter((r) => {
+    if (r.status === "gone") return false;
+    const last = lastDate(r);
+    return last && (new Date(today) - new Date(last)) / 86400000 > STALE_DAYS;
+  });
 }
 
 const key = (owner, repo) => `${owner}/${repo}`.toLowerCase();
@@ -148,6 +160,11 @@ async function main() {
     } catch (e) {
       console.error(`✗ ${owner}/${repo}: ${e.message}`);
       errors.push({ repo: `${owner}/${repo}`, error: e.message });
+      if (GONE_STATUSES.includes(e.status) && entry.status !== "gone") {
+        console.log(`::warning::${owner}/${repo} answers ${e.status}: marked gone, left out of totals`);
+        entry.status = "gone";
+        reposChanged = true;
+      }
     }
   }
 
@@ -165,8 +182,16 @@ async function main() {
   console.log(`\n✓ Successfully updated ${repos.length - errors.length}/${repos.length} repos`);
   // Every repo failing means a bad token or no network: fail loudly so cron/Actions shows it
   if (repos.length && errors.length === repos.length) process.exit(1);
+  // A single repo failing day after day stays silent otherwise (one did for 38 days). exitCode, not exit:
+  // the workflow still commits today's data (later steps run on failure), then the run shows red.
+  const stale = staleRepos(repos.filter((r) => !dropped.has(r)), today,
+    (r) => readHistory(path.join("data", r.owner, r.repo)).at(-1)?.date);
+  if (stale.length) {
+    stale.forEach((r) => console.log(`::error::${r.owner}/${r.repo}: no snapshot for over ${STALE_DAYS} days`));
+    process.exitCode = 1;
+  }
 }
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
 
-module.exports = { mergeData, classify, gainSince };
+module.exports = { mergeData, classify, gainSince, staleRepos };
