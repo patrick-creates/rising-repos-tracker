@@ -1565,5 +1565,30 @@
       "tui",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "stars": 40482,
+    "forks": 4734,
+    "watchers": 102,
+    "open_issues": 1318,
+    "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+    "topics": [
+      "ai-agent",
+      "ai-coding-agent",
+      "anthropic",
+      "bun",
+      "claude",
+      "cli",
+      "coding-assistant",
+      "llm",
+      "mcp",
+      "multi-provider",
+      "openai",
+      "rust",
+      "terminal",
+      "tui",
+      "typescript"
+    ]
   }
 ]

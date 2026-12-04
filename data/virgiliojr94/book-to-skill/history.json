@@ -1031,5 +1031,28 @@
       "self-study",
       "study-tools"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "stars": 39658,
+    "forks": 4249,
+    "watchers": 161,
+    "open_issues": 27,
+    "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "book-to-skill",
+      "context-engineering",
+      "document-processing",
+      "edtech",
+      "knowledge-base",
+      "knowledge-management",
+      "llm",
+      "pdf-to-markdown",
+      "rag",
+      "self-study",
+      "study-tools"
+    ]
   }
 ]

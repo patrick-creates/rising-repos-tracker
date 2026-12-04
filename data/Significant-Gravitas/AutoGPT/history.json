@@ -1825,5 +1825,32 @@
       "openai",
       "python"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "stars": 188274,
+    "forks": 45809,
+    "watchers": 1519,
+    "open_issues": 845,
+    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+    "topics": [
+      "agentic-ai",
+      "agents",
+      "ai",
+      "ai-agents",
+      "artificial-intelligence",
+      "automation",
+      "autonomous-agents",
+      "claude",
+      "gpt",
+      "llama-api",
+      "llm",
+      "mcp",
+      "no-code",
+      "openai",
+      "python",
+      "self-hosted",
+      "workflow-automation"
+    ]
   }
 ]

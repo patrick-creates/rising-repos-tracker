@@ -76,5 +76,31 @@
       "usdc",
       "x402"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "stars": 6677,
+    "forks": 653,
+    "watchers": 68,
+    "open_issues": 1,
+    "description": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "cost-optimization",
+      "deepseek",
+      "gemini",
+      "llm",
+      "llm-router",
+      "micropayments",
+      "openai",
+      "openclaw",
+      "smart-routing",
+      "stablecoin-payment",
+      "stablecoin-payments",
+      "usdc",
+      "x402"
+    ]
   }
 ]

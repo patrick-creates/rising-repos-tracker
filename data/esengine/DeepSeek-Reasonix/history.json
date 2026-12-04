@@ -1722,5 +1722,33 @@
       "tui",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "stars": 36038,
+    "forks": 2643,
+    "watchers": 99,
+    "open_issues": 738,
+    "description": "A reliable coding agent for complex software engineering tasks.",
+    "topics": [
+      "agent",
+      "agent-framework",
+      "ai-agent",
+      "ai-coding",
+      "cli",
+      "coding-agent",
+      "deepseek",
+      "developer-tools",
+      "dsh",
+      "dsh-plugin",
+      "ink",
+      "llm",
+      "prompt-caching",
+      "r1",
+      "terminal",
+      "tool-use",
+      "tui",
+      "typescript"
+    ]
   }
 ]

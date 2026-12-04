@@ -1789,7 +1789,8 @@
     "notes": "Developer Control Plane for your AI Agents",
     "stars_at_add": 9008,
     "stars_per_day_at_add": 39.5,
-    "created_at": "2026-02-12"
+    "created_at": "2026-02-12",
+    "status": "stalled"
   },
   {
     "owner": "open-slide",
