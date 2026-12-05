@@ -1838,5 +1838,28 @@
       "openai",
       "sonnet"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "stars": 50374,
+    "forks": 5162,
+    "watchers": 269,
+    "open_issues": 2023,
+    "description": "aider is AI pair programming in your terminal",
+    "topics": [
+      "anthropic",
+      "chatgpt",
+      "claude-3",
+      "cli",
+      "command-line",
+      "gemini",
+      "gpt-3",
+      "gpt-35-turbo",
+      "gpt-4",
+      "gpt-4o",
+      "llama",
+      "openai",
+      "sonnet"
+    ]
   }
 ]

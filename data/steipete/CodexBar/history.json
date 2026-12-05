@@ -1414,5 +1414,19 @@
       "codex",
       "swift"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "stars": 23598,
+    "forks": 2294,
+    "watchers": 57,
+    "open_issues": 148,
+    "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
+    "topics": [
+      "ai",
+      "claude-code",
+      "codex",
+      "swift"
+    ]
   }
 ]
