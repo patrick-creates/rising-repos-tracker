@@ -1155,7 +1155,8 @@
     "notes": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings",
     "stars_at_add": 10027,
     "stars_per_day_at_add": 28.1,
-    "created_at": "2025-07-06"
+    "created_at": "2025-07-06",
+    "status": "stalled"
   },
   {
     "owner": "0x4m4",

@@ -1345,5 +1345,24 @@
       "vision",
       "vlm"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "stars": 11438,
+    "forks": 1035,
+    "watchers": 38,
+    "open_issues": 16,
+    "description": "https://arxiv.org/abs/2606.28344. The end of web parsing. The beginning of scalable pixel-native search. link: https://pixelrag.ai/",
+    "topics": [
+      "agent",
+      "ai",
+      "memory",
+      "multimodal",
+      "rag",
+      "search",
+      "searchengine",
+      "vision",
+      "vlm"
+    ]
   }
 ]

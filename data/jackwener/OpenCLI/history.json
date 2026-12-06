@@ -1591,5 +1591,22 @@
       "cli",
       "playwright"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "stars": 31848,
+    "forks": 3127,
+    "watchers": 62,
+    "open_issues": 384,
+    "description": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
+    "topics": [
+      "ai-agent",
+      "ai-agents",
+      "ai-tools",
+      "browser-automation",
+      "browser-use",
+      "cli",
+      "playwright"
+    ]
   }
 ]
