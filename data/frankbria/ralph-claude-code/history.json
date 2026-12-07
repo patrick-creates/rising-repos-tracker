@@ -1852,5 +1852,24 @@
       "development-tools",
       "development-workflow"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "stars": 9747,
+    "forks": 723,
+    "watchers": 42,
+    "open_issues": 12,
+    "description": "Autonomous AI development loop for Claude Code with intelligent exit detection",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "ai-development",
+      "ai-development-tools",
+      "claude-code",
+      "claude-code-cli",
+      "development-tools",
+      "development-workflow"
+    ]
   }
 ]

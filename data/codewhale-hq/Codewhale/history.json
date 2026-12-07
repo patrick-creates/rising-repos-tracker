@@ -1918,5 +1918,33 @@
       "terminal",
       "tui"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "stars": 41219,
+    "forks": 3585,
+    "watchers": 157,
+    "open_issues": 83,
+    "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
+    "topics": [
+      "agent-client-protocol",
+      "agent-orchestration",
+      "ai-agent",
+      "ai-coding",
+      "cli",
+      "coding-agent",
+      "deepseek",
+      "developer-tools",
+      "llm",
+      "local-llm",
+      "mcp",
+      "multi-agent",
+      "ollama",
+      "open-source",
+      "openai-compatible",
+      "rust",
+      "terminal",
+      "tui"
+    ]
   }
 ]

@@ -1418,5 +1418,27 @@
       "latex",
       "resume"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "stars": 74923,
+    "forks": 23801,
+    "watchers": 231,
+    "open_issues": 7,
+    "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "career",
+      "claude-code",
+      "cover-letter",
+      "cv",
+      "interview-preparation",
+      "job-application",
+      "job-hunting",
+      "job-search",
+      "latex",
+      "resume"
+    ]
   }
 ]

@@ -1956,5 +1956,32 @@
       "personal-agent",
       "skills"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "stars": 48276,
+    "forks": 10456,
+    "watchers": 310,
+    "open_issues": 70,
+    "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "chatgpt-on-wechat",
+      "claude",
+      "claude-code",
+      "codex",
+      "cowagent",
+      "deepseek",
+      "harness",
+      "llm",
+      "mcp",
+      "multi-agent",
+      "openai",
+      "openclaw",
+      "personal-agent",
+      "skills"
+    ]
   }
 ]

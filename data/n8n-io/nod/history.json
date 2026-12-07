@@ -178,5 +178,35 @@
       "typescript",
       "whatsapp-bot"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "stars": 7073,
+    "forks": 1030,
+    "watchers": 21,
+    "open_issues": 230,
+    "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+    "topics": [
+      "agents",
+      "ai-agent",
+      "ai-assistant",
+      "anthropic",
+      "automation",
+      "browser-automation",
+      "computer-use",
+      "electron",
+      "llm",
+      "local-first",
+      "mcp",
+      "n8n",
+      "openai",
+      "personal-agent",
+      "personal-assistant",
+      "privacy",
+      "self-hosted",
+      "telegram-bot",
+      "typescript",
+      "whatsapp-bot"
+    ]
   }
 ]

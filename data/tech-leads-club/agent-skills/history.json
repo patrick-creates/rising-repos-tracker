@@ -768,5 +768,22 @@
       "cursor",
       "skills"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "stars": 7245,
+    "forks": 572,
+    "watchers": 67,
+    "open_issues": 52,
+    "description": "The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confidence.",
+    "topics": [
+      "agent",
+      "ai",
+      "antigravity",
+      "claude-code",
+      "copilot",
+      "cursor",
+      "skills"
+    ]
   }
 ]

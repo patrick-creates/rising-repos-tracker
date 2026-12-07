@@ -1608,5 +1608,22 @@
       "statusline",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "stars": 29351,
+    "forks": 1356,
+    "watchers": 37,
+    "open_issues": 12,
+    "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
+    "topics": [
+      "anthropic",
+      "claude",
+      "claude-code",
+      "cli",
+      "plugin",
+      "statusline",
+      "typescript"
+    ]
   }
 ]

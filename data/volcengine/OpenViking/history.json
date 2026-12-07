@@ -1680,5 +1680,26 @@
       "self-evolving",
       "vector-database"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "stars": 43315,
+    "forks": 3639,
+    "watchers": 113,
+    "open_issues": 1806,
+    "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+    "topics": [
+      "agent-context",
+      "agent-memory",
+      "agent-plugins",
+      "agentic-rag",
+      "context-database",
+      "dsh-plugin",
+      "knowledge-base",
+      "memory",
+      "memory-management",
+      "self-evolving",
+      "vector-database"
+    ]
   }
 ]
