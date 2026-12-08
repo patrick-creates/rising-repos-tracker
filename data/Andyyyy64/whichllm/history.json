@@ -1175,5 +1175,16 @@
     "topics": [
       "localllm"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "stars": 6909,
+    "forks": 384,
+    "watchers": 23,
+    "open_issues": 8,
+    "description": "Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly.",
+    "topics": [
+      "localllm"
+    ]
   }
 ]

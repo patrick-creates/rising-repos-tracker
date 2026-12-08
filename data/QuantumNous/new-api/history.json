@@ -1813,5 +1813,26 @@
       "rerank",
       "self-hosted"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "stars": 53187,
+    "forks": 13062,
+    "watchers": 166,
+    "open_issues": 1248,
+    "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+    "topics": [
+      "ai-gateway",
+      "api-management",
+      "claude",
+      "deepseek",
+      "gemini",
+      "llm-gateway",
+      "model-routing",
+      "newapi",
+      "openai",
+      "rerank",
+      "self-hosted"
+    ]
   }
 ]

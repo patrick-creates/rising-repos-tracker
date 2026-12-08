@@ -264,5 +264,24 @@
       "crs2",
       "gemini"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "stars": 47143,
+    "forks": 10275,
+    "watchers": 90,
+    "open_issues": 4003,
+    "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+    "topics": [
+      "2api",
+      "antigravity2api",
+      "cc2api",
+      "claude",
+      "claude-code",
+      "codex",
+      "crs",
+      "crs2",
+      "gemini"
+    ]
   }
 ]

@@ -1984,5 +1984,35 @@
       "self-hosted",
       "skills"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "stars": 47980,
+    "forks": 9885,
+    "watchers": 216,
+    "open_issues": 1036,
+    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+    "topics": [
+      "agentic-ai",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "artificial-intelligence",
+      "claude",
+      "deepseek",
+      "gemini",
+      "generative-ai",
+      "librechat",
+      "llm",
+      "llm-ui",
+      "mcp",
+      "mcp-client",
+      "multi-agent",
+      "ollama",
+      "openai",
+      "rag",
+      "self-hosted",
+      "skills"
+    ]
   }
 ]

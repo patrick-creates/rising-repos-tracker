@@ -1662,5 +1662,21 @@
       "skill",
       "unsloth"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "stars": 39671,
+    "forks": 2584,
+    "watchers": 114,
+    "open_issues": 78,
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "topics": [
+      "gguf",
+      "llm",
+      "localai",
+      "mlx",
+      "skill",
+      "unsloth"
+    ]
   }
 ]

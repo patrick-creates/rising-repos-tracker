@@ -1888,5 +1888,27 @@
       "ollama",
       "openai"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "stars": 42670,
+    "forks": 4405,
+    "watchers": 218,
+    "open_issues": 1402,
+    "description": "Powerful AI Client",
+    "topics": [
+      "assistant",
+      "chatbot",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "copilot",
+      "deepseek",
+      "gemini",
+      "gpt",
+      "gpt-5",
+      "ollama",
+      "openai"
+    ]
   }
 ]

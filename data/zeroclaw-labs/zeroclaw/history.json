@@ -1700,5 +1700,23 @@
       "os",
       "zeroclaw"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "stars": 33713,
+    "forks": 5077,
+    "watchers": 83,
+    "open_issues": 1271,
+    "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
+    "topics": [
+      "agent",
+      "agentic",
+      "ai",
+      "infra",
+      "ml",
+      "openclaw",
+      "os",
+      "zeroclaw"
+    ]
   }
 ]

@@ -1625,5 +1625,22 @@
       "llm",
       "transformer"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "stars": 46386,
+    "forks": 9212,
+    "watchers": 402,
+    "open_issues": 72,
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "topics": [
+      "abliteration",
+      "anti-censorship",
+      "anticensorship",
+      "censorship",
+      "censorship-resistance",
+      "llm",
+      "transformer"
+    ]
   }
 ]
