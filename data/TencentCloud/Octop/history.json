@@ -634,5 +634,22 @@
       "local-first",
       "long-term-memory"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "stars": 13194,
+    "forks": 1881,
+    "watchers": 80,
+    "open_issues": 667,
+    "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "local-first",
+      "long-term-memory"
+    ]
   }
 ]

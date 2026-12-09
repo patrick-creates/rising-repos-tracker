@@ -1346,5 +1346,24 @@
       "skills",
       "vibe-coding"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "stars": 22879,
+    "forks": 2400,
+    "watchers": 115,
+    "open_issues": 2,
+    "description": "数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "llm",
+      "skills",
+      "vibe-coding"
+    ]
   }
 ]

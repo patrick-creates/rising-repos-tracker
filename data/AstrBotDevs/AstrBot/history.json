@@ -1898,5 +1898,32 @@
       "qqbot",
       "telegram"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "stars": 48203,
+    "forks": 3778,
+    "watchers": 100,
+    "open_issues": 1372,
+    "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+    "topics": [
+      "agent",
+      "ai",
+      "astrbot",
+      "chatbot",
+      "chatgpt",
+      "discord",
+      "docker",
+      "gemini",
+      "gpt",
+      "llama",
+      "llm",
+      "mcp",
+      "openai",
+      "python",
+      "qq",
+      "qqbot",
+      "telegram"
+    ]
   }
 ]

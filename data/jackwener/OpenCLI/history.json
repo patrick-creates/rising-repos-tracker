@@ -1651,5 +1651,31 @@
       "playwright",
       "web-automation"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "stars": 33013,
+    "forks": 3312,
+    "watchers": 67,
+    "open_issues": 376,
+    "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "topics": [
+      "agent-browser",
+      "ai-agent",
+      "ai-agents",
+      "ai-tools",
+      "automation",
+      "browser-automation",
+      "browser-use",
+      "chrome-extension",
+      "claude-code",
+      "cli",
+      "cursor",
+      "developer-tools",
+      "mcp",
+      "opencli",
+      "playwright",
+      "web-automation"
+    ]
   }
 ]

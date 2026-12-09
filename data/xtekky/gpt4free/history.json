@@ -2070,5 +2070,35 @@
       "openai-chatgpt",
       "reverse-engineering"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "stars": 67163,
+    "forks": 13414,
+    "watchers": 483,
+    "open_issues": 6,
+    "description": "The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3",
+    "topics": [
+      "chatbot",
+      "chatbots",
+      "chatgpt",
+      "chatgpt-4",
+      "chatgpt-api",
+      "chatgpt-free",
+      "chatgpt4",
+      "deepseek",
+      "deepseek-api",
+      "deepseek-r1",
+      "gpt",
+      "gpt-4",
+      "gpt-4o",
+      "gpt4",
+      "gpt4-api",
+      "language-model",
+      "openai",
+      "openai-api",
+      "openai-chatgpt",
+      "reverse-engineering"
+    ]
   }
 ]

@@ -46,5 +46,29 @@
       "opencode",
       "self-hosted"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "stars": 24739,
+    "forks": 2524,
+    "watchers": 91,
+    "open_issues": 433,
+    "description": "The open-source alternative to Claude Cowork (powered by opencode)",
+    "topics": [
+      "ai-agent",
+      "ai-agents",
+      "claude-cowork",
+      "claude-cowork-alternative",
+      "claude-desktop",
+      "desktop-app",
+      "local-llm",
+      "mcp",
+      "mcp-apps",
+      "mcp-client",
+      "ollama",
+      "open-source",
+      "opencode",
+      "self-hosted"
+    ]
   }
 ]

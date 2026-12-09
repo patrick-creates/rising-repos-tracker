@@ -1958,5 +1958,35 @@
       "tutorial",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "stars": 82806,
+    "forks": 14928,
+    "watchers": 481,
+    "open_issues": 77,
+    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "ai-engineering",
+      "computer-vision",
+      "course",
+      "deep-learning",
+      "dsh",
+      "from-scratch",
+      "generative-ai",
+      "llm",
+      "machine-learning",
+      "mcp",
+      "python",
+      "rea",
+      "reinforcement-learning",
+      "rust",
+      "transformers",
+      "tutorial",
+      "typescript"
+    ]
   }
 ]
