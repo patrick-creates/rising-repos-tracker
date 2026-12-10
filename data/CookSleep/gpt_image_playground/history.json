@@ -214,5 +214,29 @@
       "vite",
       "xai"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "stars": 4227,
+    "forks": 1032,
+    "watchers": 7,
+    "open_issues": 1,
+    "description": "支持 GPT Image、Gemini（Nano Banana）、Grok 和 Seedream 5.5 的图片生成与编辑工具",
+    "topics": [
+      "fal-ai",
+      "gemini",
+      "gpt-image",
+      "grok",
+      "image-editing",
+      "image-generation",
+      "nano-banana",
+      "openai",
+      "react",
+      "seedream",
+      "tailwindcss",
+      "typescript",
+      "vite",
+      "xai"
+    ]
   }
 ]

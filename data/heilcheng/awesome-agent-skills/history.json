@@ -232,5 +232,31 @@
       "skill-md",
       "vscode"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "stars": 6483,
+    "forks": 939,
+    "watchers": 35,
+    "open_issues": 397,
+    "description": "Tutorials, Guides and Agent Skills Directories",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-development",
+      "anthropic",
+      "automation",
+      "awesome",
+      "awesome-list",
+      "claude",
+      "codex",
+      "github-copilot",
+      "llm",
+      "mcp",
+      "openai",
+      "productivity",
+      "skill-md",
+      "vscode"
+    ]
   }
 ]

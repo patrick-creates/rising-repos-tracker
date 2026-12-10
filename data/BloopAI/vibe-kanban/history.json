@@ -1673,5 +1673,20 @@
       "management",
       "task-manager"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "stars": 28964,
+    "forks": 3089,
+    "watchers": 111,
+    "open_issues": 473,
+    "description": "Get 10X more out of Claude Code, Codex or any coding agent",
+    "topics": [
+      "agent",
+      "ai-agents",
+      "kanban",
+      "management",
+      "task-manager"
+    ]
   }
 ]

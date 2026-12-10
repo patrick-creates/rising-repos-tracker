@@ -1855,5 +1855,34 @@
       "web-scraping",
       "website-clone"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "stars": 40990,
+    "forks": 6063,
+    "watchers": 172,
+    "open_issues": 12,
+    "description": "Clone any website with one command using AI coding agents",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "ai-tools",
+      "automation",
+      "boilerplate",
+      "claude",
+      "claude-code",
+      "clone",
+      "developer-tools",
+      "nextjs",
+      "react",
+      "reverse-engineering",
+      "shadcn-ui",
+      "skills",
+      "tailwindcss",
+      "template",
+      "typescript",
+      "web-scraping",
+      "website-clone"
+    ]
   }
 ]

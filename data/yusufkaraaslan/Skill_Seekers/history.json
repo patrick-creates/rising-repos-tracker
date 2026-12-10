@@ -1778,5 +1778,33 @@
       "python",
       "web-scraping"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "stars": 15471,
+    "forks": 1595,
+    "watchers": 68,
+    "open_issues": 64,
+    "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
+    "topics": [
+      "ai-tools",
+      "ast-parser",
+      "automation",
+      "claude-ai",
+      "claude-skills",
+      "code-analysis",
+      "conflict-detection",
+      "documentation",
+      "documentation-generator",
+      "github",
+      "github-scraper",
+      "mcp",
+      "mcp-server",
+      "multi-source",
+      "ocr",
+      "pdf",
+      "python",
+      "web-scraping"
+    ]
   }
 ]
