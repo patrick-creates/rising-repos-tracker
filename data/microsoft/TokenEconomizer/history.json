@@ -491,5 +491,34 @@
       "productivity",
       "token-optimization"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "stars": 8859,
+    "forks": 637,
+    "watchers": 31,
+    "open_issues": 45,
+    "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+    "topics": [
+      "agentic-ai",
+      "agentic-coding",
+      "ai-coding",
+      "ai-coding-assistant",
+      "anthropic",
+      "artificial-intelligence",
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "coding-agents",
+      "cost-optimization",
+      "cost-reduction",
+      "developer-tools",
+      "github-copilot",
+      "llm",
+      "open-source",
+      "openai",
+      "productivity",
+      "token-optimization"
+    ]
   }
 ]

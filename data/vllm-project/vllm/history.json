@@ -2170,5 +2170,35 @@
       "tpu",
       "transformer"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "stars": 98678,
+    "forks": 26060,
+    "watchers": 622,
+    "open_issues": 12294,
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "topics": [
+      "amd",
+      "blackwell",
+      "cuda",
+      "deepseek",
+      "deepseek-v3",
+      "gpt",
+      "gpt-oss",
+      "inference",
+      "kimi",
+      "llama",
+      "llm",
+      "llm-serving",
+      "model-serving",
+      "moe",
+      "openai",
+      "pytorch",
+      "qwen",
+      "qwen3",
+      "tpu",
+      "transformer"
+    ]
   }
 ]

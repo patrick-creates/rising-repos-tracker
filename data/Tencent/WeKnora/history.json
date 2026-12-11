@@ -1906,5 +1906,35 @@
       "vector-search",
       "wiki"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "stars": 39364,
+    "forks": 5608,
+    "watchers": 158,
+    "open_issues": 1608,
+    "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+    "topics": [
+      "agent",
+      "agentic",
+      "ai",
+      "chatbot",
+      "dsh-plugin",
+      "embeddings",
+      "evaluation",
+      "generative-ai",
+      "golang",
+      "knowledge-base",
+      "llm",
+      "multi-tenant",
+      "ollama",
+      "openai",
+      "question-answering",
+      "rag",
+      "reranking",
+      "semantic-search",
+      "vector-search",
+      "wiki"
+    ]
   }
 ]

@@ -439,8 +439,7 @@
     "notes": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
     "stars_at_add": 36541,
     "stars_per_day_at_add": 114.2,
-    "created_at": "2025-07-08",
-    "status": "stalled"
+    "created_at": "2025-07-08"
   },
   {
     "owner": "wshobson",

@@ -1738,5 +1738,35 @@
       "stock-market",
       "technical-analysis"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "stars": 14332,
+    "forks": 2931,
+    "watchers": 89,
+    "open_issues": 41,
+    "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "backtesting",
+      "crypto",
+      "finance",
+      "fintech",
+      "investment",
+      "llm",
+      "market-data",
+      "mcp",
+      "mcp-server",
+      "multi-agent",
+      "portfolio-management",
+      "python",
+      "quant",
+      "quantitative-finance",
+      "risk-management",
+      "self-hosted",
+      "stock-market",
+      "technical-analysis"
+    ]
   }
 ]

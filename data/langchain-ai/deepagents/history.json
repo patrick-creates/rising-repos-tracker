@@ -1698,5 +1698,23 @@
       "python",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "stars": 31956,
+    "forks": 4539,
+    "watchers": 140,
+    "open_issues": 242,
+    "description": "The batteries-included agent harness.",
+    "topics": [
+      "ai",
+      "deepagents",
+      "harness",
+      "harness-engineering",
+      "langchain",
+      "langgraph",
+      "python",
+      "typescript"
+    ]
   }
 ]
