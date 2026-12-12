@@ -1528,5 +1528,27 @@
       "terminal",
       "tui"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "stars": 22530,
+    "forks": 2663,
+    "watchers": 110,
+    "open_issues": 1154,
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-coding-agent",
+      "claude",
+      "cli",
+      "coding-agent",
+      "llm",
+      "mcp",
+      "openai",
+      "rust",
+      "terminal",
+      "tui"
+    ]
   }
 ]

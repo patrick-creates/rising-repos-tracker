@@ -909,5 +909,22 @@
       "open-source",
       "seo"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "stars": 35601,
+    "forks": 4571,
+    "watchers": 179,
+    "open_issues": 84,
+    "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
+    "topics": [
+      "ai",
+      "ai-seo",
+      "claude-code",
+      "claude-code-skill",
+      "marketing-automation",
+      "open-source",
+      "seo"
+    ]
   }
 ]

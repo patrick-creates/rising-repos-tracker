@@ -497,5 +497,26 @@
       "flutter",
       "llm"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "stars": 49312,
+    "forks": 2107,
+    "watchers": 108,
+    "open_issues": 1510,
+    "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "topics": [
+      "ai-agent",
+      "android",
+      "android-app",
+      "coding-agent",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "dsh-tui",
+      "flutter",
+      "llm"
+    ]
   }
 ]

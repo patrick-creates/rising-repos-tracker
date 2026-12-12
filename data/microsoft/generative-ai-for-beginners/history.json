@@ -2062,5 +2062,29 @@
       "semantic-search",
       "transformers"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "stars": 125273,
+    "forks": 67741,
+    "watchers": 1028,
+    "open_issues": 2,
+    "description": "21 Lessons, Get Started Building with Generative AI ",
+    "topics": [
+      "ai",
+      "azure",
+      "chatgpt",
+      "dall-e",
+      "generative-ai",
+      "generativeai",
+      "gpt",
+      "language-model",
+      "llms",
+      "microsoft-for-beginners",
+      "openai",
+      "prompt-engineering",
+      "semantic-search",
+      "transformers"
+    ]
   }
 ]
