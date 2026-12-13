@@ -321,5 +321,32 @@
       "web-components",
       "webmcp"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "stars": 8998,
+    "forks": 332,
+    "watchers": 15,
+    "open_issues": 240,
+    "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+    "topics": [
+      "accessibility",
+      "agent",
+      "agents",
+      "ai",
+      "angular",
+      "aria",
+      "behaviors",
+      "component",
+      "component-library",
+      "headless",
+      "mcp",
+      "react",
+      "solid",
+      "svelte",
+      "vue",
+      "web-components",
+      "webmcp"
+    ]
   }
 ]

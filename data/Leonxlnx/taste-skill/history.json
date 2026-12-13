@@ -1862,5 +1862,26 @@
       "ui-design",
       "web-design"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "stars": 128935,
+    "forks": 8747,
+    "watchers": 295,
+    "open_issues": 39,
+    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "anti-slop",
+      "claude-code",
+      "codex",
+      "cursor",
+      "design-system",
+      "frontend",
+      "landing-page",
+      "ui-design",
+      "web-design"
+    ]
   }
 ]

@@ -1854,5 +1854,21 @@
       "memory",
       "python"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "stars": 60927,
+    "forks": 7683,
+    "watchers": 308,
+    "open_issues": 757,
+    "description": "The best-benchmarked open-source AI memory system. And it's free.",
+    "topics": [
+      "ai",
+      "chromadb",
+      "llm",
+      "mcp",
+      "memory",
+      "python"
+    ]
   }
 ]
