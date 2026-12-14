@@ -2309,5 +2309,41 @@
     "stars_at_add": 4080,
     "stars_per_day_at_add": 18.7,
     "created_at": "2026-05-03"
+  },
+  {
+    "owner": "microsoft",
+    "repo": "FreeHand",
+    "added": "2026-12-14",
+    "notes": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+    "stars_at_add": 11761,
+    "stars_per_day_at_add": 435.6,
+    "created_at": "2026-11-17"
+  },
+  {
+    "owner": "anhao",
+    "repo": "ai-pose-gallery-zh",
+    "added": "2026-12-14",
+    "notes": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
+    "stars_at_add": 10560,
+    "stars_per_day_at_add": 220,
+    "created_at": "2026-10-27"
+  },
+  {
+    "owner": "arjun988",
+    "repo": "blender-skills",
+    "added": "2026-12-14",
+    "notes": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+    "stars_at_add": 7782,
+    "stars_per_day_at_add": 48,
+    "created_at": "2026-07-05"
+  },
+  {
+    "owner": "PurpleDoubleD",
+    "repo": "locally-uncensored",
+    "added": "2026-12-14",
+    "notes": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "stars_at_add": 9019,
+    "stars_per_day_at_add": 34.2,
+    "created_at": "2026-03-24"
   }
 ]
