@@ -1080,5 +1080,35 @@
       "vscode-extension",
       "workflow-engine"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "stars": 19867,
+    "forks": 8561,
+    "watchers": 11,
+    "open_issues": 752,
+    "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+    "topics": [
+      "agent-framework",
+      "agent-harness",
+      "agent-orchestration",
+      "agentic-ai",
+      "ai-agents",
+      "ai-observability",
+      "cpp",
+      "document-processing",
+      "llm",
+      "llmops",
+      "mcp",
+      "mcp-server",
+      "meta-harness",
+      "model-context-protocol",
+      "open-source",
+      "rag",
+      "self-hosted",
+      "visual-programming",
+      "vscode-extension",
+      "workflow-engine"
+    ]
   }
 ]

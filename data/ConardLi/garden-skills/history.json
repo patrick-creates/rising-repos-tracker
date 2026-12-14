@@ -1478,5 +1478,21 @@
       "skills",
       "web-design"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "stars": 16746,
+    "forks": 1862,
+    "watchers": 62,
+    "open_issues": 26,
+    "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
+    "topics": [
+      "agent",
+      "claude",
+      "gpt-image-2",
+      "rag",
+      "skills",
+      "web-design"
+    ]
   }
 ]
