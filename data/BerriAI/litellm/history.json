@@ -2149,10 +2149,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 65095,
-    "forks": 14123,
+    "stars": 65148,
+    "forks": 14146,
     "watchers": 243,
-    "open_issues": 6389,
+    "open_issues": 6440,
     "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
     "topics": [
       "ai-gateway",

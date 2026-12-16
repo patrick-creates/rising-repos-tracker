@@ -2253,10 +2253,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 112352,
-    "forks": 12613,
+    "stars": 112450,
+    "forks": 12618,
     "watchers": 311,
-    "open_issues": 1613,
+    "open_issues": 1622,
     "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
     "topics": [
       "agent-skills",

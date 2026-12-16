@@ -421,8 +421,8 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 6002,
-    "forks": 500,
+    "stars": 6047,
+    "forks": 502,
     "watchers": 17,
     "open_issues": 0,
     "description": "A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.",

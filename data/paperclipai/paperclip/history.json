@@ -1021,10 +1021,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 122194,
-    "forks": 20420,
+    "stars": 122344,
+    "forks": 20444,
     "watchers": 543,
-    "open_issues": 6715,
+    "open_issues": 6754,
     "description": "The open-source app everyone uses to manage agents at work",
     "topics": [
       "acpx",

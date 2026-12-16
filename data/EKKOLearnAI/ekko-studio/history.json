@@ -1835,10 +1835,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 12010,
-    "forks": 1485,
+    "stars": 12019,
+    "forks": 1484,
     "watchers": 46,
-    "open_issues": 613,
+    "open_issues": 614,
     "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
     "topics": [
       "agent",

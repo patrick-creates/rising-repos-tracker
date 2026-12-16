@@ -2063,11 +2063,11 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 48466,
-    "forks": 3826,
+    "stars": 48490,
+    "forks": 3829,
     "watchers": 100,
-    "open_issues": 1407,
-    "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+    "open_issues": 1406,
+    "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
     "topics": [
       "agent",
       "ai",

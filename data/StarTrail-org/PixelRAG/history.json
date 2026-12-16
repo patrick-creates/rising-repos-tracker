@@ -1519,10 +1519,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 11470,
+    "stars": 11471,
     "forks": 1040,
     "watchers": 38,
-    "open_issues": 18,
+    "open_issues": 19,
     "description": "https://arxiv.org/abs/2606.28344. The end of web parsing. The beginning of scalable pixel-native search. link: https://pixelrag.ai/",
     "topics": [
       "agent",

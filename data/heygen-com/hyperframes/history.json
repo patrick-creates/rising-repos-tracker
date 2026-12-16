@@ -2060,10 +2060,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 106762,
-    "forks": 10087,
-    "watchers": 236,
-    "open_issues": 314,
+    "stars": 108101,
+    "forks": 10184,
+    "watchers": 240,
+    "open_issues": 324,
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "topics": [
       "agent-skills",

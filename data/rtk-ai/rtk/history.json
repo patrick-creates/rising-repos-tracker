@@ -2071,10 +2071,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 90011,
-    "forks": 5840,
-    "watchers": 209,
-    "open_issues": 1758,
+    "stars": 90095,
+    "forks": 5851,
+    "watchers": 210,
+    "open_issues": 1763,
     "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
     "topics": [
       "agentic-coding",

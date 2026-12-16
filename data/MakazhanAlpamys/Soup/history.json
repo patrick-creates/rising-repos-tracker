@@ -965,8 +965,8 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 11207,
-    "forks": 1854,
+    "stars": 11215,
+    "forks": 1855,
     "watchers": 66,
     "open_issues": 279,
     "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",

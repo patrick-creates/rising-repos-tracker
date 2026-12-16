@@ -1713,10 +1713,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 14676,
-    "forks": 1112,
+    "stars": 14677,
+    "forks": 1113,
     "watchers": 63,
-    "open_issues": 158,
+    "open_issues": 156,
     "description": "Personal memory across agents",
     "topics": [
       "agent-memory",

@@ -1955,10 +1955,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 202130,
-    "forks": 15492,
+    "stars": 202275,
+    "forks": 15515,
     "watchers": 619,
-    "open_issues": 948,
+    "open_issues": 953,
     "description": "Python tool for converting files and office documents to Markdown.",
     "topics": [
       "autogen",

@@ -1567,10 +1567,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 61544,
-    "forks": 7267,
+    "stars": 61606,
+    "forks": 7275,
     "watchers": 230,
-    "open_issues": 19,
+    "open_issues": 21,
     "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
     "topics": [
       "agent",

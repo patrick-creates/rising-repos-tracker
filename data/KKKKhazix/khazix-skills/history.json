@@ -1463,10 +1463,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 23878,
-    "forks": 2487,
+    "stars": 23942,
+    "forks": 2492,
     "watchers": 118,
-    "open_issues": 16,
+    "open_issues": 17,
     "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
     "topics": [
       "agent-skills",

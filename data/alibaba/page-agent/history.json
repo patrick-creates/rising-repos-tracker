@@ -1717,9 +1717,9 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 29792,
+    "stars": 29794,
     "forks": 2640,
-    "watchers": 94,
+    "watchers": 95,
     "open_issues": 112,
     "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
     "topics": [

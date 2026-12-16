@@ -1925,10 +1925,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 38403,
-    "forks": 3370,
+    "stars": 38420,
+    "forks": 3371,
     "watchers": 111,
-    "open_issues": 1304,
+    "open_issues": 1290,
     "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
     "topics": [
       "agent",

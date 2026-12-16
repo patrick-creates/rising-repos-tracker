@@ -400,10 +400,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 47525,
-    "forks": 10351,
+    "stars": 47599,
+    "forks": 10370,
     "watchers": 94,
-    "open_issues": 4106,
+    "open_issues": 4090,
     "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
     "topics": [
       "2api",

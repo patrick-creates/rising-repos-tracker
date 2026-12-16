@@ -201,10 +201,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 4284,
-    "forks": 501,
+    "stars": 4289,
+    "forks": 500,
     "watchers": 324,
-    "open_issues": 61,
+    "open_issues": 56,
     "description": "Self-hosted LLM router with a managed safety net. OpenAI-compatible. BYOK. Single-workspace. Streaming. For more advanced routing choose hosted OrcaRouter",
     "topics": [
       "ai-gateway",

@@ -2227,10 +2227,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 161557,
-    "forks": 10500,
+    "stars": 161829,
+    "forks": 10513,
     "watchers": 279,
-    "open_issues": 756,
+    "open_issues": 781,
     "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
     "topics": [
       "ai-tools",

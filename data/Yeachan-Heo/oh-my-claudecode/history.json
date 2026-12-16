@@ -1937,10 +1937,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 41369,
-    "forks": 3686,
+    "stars": 41375,
+    "forks": 3687,
     "watchers": 113,
-    "open_issues": 55,
+    "open_issues": 40,
     "description": "Teams-first Multi-agent orchestration for Claude Code",
     "topics": [
       "agentic-coding",

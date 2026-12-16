@@ -2175,10 +2175,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 81707,
-    "forks": 10330,
+    "stars": 81747,
+    "forks": 10349,
     "watchers": 490,
-    "open_issues": 1969,
+    "open_issues": 1973,
     "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
     "topics": [
       "agent-skills",

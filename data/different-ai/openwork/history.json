@@ -193,10 +193,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 24789,
-    "forks": 2540,
+    "stars": 24796,
+    "forks": 2541,
     "watchers": 90,
-    "open_issues": 466,
+    "open_issues": 469,
     "description": "The open-source alternative to Claude Cowork (powered by opencode)",
     "topics": [
       "ai-agent",

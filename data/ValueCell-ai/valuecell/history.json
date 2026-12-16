@@ -1709,10 +1709,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 11078,
-    "forks": 1804,
+    "stars": 11077,
+    "forks": 1803,
     "watchers": 83,
-    "open_issues": 78,
+    "open_issues": 76,
     "description": "ValueCell is a community-driven, multi-agent platform for financial applications.",
     "topics": [
       "agentic-ai",

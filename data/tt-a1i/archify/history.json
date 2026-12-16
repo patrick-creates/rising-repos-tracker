@@ -1133,10 +1133,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 110968,
-    "forks": 7617,
+    "stars": 111340,
+    "forks": 7647,
     "watchers": 245,
-    "open_issues": 382,
+    "open_issues": 383,
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
     "topics": [
       "agent-skills",

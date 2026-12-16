@@ -1067,10 +1067,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 30730,
-    "forks": 4482,
-    "watchers": 97,
-    "open_issues": 89,
+    "stars": 30768,
+    "forks": 4489,
+    "watchers": 98,
+    "open_issues": 90,
     "description": "Open source alternative to Semrush and Ahrefs",
     "topics": [
       "backlink-analysis",

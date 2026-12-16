@@ -1007,9 +1007,9 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 81136,
-    "forks": 6449,
-    "watchers": 314,
+    "stars": 81377,
+    "forks": 6472,
+    "watchers": 315,
     "open_issues": 5,
     "description": "Agent skill that removes signs of AI-generated writing from text",
     "topics": [

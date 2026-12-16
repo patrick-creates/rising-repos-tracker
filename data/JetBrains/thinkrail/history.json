@@ -671,10 +671,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 8607,
+    "stars": 8614,
     "forks": 569,
     "watchers": 24,
-    "open_issues": 223,
+    "open_issues": 224,
     "description": "ThinkRail is the agentic IDE that gets better every time you use it",
     "topics": [
       "agent",

@@ -1861,10 +1861,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 8720,
+    "stars": 8721,
     "forks": 850,
     "watchers": 37,
-    "open_issues": 40,
+    "open_issues": 41,
     "description": "The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. | evomap.ai",
     "topics": [
       "a2a",

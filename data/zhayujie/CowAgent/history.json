@@ -2175,10 +2175,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 48350,
-    "forks": 10472,
+    "stars": 48368,
+    "forks": 10476,
     "watchers": 310,
-    "open_issues": 61,
+    "open_issues": 64,
     "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
     "topics": [
       "ai",

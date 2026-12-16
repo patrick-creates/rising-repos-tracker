@@ -1917,10 +1917,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 17454,
-    "forks": 1579,
+    "stars": 17476,
+    "forks": 1581,
     "watchers": 34,
-    "open_issues": 1397,
+    "open_issues": 1412,
     "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
     "topics": [
       "ade",

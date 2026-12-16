@@ -2071,10 +2071,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 95009,
-    "forks": 14773,
-    "watchers": 529,
-    "open_issues": 372,
+    "stars": 95155,
+    "forks": 14790,
+    "watchers": 531,
+    "open_issues": 371,
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "topics": [
       "agent",

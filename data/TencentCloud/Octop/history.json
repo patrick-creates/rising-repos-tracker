@@ -739,10 +739,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 13539,
-    "forks": 1914,
+    "stars": 13576,
+    "forks": 1918,
     "watchers": 82,
-    "open_issues": 722,
+    "open_issues": 711,
     "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
     "topics": [
       "agent",

@@ -1653,10 +1653,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 12122,
+    "stars": 12125,
     "forks": 939,
     "watchers": 35,
-    "open_issues": 73,
+    "open_issues": 76,
     "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
     "topics": [
       "ai-coding",

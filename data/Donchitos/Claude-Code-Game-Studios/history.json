@@ -463,10 +463,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 43345,
-    "forks": 5729,
-    "watchers": 285,
-    "open_issues": 101,
+    "stars": 43422,
+    "forks": 5744,
+    "watchers": 284,
+    "open_issues": 102,
     "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
     "topics": [
       "ai-agents",

@@ -1531,10 +1531,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 17738,
-    "forks": 2591,
+    "stars": 17751,
+    "forks": 2594,
     "watchers": 39,
-    "open_issues": 105,
+    "open_issues": 106,
     "description": "MCP for xiaohongshu.com",
     "topics": [
       "mcp",

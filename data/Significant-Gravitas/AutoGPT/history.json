@@ -2155,10 +2155,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 188526,
-    "forks": 45783,
+    "stars": 188538,
+    "forks": 45779,
     "watchers": 1521,
-    "open_issues": 806,
+    "open_issues": 802,
     "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
     "topics": [
       "agentic-ai",

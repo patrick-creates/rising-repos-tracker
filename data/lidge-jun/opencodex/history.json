@@ -631,10 +631,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 19076,
-    "forks": 1603,
+    "stars": 19098,
+    "forks": 1605,
     "watchers": 30,
-    "open_issues": 175,
+    "open_issues": 177,
     "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
     "topics": [
       "ai-gateway",

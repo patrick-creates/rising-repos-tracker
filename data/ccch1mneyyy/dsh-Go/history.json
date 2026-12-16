@@ -563,10 +563,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 56847,
-    "forks": 2261,
-    "watchers": 123,
-    "open_issues": 1623,
+    "stars": 58742,
+    "forks": 2311,
+    "watchers": 128,
+    "open_issues": 1666,
     "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "topics": [
       "ai-agent",

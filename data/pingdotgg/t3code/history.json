@@ -485,10 +485,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 101883,
-    "forks": 17136,
-    "watchers": 151,
-    "open_issues": 5224,
+    "stars": 102621,
+    "forks": 17244,
+    "watchers": 152,
+    "open_issues": 5344,
     "description": "The best way to control Claude Code, Codex and more from any computer or phone",
     "topics": [
       "agent-orchestration",

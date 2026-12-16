@@ -1839,10 +1839,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 14099,
-    "forks": 998,
+    "stars": 14107,
+    "forks": 999,
     "watchers": 107,
-    "open_issues": 75,
+    "open_issues": 58,
     "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
     "topics": [
       "agent-memory",

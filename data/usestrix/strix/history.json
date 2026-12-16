@@ -2141,10 +2141,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 80623,
-    "forks": 9410,
+    "stars": 80711,
+    "forks": 9434,
     "watchers": 315,
-    "open_issues": 744,
+    "open_issues": 748,
     "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
     "topics": [
       "agents",

@@ -1859,10 +1859,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 77379,
-    "forks": 60044,
+    "stars": 77417,
+    "forks": 60060,
     "watchers": 287,
-    "open_issues": 47,
+    "open_issues": 49,
     "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
     "topics": [
       "a-stock",

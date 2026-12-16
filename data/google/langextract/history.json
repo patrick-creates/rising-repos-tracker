@@ -1963,8 +1963,8 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 39709,
-    "forks": 2797,
+    "stars": 39714,
+    "forks": 2796,
     "watchers": 166,
     "open_issues": 181,
     "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",

@@ -378,10 +378,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 9058,
-    "forks": 331,
+    "stars": 9067,
+    "forks": 337,
     "watchers": 15,
-    "open_issues": 279,
+    "open_issues": 291,
     "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
     "topics": [
       "accessibility",

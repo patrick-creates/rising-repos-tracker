@@ -645,10 +645,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 29084,
-    "forks": 2185,
+    "stars": 29129,
+    "forks": 2192,
     "watchers": 64,
-    "open_issues": 98,
+    "open_issues": 83,
     "description": "Computer use CLI for AI agents",
     "topics": [
       "accessibility",

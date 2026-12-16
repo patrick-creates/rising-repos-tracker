@@ -2197,11 +2197,11 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 51561,
-    "forks": 7515,
-    "watchers": 303,
-    "open_issues": 45,
-    "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "stars": 51596,
+    "forks": 7521,
+    "watchers": 301,
+    "open_issues": 5,
+    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "topics": [
       "agent-skills",
       "agentic-skills",

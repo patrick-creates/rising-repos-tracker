@@ -1861,10 +1861,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 186067,
-    "forks": 11975,
-    "watchers": 213,
-    "open_issues": 13483,
+    "stars": 188214,
+    "forks": 12143,
+    "watchers": 214,
+    "open_issues": 13883,
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "topics": [
       "agent-ide",

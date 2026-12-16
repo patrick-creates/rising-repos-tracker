@@ -1515,10 +1515,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 7109,
+    "stars": 7110,
     "forks": 597,
     "watchers": 126,
-    "open_issues": 300,
+    "open_issues": 301,
     "description": "OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence density",
     "topics": [
       "agent",

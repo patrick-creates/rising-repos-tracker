@@ -2267,10 +2267,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 163126,
-    "forks": 25843,
+    "stars": 163157,
+    "forks": 25855,
     "watchers": 854,
-    "open_issues": 1558,
+    "open_issues": 1581,
     "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
     "topics": [
       "agent",

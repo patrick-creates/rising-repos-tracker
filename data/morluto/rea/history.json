@@ -1077,10 +1077,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 500611,
-    "forks": 120049,
-    "watchers": 1866,
-    "open_issues": 1029,
+    "stars": 501492,
+    "forks": 120203,
+    "watchers": 1872,
+    "open_issues": 1174,
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "topics": [
       "agent-skills",

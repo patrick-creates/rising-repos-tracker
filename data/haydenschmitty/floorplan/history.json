@@ -463,10 +463,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 8343,
-    "forks": 783,
+    "stars": 8386,
+    "forks": 790,
     "watchers": 25,
-    "open_issues": 135,
+    "open_issues": 138,
     "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
     "topics": [
       "ai-coding",

@@ -1583,10 +1583,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 19852,
+    "stars": 19861,
     "forks": 2902,
-    "watchers": 64,
-    "open_issues": 1183,
+    "watchers": 65,
+    "open_issues": 1187,
     "description": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
     "topics": [
       "agent",

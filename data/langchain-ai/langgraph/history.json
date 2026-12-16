@@ -1921,10 +1921,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 46365,
-    "forks": 8067,
-    "watchers": 202,
-    "open_issues": 542,
+    "stars": 46392,
+    "forks": 8072,
+    "watchers": 201,
+    "open_issues": 545,
     "description": "Build resilient agents.",
     "topics": [
       "agents",

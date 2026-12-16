@@ -1917,10 +1917,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 23645,
-    "forks": 832,
+    "stars": 23656,
+    "forks": 835,
     "watchers": 51,
-    "open_issues": 9,
+    "open_issues": 8,
     "description": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. ",
     "topics": [
       "cli",

@@ -567,10 +567,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 12360,
-    "forks": 2255,
+    "stars": 12405,
+    "forks": 2261,
     "watchers": 117,
-    "open_issues": 56,
+    "open_issues": 58,
     "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
     "topics": [
       "agent",

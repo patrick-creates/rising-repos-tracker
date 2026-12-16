@@ -1921,10 +1921,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 18604,
-    "forks": 4570,
+    "stars": 18625,
+    "forks": 4586,
     "watchers": 76,
-    "open_issues": 67,
+    "open_issues": 68,
     "description": "Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems. Built for enterprise, Memori works with the data infrastructure you already run, no rip-and-replace, and deploys across managed cloud, single-tenant cloud, VPC, and on-premises.",
     "topics": [
       "agent",

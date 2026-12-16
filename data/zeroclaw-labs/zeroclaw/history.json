@@ -1854,10 +1854,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 33788,
-    "forks": 5094,
+    "stars": 33797,
+    "forks": 5095,
     "watchers": 84,
-    "open_issues": 1364,
+    "open_issues": 1393,
     "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
     "topics": [
       "agent",

@@ -1573,10 +1573,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 47490,
-    "forks": 1841,
-    "watchers": 506,
-    "open_issues": 13,
+    "stars": 47484,
+    "forks": 1843,
+    "watchers": 505,
+    "open_issues": 14,
     "description": "Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds.",
     "topics": [
       "agent-evaluation",

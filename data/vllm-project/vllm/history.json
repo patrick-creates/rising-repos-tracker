@@ -2293,10 +2293,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 98901,
-    "forks": 26281,
-    "watchers": 622,
-    "open_issues": 12719,
+    "stars": 98947,
+    "forks": 26328,
+    "watchers": 623,
+    "open_issues": 12778,
     "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
     "topics": [
       "amd",

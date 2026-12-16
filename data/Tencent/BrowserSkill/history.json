@@ -747,10 +747,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 11098,
-    "forks": 828,
+    "stars": 11116,
+    "forks": 829,
     "watchers": 28,
-    "open_issues": 130,
+    "open_issues": 129,
     "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
     "topics": [
       "agent",

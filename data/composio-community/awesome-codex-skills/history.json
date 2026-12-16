@@ -1429,10 +1429,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 17602,
+    "stars": 17605,
     "forks": 1855,
-    "watchers": 46,
-    "open_issues": 420,
+    "watchers": 45,
+    "open_issues": 422,
     "description": "A curated list of practical Codex skills for automating workflows across the Codex CLI and API.",
     "topics": [
       "awesome",

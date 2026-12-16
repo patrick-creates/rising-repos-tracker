@@ -2141,10 +2141,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 66557,
-    "forks": 9947,
+    "stars": 66689,
+    "forks": 9967,
     "watchers": 410,
-    "open_issues": 37,
+    "open_issues": 41,
     "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
     "topics": [
       "agent-skills",

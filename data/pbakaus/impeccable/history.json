@@ -519,10 +519,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 126960,
-    "forks": 7750,
+    "stars": 127209,
+    "forks": 7765,
     "watchers": 216,
-    "open_issues": 70,
+    "open_issues": 71,
     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
     "topics": [
       "agent-skills",

@@ -2029,10 +2029,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 82139,
-    "forks": 6511,
+    "stars": 82164,
+    "forks": 6515,
     "watchers": 217,
-    "open_issues": 349,
+    "open_issues": 355,
     "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
     "topics": [
       "agent",

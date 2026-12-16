@@ -1889,10 +1889,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 56141,
-    "forks": 6418,
+    "stars": 56165,
+    "forks": 6419,
     "watchers": 407,
-    "open_issues": 387,
+    "open_issues": 388,
     "description": "Port of OpenAI's Whisper model in C/C++",
     "topics": [
       "inference",

@@ -1189,10 +1189,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 32966,
-    "forks": 3941,
-    "watchers": 71,
-    "open_issues": 142,
+    "stars": 33039,
+    "forks": 3950,
+    "watchers": 68,
+    "open_issues": 143,
     "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
     "topics": [
       "agentic-ai",

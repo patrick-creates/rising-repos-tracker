@@ -1773,10 +1773,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 32022,
-    "forks": 4556,
+    "stars": 32037,
+    "forks": 4558,
     "watchers": 141,
-    "open_issues": 274,
+    "open_issues": 283,
     "description": "The batteries-included agent harness.",
     "topics": [
       "ai",

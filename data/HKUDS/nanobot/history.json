@@ -2253,10 +2253,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 50777,
-    "forks": 8824,
+    "stars": 50791,
+    "forks": 8828,
     "watchers": 215,
-    "open_issues": 641,
+    "open_issues": 653,
     "description": "Your lightweight open-source personal agent.",
     "topics": [
       "agent-framework",

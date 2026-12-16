@@ -2253,10 +2253,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 67210,
-    "forks": 13407,
+    "stars": 67212,
+    "forks": 13409,
     "watchers": 482,
-    "open_issues": 12,
+    "open_issues": 8,
     "description": "The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3",
     "topics": [
       "chatbot",

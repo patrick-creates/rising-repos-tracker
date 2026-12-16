@@ -1891,10 +1891,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 12650,
-    "forks": 1144,
+    "stars": 12656,
+    "forks": 1146,
     "watchers": 55,
-    "open_issues": 113,
+    "open_issues": 112,
     "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
     "topics": [
       "agent",

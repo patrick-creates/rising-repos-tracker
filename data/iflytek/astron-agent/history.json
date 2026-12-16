@@ -1835,10 +1835,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 8954,
+    "stars": 8956,
     "forks": 920,
     "watchers": 77,
-    "open_issues": 84,
+    "open_issues": 85,
     "description": "Enterprise-grade, commercial-friendly agentic workflow platform for building next-generation SuperAgents.",
     "topics": [
       "agent",

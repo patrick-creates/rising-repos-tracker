@@ -1907,9 +1907,9 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 129682,
-    "forks": 8799,
-    "watchers": 295,
+    "stars": 129897,
+    "forks": 8816,
+    "watchers": 294,
     "open_issues": 40,
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
     "topics": [

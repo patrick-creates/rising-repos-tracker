@@ -1747,9 +1747,9 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 47291,
-    "forks": 9922,
-    "watchers": 443,
+    "stars": 47367,
+    "forks": 9971,
+    "watchers": 446,
     "open_issues": 70,
     "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
     "topics": [

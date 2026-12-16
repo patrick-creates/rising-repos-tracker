@@ -407,10 +407,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 7110,
-    "forks": 2447,
+    "stars": 7109,
+    "forks": 2446,
     "watchers": 57,
-    "open_issues": 7,
+    "open_issues": 8,
     "description": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
     "topics": [
       "agent-framework",

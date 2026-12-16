@@ -1861,10 +1861,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 14421,
-    "forks": 2942,
+    "stars": 14442,
+    "forks": 2945,
     "watchers": 89,
-    "open_issues": 44,
+    "open_issues": 45,
     "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
     "topics": [
       "agentic-ai",

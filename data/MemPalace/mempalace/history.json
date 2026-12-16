@@ -1889,10 +1889,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 60954,
-    "forks": 7688,
+    "stars": 60960,
+    "forks": 7691,
     "watchers": 308,
-    "open_issues": 746,
+    "open_issues": 752,
     "description": "The best-benchmarked open-source AI memory system. And it's free.",
     "topics": [
       "ai",

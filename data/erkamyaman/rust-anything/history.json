@@ -421,10 +421,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 16928,
-    "forks": 1439,
-    "watchers": 47,
-    "open_issues": 31,
+    "stars": 17043,
+    "forks": 1440,
+    "watchers": 46,
+    "open_issues": 6,
     "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
     "topics": [
       "agent-skills",

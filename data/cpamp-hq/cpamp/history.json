@@ -185,10 +185,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 4154,
-    "forks": 473,
+    "stars": 4155,
+    "forks": 474,
     "watchers": 2,
-    "open_issues": 33,
+    "open_issues": 32,
     "description": "A self-hosted CPA / CLIProxyAPI management panel and AI gateway observability dashboard for requests, usage, cost, quota, failures, and account health.",
     "topics": [
       "ai-gateway",

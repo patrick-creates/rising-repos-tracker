@@ -1067,10 +1067,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 20040,
-    "forks": 696,
+    "stars": 20290,
+    "forks": 697,
     "watchers": 55,
-    "open_issues": 196,
+    "open_issues": 194,
     "description": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
     "topics": [
       "agent",

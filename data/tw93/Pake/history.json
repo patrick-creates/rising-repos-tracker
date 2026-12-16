@@ -2201,10 +2201,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 64484,
-    "forks": 13150,
+    "stars": 64504,
+    "forks": 13154,
     "watchers": 275,
-    "open_issues": 1,
+    "open_issues": 4,
     "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
     "topics": [
       "chatgpt",

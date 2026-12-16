@@ -779,10 +779,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 18403,
-    "forks": 2340,
+    "stars": 18412,
+    "forks": 2342,
     "watchers": 71,
-    "open_issues": 45,
+    "open_issues": 27,
     "description": "The open-source agent for CI/CD reliability.",
     "topics": [
       "alerting",

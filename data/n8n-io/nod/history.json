@@ -421,10 +421,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 7588,
-    "forks": 1122,
+    "stars": 7616,
+    "forks": 1128,
     "watchers": 23,
-    "open_issues": 416,
+    "open_issues": 420,
     "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
     "topics": [
       "agents",

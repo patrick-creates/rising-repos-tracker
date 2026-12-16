@@ -421,10 +421,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 16187,
-    "forks": 1255,
+    "stars": 16201,
+    "forks": 1254,
     "watchers": 45,
-    "open_issues": 12,
+    "open_issues": 13,
     "description": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.",
     "topics": [
       "chatgpt",

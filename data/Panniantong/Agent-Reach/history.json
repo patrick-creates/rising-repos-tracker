@@ -2007,10 +2007,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 120659,
-    "forks": 10955,
-    "watchers": 366,
-    "open_issues": 235,
+    "stars": 121261,
+    "forks": 11001,
+    "watchers": 365,
+    "open_issues": 237,
     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "topics": [
       "agent-infrastructure",

@@ -1963,10 +1963,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 53562,
-    "forks": 13154,
+    "stars": 53625,
+    "forks": 13163,
     "watchers": 170,
-    "open_issues": 1257,
+    "open_issues": 1261,
     "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
     "topics": [
       "ai-gateway",

@@ -1843,10 +1843,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 41209,
-    "forks": 4901,
+    "stars": 41254,
+    "forks": 4921,
     "watchers": 105,
-    "open_issues": 1672,
+    "open_issues": 1840,
     "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
     "topics": [
       "ai-agent",

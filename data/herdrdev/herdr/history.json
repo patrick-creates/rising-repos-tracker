@@ -1809,10 +1809,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 55575,
-    "forks": 4469,
+    "stars": 55637,
+    "forks": 4479,
     "watchers": 118,
-    "open_issues": 599,
+    "open_issues": 603,
     "description": "the runtime your coding agents live on",
     "topics": [
       "agent",

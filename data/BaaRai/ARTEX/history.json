@@ -421,10 +421,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 42893,
-    "forks": 15426,
-    "watchers": 272,
-    "open_issues": 192,
+    "stars": 43657,
+    "forks": 15725,
+    "watchers": 274,
+    "open_issues": 216,
     "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "topics": [
       "ai",

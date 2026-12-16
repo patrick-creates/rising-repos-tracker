@@ -365,9 +365,9 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 38714,
-    "forks": 3611,
-    "watchers": 134,
+    "stars": 38897,
+    "forks": 3628,
+    "watchers": 135,
     "open_issues": 12,
     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
     "topics": [

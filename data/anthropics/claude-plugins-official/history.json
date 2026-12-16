@@ -1699,10 +1699,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 49952,
-    "forks": 5312,
-    "watchers": 288,
-    "open_issues": 1368,
+    "stars": 50002,
+    "forks": 5316,
+    "watchers": 287,
+    "open_issues": 1374,
     "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
     "topics": [
       "claude-code",

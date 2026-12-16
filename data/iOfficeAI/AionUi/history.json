@@ -2141,10 +2141,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 34874,
-    "forks": 3661,
+    "stars": 34882,
+    "forks": 3662,
     "watchers": 144,
-    "open_issues": 918,
+    "open_issues": 919,
     "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
     "topics": [
       "acp",

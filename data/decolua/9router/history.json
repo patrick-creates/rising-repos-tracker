@@ -2029,10 +2029,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 33473,
-    "forks": 6529,
+    "stars": 33478,
+    "forks": 6537,
     "watchers": 130,
-    "open_issues": 3040,
+    "open_issues": 3057,
     "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
     "topics": [
       "ai-agents",

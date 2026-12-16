@@ -2163,10 +2163,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 161165,
-    "forks": 23361,
-    "watchers": 685,
-    "open_issues": 208,
+    "stars": 161235,
+    "forks": 23373,
+    "watchers": 686,
+    "open_issues": 212,
     "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
     "topics": [
       "ai",

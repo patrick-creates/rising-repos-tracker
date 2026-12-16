@@ -610,10 +610,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 9289,
-    "forks": 678,
-    "watchers": 31,
-    "open_issues": 64,
+    "stars": 9324,
+    "forks": 679,
+    "watchers": 32,
+    "open_issues": 65,
     "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
     "topics": [
       "agentic-ai",

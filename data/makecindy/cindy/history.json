@@ -727,10 +727,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 11240,
-    "forks": 1542,
+    "stars": 11263,
+    "forks": 1549,
     "watchers": 30,
-    "open_issues": 3129,
+    "open_issues": 3088,
     "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
     "topics": [
       "agent",

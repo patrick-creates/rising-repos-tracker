@@ -1223,10 +1223,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 11804,
-    "forks": 1055,
+    "stars": 11810,
+    "forks": 1056,
     "watchers": 34,
-    "open_issues": 239,
+    "open_issues": 241,
     "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
     "topics": [
       "ai-agents",

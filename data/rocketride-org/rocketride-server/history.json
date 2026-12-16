@@ -1113,10 +1113,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 19864,
-    "forks": 8563,
+    "stars": 19857,
+    "forks": 8557,
     "watchers": 11,
-    "open_issues": 793,
+    "open_issues": 796,
     "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
     "topics": [
       "agent-framework",

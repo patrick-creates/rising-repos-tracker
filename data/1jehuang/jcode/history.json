@@ -1597,10 +1597,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 22630,
-    "forks": 2673,
+    "stars": 22642,
+    "forks": 2677,
     "watchers": 110,
-    "open_issues": 1144,
+    "open_issues": 1145,
     "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
     "topics": [
       "ai",

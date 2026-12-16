@@ -1997,10 +1997,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 30945,
-    "forks": 2766,
+    "stars": 30955,
+    "forks": 2769,
     "watchers": 81,
-    "open_issues": 325,
+    "open_issues": 324,
     "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
     "topics": [
       "agentmemory",

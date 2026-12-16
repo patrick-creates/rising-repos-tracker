@@ -1955,10 +1955,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 155701,
-    "forks": 13972,
+    "stars": 155830,
+    "forks": 13988,
     "watchers": 754,
-    "open_issues": 280,
+    "open_issues": 287,
     "description": "💫 Toolkit to help you get started with SDD or any other process!",
     "topics": [
       "ai",

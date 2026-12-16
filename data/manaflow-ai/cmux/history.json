@@ -1753,10 +1753,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 29200,
-    "forks": 2741,
+    "stars": 29209,
+    "forks": 2746,
     "watchers": 40,
-    "open_issues": 15635,
+    "open_issues": 15689,
     "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
     "topics": [
       "amp",

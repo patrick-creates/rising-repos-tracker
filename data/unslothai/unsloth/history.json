@@ -2253,11 +2253,11 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 84222,
-    "forks": 7945,
+    "stars": 84338,
+    "forks": 7956,
     "watchers": 397,
-    "open_issues": 914,
-    "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "open_issues": 929,
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
     "topics": [
       "agent",
       "ai",

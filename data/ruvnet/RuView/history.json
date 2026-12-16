@@ -2171,10 +2171,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 107476,
-    "forks": 13995,
-    "watchers": 948,
-    "open_issues": 670,
+    "stars": 107552,
+    "forks": 14009,
+    "watchers": 945,
+    "open_issues": 425,
     "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
     "topics": [
       "claude",

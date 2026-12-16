@@ -1256,7 +1256,7 @@
   {
     "date": "2026-12-16",
     "stars": 6932,
-    "forks": 386,
+    "forks": 387,
     "watchers": 23,
     "open_issues": 11,
     "description": "Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly.",

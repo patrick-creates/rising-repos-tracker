@@ -1302,10 +1302,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 128489,
-    "forks": 14457,
-    "watchers": 417,
-    "open_issues": 69,
+    "stars": 128879,
+    "forks": 14505,
+    "watchers": 420,
+    "open_issues": 72,
     "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
     "topics": [
       "ai",

@@ -1993,10 +1993,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 126920,
-    "forks": 7429,
+    "stars": 127037,
+    "forks": 7438,
     "watchers": 270,
-    "open_issues": 161,
+    "open_issues": 173,
     "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
     "topics": [
       "ai",

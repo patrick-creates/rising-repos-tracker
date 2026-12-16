@@ -2029,10 +2029,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 41193,
-    "forks": 2726,
-    "watchers": 132,
-    "open_issues": 52,
+    "stars": 41663,
+    "forks": 2767,
+    "watchers": 131,
+    "open_issues": 23,
     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "topics": [
       "antigravity",

@@ -1387,10 +1387,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 9270,
-    "forks": 1141,
+    "stars": 9284,
+    "forks": 1142,
     "watchers": 29,
-    "open_issues": 13,
+    "open_issues": 14,
     "description": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
     "topics": [
       "agentic-ai",

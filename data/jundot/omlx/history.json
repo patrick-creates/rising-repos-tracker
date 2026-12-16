@@ -1657,10 +1657,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 25800,
-    "forks": 2519,
-    "watchers": 118,
-    "open_issues": 601,
+    "stars": 25850,
+    "forks": 2521,
+    "watchers": 120,
+    "open_issues": 585,
     "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "topics": [
       "apple-silicon",

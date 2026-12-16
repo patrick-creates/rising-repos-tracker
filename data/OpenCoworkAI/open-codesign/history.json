@@ -631,10 +631,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 8350,
-    "forks": 899,
+    "stars": 8351,
+    "forks": 898,
     "watchers": 33,
-    "open_issues": 86,
+    "open_issues": 93,
     "description": "Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.",
     "topics": [
       "ai-design",

@@ -1851,10 +1851,10 @@
   },
   {
     "date": "2026-12-16",
-    "stars": 43707,
-    "forks": 3698,
+    "stars": 43744,
+    "forks": 3705,
     "watchers": 115,
-    "open_issues": 1899,
+    "open_issues": 1920,
     "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
     "topics": [
       "agent-context",
