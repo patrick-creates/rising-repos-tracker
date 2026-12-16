@@ -2138,5 +2138,35 @@
       "opencode",
       "skills"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "stars": 58938,
+    "forks": 4095,
+    "watchers": 251,
+    "open_issues": 0,
+    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+    "topics": [
+      "agents",
+      "agentskills",
+      "bases",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "cli",
+      "codex",
+      "defuddle",
+      "grok-bot",
+      "hermes",
+      "jsoncanvas",
+      "knap",
+      "markdown",
+      "md",
+      "obsidian",
+      "openclaw",
+      "opencode",
+      "skills"
+    ]
   }
 ]

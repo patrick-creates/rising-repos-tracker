@@ -1826,5 +1826,23 @@
       "voice-clone",
       "whisper"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "stars": 62959,
+    "forks": 8006,
+    "watchers": 261,
+    "open_issues": 521,
+    "description": "The open-source AI voice studio. Clone, dictate, create.",
+    "topics": [
+      "ai",
+      "cuda",
+      "mlx",
+      "qwen3-tts",
+      "qwen3-tts-ui",
+      "voice-ai",
+      "voice-clone",
+      "whisper"
+    ]
   }
 ]

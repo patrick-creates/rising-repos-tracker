@@ -1064,5 +1064,26 @@
       "security-workflow",
       "supply-chain-security"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "stars": 29803,
+    "forks": 2716,
+    "watchers": 107,
+    "open_issues": 299,
+    "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+    "topics": [
+      "agent-security",
+      "agent-skills",
+      "agentic-ai",
+      "ai-security",
+      "claude-code",
+      "mcp",
+      "prompt-injection",
+      "security-scanner",
+      "security-tools",
+      "security-workflow",
+      "supply-chain-security"
+    ]
   }
 ]

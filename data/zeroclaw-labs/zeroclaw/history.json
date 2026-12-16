@@ -1851,5 +1851,28 @@
       "self-hosted",
       "zeroclaw"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "stars": 33788,
+    "forks": 5094,
+    "watchers": 84,
+    "open_issues": 1364,
+    "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
+    "topics": [
+      "agent",
+      "agentic",
+      "ai",
+      "ai-assistant",
+      "hermes-agent",
+      "infra",
+      "llm",
+      "ml",
+      "openclaw",
+      "os",
+      "rust",
+      "self-hosted",
+      "zeroclaw"
+    ]
   }
 ]

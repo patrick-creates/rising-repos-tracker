@@ -1710,5 +1710,25 @@
       "sandbox",
       "skills"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "stars": 14676,
+    "forks": 1112,
+    "watchers": 63,
+    "open_issues": 158,
+    "description": "Personal memory across agents",
+    "topics": [
+      "agent-memory",
+      "claude-skills",
+      "harness",
+      "loop-engineering",
+      "mcp",
+      "memory",
+      "openclaw",
+      "openclaw-skills",
+      "sandbox",
+      "skills"
+    ]
   }
 ]

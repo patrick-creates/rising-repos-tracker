@@ -25,14 +25,14 @@ Built and maintained by [Telosignal](https://www.telosignal.com/).
 <!-- AUTOGEN-STATS-START -->
 ## 📊 Current snapshot
 
-> Auto-updated daily — last refreshed 2026-12-14
+> Auto-updated daily — last refreshed 2026-12-16
 
 | Metric | Value |
 |---|---|
-| Repos tracked | **255** (53 stalled 💤) |
-| Total stars | **13,085,247** |
-| Total forks | **1,879,197** |
-| Fastest growing | **orca** (+1937.8/day) |
+| Repos tracked | **255** (56 stalled 💤) |
+| Total stars | **13,118,422** |
+| Total forks | **1,882,304** |
+| Fastest growing | **orca** (+1989.5/day) |
 
 ### 🔥 Top 5 by velocity
 
@@ -40,11 +40,11 @@ Built and maintained by [Telosignal](https://www.telosignal.com/).
 
 | # | Repo | Stars | Stars/day (30d) |
 |---|---|---:|---:|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 182,781 | +1937.8 |
-| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 100,596 | +1368.7 |
-| 3 | [morluto/rea](https://github.com/morluto/rea) ⚠️ | 499,473 | +1359.1 |
-| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 41,511 | +1063.9 |
-| 5 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ⚠️ | 54,070 | +1057.0 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 186,067 | +1989.5 |
+| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 101,883 | +1320.4 |
+| 3 | [morluto/rea](https://github.com/morluto/rea) | 500,611 | +1245.5 |
+| 4 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ⚠️ | 56,847 | +1079.1 |
+| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 42,893 | +1017.3 |
 
 ### 🆕 Recently added
 
@@ -102,260 +102,260 @@ graph LR
 
 | Repo | Stars | Forks | Stars/day (30d) |
 |---|---:|---:|---:|
-| [morluto/rea](https://github.com/morluto/rea) ⚠️ | 499,473 | 119,898 | +1359.1 |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,177 | 83,229 | +58.3 |
-| [obra/superpowers](https://github.com/obra/superpowers) | 337,853 | 30,174 | +681.1 |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 322,905 | 47,247 | +675.3 |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 272,255 | 62,496 | +299.0 |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 213,148 | 12,719 | +751.9 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 201,902 | 15,472 | +219.4 |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,519 | 45,789 | +16.5 |
-| [stablyai/orca](https://github.com/stablyai/orca) | 182,781 | 11,784 | +1937.8 |
-| [f/prompts.chat](https://github.com/f/prompts.chat) | 180,038 | 22,866 | +94.8 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 163,751 | 17,197 | +482.2 |
-| [langgenius/dify](https://github.com/langgenius/dify) | 163,068 | 25,812 | +64.1 |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 161,235 | 10,487 | +229.3 |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 161,078 | 23,343 | +81.6 |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 160,947 | 15,533 | +449.2 |
-| [github/spec-kit](https://github.com/github/spec-kit) | 155,557 | 13,957 | +193.4 |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,801 | 25,294 | +43.7 |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 129,297 | 8,781 | +466.2 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 127,854 | 14,376 | +584.6 |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 126,765 | 7,419 | +232.7 |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 126,546 | 7,745 | +555.1 |
-| [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 125,415 | 67,802 | +64.5 |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 122,920 | 10,765 | +198.7 |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 121,918 | 20,373 | +270.5 |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 120,334 | 10,923 | +288.4 |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 112,247 | 12,605 | +155.2 |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 110,302 | 7,611 | +465.5 |
-| [ruvnet/RuView](https://github.com/ruvnet/RuView) | 107,400 | 13,986 | +104.7 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 103,979 | 9,910 | +661.2 |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 100,596 | 16,951 | +1368.7 |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,833 | 26,210 | +63.9 |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 98,316 | 2,843 | +821.4 |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95,550 | 12,840 | +69.8 |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 94,744 | 14,845 | +137.4 |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 94,095 | 14,945 | +226.6 |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 89,932 | 11,231 | +98.6 |
-| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 89,884 | 5,824 | +111.3 |
-| [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) 💤 | 88,973 | 58,247 | +0.4 |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 88,530 | 16,087 | +202.1 |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 87,630 | 12,017 | +241.4 |
-| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 86,675 | 16,426 | +38.9 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 84,451 | 7,650 | +561.3 |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 84,332 | 9,920 | +88.7 |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84,024 | 7,930 | +151.6 |
-| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 83,252 | 15,005 | +149.7 |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 82,083 | 6,500 | +81.8 |
-| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 81,671 | 12,982 | +42.3 |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 81,650 | 10,308 | +72.6 |
-| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 80,805 | 8,830 | +25.2 |
-| [blader/humanizer](https://github.com/blader/humanizer) | 80,727 | 6,411 | +390.8 |
-| [usestrix/strix](https://github.com/usestrix/strix) | 80,450 | 9,401 | +165.5 |
-| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | 78,093 | 13,251 | +33.0 |
-| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 77,342 | 60,032 | +175.7 |
-| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 77,081 | 5,280 | +74.9 |
-| [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 75,976 | 24,008 | +143.8 |
-| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 74,659 | 12,219 | +109.0 |
-| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,523 | 5,870 | +20.6 |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 69,892 | 6,916 | +28.1 |
-| [xtekky/gpt4free](https://github.com/xtekky/gpt4free) 💤 | 67,210 | 13,408 | +5.1 |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 66,325 | 9,905 | +202.9 |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,046 | 14,087 | +60.1 |
-| [tw93/Pake](https://github.com/tw93/Pake) | 64,455 | 13,150 | +28.8 |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,649 | 5,044 | +258.5 |
-| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 62,839 | 7,992 | +74.2 |
-| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 61,518 | 7,251 | +117.8 |
-| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 60,938 | 7,683 | +12.8 |
-| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 60,791 | 4,601 | +130.9 |
-| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 60,667 | 9,280 | +71.2 |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 60,554 | 5,269 | +113.7 |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 60,038 | 5,091 | +68.8 |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59,421 | 4,704 | +279.4 |
-| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 58,815 | 4,090 | +213.9 |
-| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 56,116 | 6,427 | +31.0 |
-| [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) 💤 | 55,616 | 25,083 | +1.5 |
-| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 55,489 | 4,469 | +152.6 |
-| [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 54,077 | 11,244 | +43.3 |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ⚠️ | 54,070 | 2,198 | +1057.0 |
-| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 53,490 | 13,139 | +52.7 |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 51,507 | 7,502 | +60.7 |
-| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 50,766 | 8,826 | +23.0 |
-| [Aider-AI/aider](https://github.com/Aider-AI/aider) | 50,471 | 5,181 | +11.8 |
-| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 50,017 | 4,162 | +46.5 |
-| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 49,884 | 5,301 | +87.7 |
-| [yetone/magpie](https://github.com/yetone/magpie) | 48,712 | 4,571 | +411.4 |
-| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 48,415 | 3,819 | +50.6 |
-| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 48,342 | 10,468 | +13.9 |
-| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 48,216 | 9,952 | +36.6 |
-| [chatanywhere/GPT_API_free](https://github.com/chatanywhere/GPT_API_free) | 47,623 | 2,785 | +52.7 |
-| [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 47,497 | 1,840 | +68.0 |
-| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | 47,439 | 10,340 | +44.2 |
-| [p-e-w/heretic](https://github.com/p-e-w/heretic) | 47,135 | 9,836 | +218.6 |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 46,323 | 8,049 | +45.8 |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,658 | 3,690 | +47.8 |
-| [wshobson/agents](https://github.com/wshobson/agents) | 43,581 | 4,615 | +36.0 |
-| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 43,225 | 5,708 | +120.4 |
-| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | 43,175 | 4,252 | +16.0 |
-| [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | 42,750 | 4,421 | +14.0 |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,124 | 5,580 | +32.5 |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 41,511 | 14,999 | +1063.9 |
-| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 41,356 | 3,685 | +18.0 |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) 💤 | 41,252 | 3,587 | +2.6 |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 41,148 | 4,882 | +71.9 |
-| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 41,129 | 6,056 | +66.7 |
-| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 40,715 | 2,929 | +57.7 |
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 40,351 | 4,331 | +84.1 |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 40,258 | 2,723 | +206.3 |
-| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40,073 | 6,506 | +62.4 |
-| [mindsdb/mindshub](https://github.com/mindsdb/mindshub) 💤 | 39,911 | 6,227 | +1.6 |
-| [google/langextract](https://github.com/google/langextract) | 39,701 | 2,795 | +13.0 |
-| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 39,472 | 5,640 | +68.5 |
-| [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | 39,027 | 3,499 | +20.5 |
-| [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 38,784 | 3,368 | +35.0 |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 38,411 | 3,585 | +619.6 |
-| [songquanpeng/one-api](https://github.com/songquanpeng/one-api) 💤 | 37,563 | 6,885 | +4.4 |
-| [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 37,563 | 4,608 | +48.2 |
-| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) 💤 | 35,962 | 2,646 | — |
-| [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 35,842 | 4,622 | +221.9 |
-| [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 34,852 | 3,660 | +19.5 |
-| [Twigpine/openclaude](https://github.com/Twigpine/openclaude) | 34,793 | 9,136 | +14.2 |
-| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 34,493 | 2,611 | +80.0 |
-| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 34,045 | 2,340 | +25.6 |
-| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,775 | 5,094 | +13.8 |
-| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 33,457 | 3,270 | +79.3 |
-| [decolua/9router](https://github.com/decolua/9router) | 33,446 | 6,552 | +34.8 |
-| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 33,303 | 3,939 | +118.0 |
-| [t8y2/dbx](https://github.com/t8y2/dbx) | 33,211 | 3,024 | +95.9 |
-| [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | 33,173 | 3,019 | +13.7 |
-| [googleworkspace/cli](https://github.com/googleworkspace/cli) | 32,775 | 2,042 | +15.5 |
-| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 32,003 | 4,552 | +24.1 |
-| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,504 | 3,102 | +20.2 |
-| [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) | 30,928 | 2,765 | +19.0 |
-| [every-app/open-seo](https://github.com/every-app/open-seo) | 30,642 | 4,469 | +99.1 |
-| [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | 30,534 | 3,381 | +104.4 |
-| [alibaba/page-agent](https://github.com/alibaba/page-agent) 💤 | 29,811 | 2,639 | +4.2 |
-| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 29,739 | 3,942 | +455.0 |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 29,711 | 2,711 | +124.8 |
-| [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) 💤 | 29,390 | 1,363 | +6.3 |
-| [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29,183 | 2,742 | +12.9 |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 29,002 | 2,178 | +181.3 |
-| [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | 28,993 | 3,095 | +10.2 |
-| [voideditor/void](https://github.com/voideditor/void) 💤 | 28,685 | 2,664 | — |
-| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28,579 | 2,359 | +17.8 |
-| [xerj-org/xerj](https://github.com/xerj-org/xerj) | 27,288 | 1,408 | +274.4 |
-| [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,186 | 3,141 | +82.8 |
-| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 27,163 | 2,027 | +213.9 |
-| [zai-org/Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) 💤 | 26,777 | 4,072 | +6.2 |
-| [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 26,662 | 3,655 | +178.1 |
-| [pascalorg/editor](https://github.com/pascalorg/editor) | 26,230 | 3,280 | +24.1 |
-| [jundot/omlx](https://github.com/jundot/omlx) | 25,739 | 2,509 | +70.4 |
-| [toon-format/toon](https://github.com/toon-format/toon) 💤 | 25,714 | 1,132 | +2.7 |
-| [different-ai/openwork](https://github.com/different-ai/openwork) | 24,777 | 2,541 | +9.7 |
-| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 23,809 | 2,498 | +52.1 |
-| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 23,744 | 2,328 | +19.6 |
-| [pranshuparmar/witr](https://github.com/pranshuparmar/witr) | 23,636 | 832 | +21.3 |
-| [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 22,721 | 3,617 | +21.5 |
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 22,605 | 2,670 | +28.2 |
-| [winfunc/opcode](https://github.com/winfunc/opcode) 💤 | 22,501 | 1,706 | +1.7 |
-| [NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production) 💤 | 22,079 | 2,916 | +6.0 |
-| [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) 💤 | 21,849 | 3,146 | +1.1 |
-| [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools) | 21,578 | 1,979 | +53.5 |
-| [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) | 20,937 | 2,615 | +35.3 |
-| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 20,861 | 1,653 | +55.9 |
-| [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) | 20,782 | 717 | +63.8 |
-| [datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe) 💤 | 20,665 | 1,995 | +8.2 |
-| [tanweai/pua](https://github.com/tanweai/pua) 💤 | 19,995 | 1,223 | +5.2 |
-| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 19,904 | 1,997 | +119.4 |
-| [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) 💤 | 19,867 | 8,561 | — |
-| [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) | 19,838 | 2,902 | +10.8 |
-| [browser-use/browser-harness](https://github.com/browser-use/browser-harness) | 19,482 | 1,936 | +13.5 |
-| [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) 💤 | 19,109 | 1,747 | +5.2 |
-| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | 19,058 | 1,681 | +15.9 |
-| [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | 18,569 | 4,549 | +33.3 |
-| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | 18,429 | 1,833 | +28.6 |
-| [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | 18,389 | 2,341 | +185.4 |
-| [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) 💤 | 18,305 | 2,279 | +1.7 |
+| [morluto/rea](https://github.com/morluto/rea) | 500,611 | 120,049 | +1245.5 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 396,256 | 83,209 | +56.3 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 338,522 | 30,207 | +672.3 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323,495 | 47,316 | +643.0 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 273,031 | 62,567 | +307.8 |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 213,947 | 12,698 | +736.4 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 202,130 | 15,492 | +215.2 |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,526 | 45,783 | +15.6 |
+| [stablyai/orca](https://github.com/stablyai/orca) | 186,067 | 11,975 | +1989.5 |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | 180,100 | 22,869 | +82.4 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 164,148 | 17,232 | +463.8 |
+| [langgenius/dify](https://github.com/langgenius/dify) | 163,126 | 25,843 | +61.9 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 161,557 | 10,500 | +222.5 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 161,397 | 15,579 | +420.9 |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 161,165 | 23,361 | +78.4 |
+| [github/spec-kit](https://github.com/github/spec-kit) | 155,701 | 13,972 | +188.9 |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,832 | 25,309 | +39.7 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 129,682 | 8,799 | +436.6 |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 128,489 | 14,457 | +559.6 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 126,960 | 7,750 | +527.8 |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 126,920 | 7,429 | +209.3 |
+| [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 125,470 | 67,824 | +60.2 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 123,033 | 10,784 | +183.0 |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 122,194 | 20,420 | +264.4 |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 120,659 | 10,955 | +281.5 |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | 112,352 | 12,613 | +149.4 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 110,968 | 7,617 | +464.1 |
+| [ruvnet/RuView](https://github.com/ruvnet/RuView) | 107,476 | 13,995 | +101.5 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 106,762 | 10,087 | +724.8 |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 101,883 | 17,136 | +1320.4 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,901 | 26,281 | +62.5 |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 98,703 | 2,857 | +725.5 |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95,620 | 12,847 | +68.0 |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 95,009 | 14,773 | +142.2 |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 94,298 | 14,974 | +211.2 |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 90,011 | 5,840 | +109.5 |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 90,004 | 11,241 | +95.5 |
+| [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) 💤 | 88,976 | 58,232 | +0.2 |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 88,772 | 16,119 | +193.7 |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 88,646 | 12,128 | +259.0 |
+| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 86,707 | 16,427 | +36.0 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 84,781 | 7,693 | +564.3 |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 84,428 | 9,940 | +85.9 |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 84,222 | 7,945 | +154.0 |
+| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 83,315 | 15,024 | +140.0 |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 82,139 | 6,511 | +77.9 |
+| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 81,715 | 12,989 | +41.4 |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 81,707 | 10,330 | +69.2 |
+| [blader/humanizer](https://github.com/blader/humanizer) | 81,136 | 6,449 | +380.0 |
+| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 80,824 | 8,833 | +23.4 |
+| [usestrix/strix](https://github.com/usestrix/strix) | 80,623 | 9,410 | +157.5 |
+| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | 78,339 | 13,270 | +38.3 |
+| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 77,379 | 60,044 | +155.8 |
+| [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | 77,152 | 5,280 | +72.8 |
+| [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 76,167 | 24,037 | +138.6 |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 74,704 | 12,198 | +105.3 |
+| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,531 | 5,869 | +19.7 |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 70,486 | 6,975 | +46.1 |
+| [xtekky/gpt4free](https://github.com/xtekky/gpt4free) 💤 | 67,210 | 13,407 | +4.6 |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 66,557 | 9,947 | +195.0 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,095 | 14,123 | +58.4 |
+| [tw93/Pake](https://github.com/tw93/Pake) | 64,484 | 13,150 | +27.2 |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,737 | 5,031 | +209.8 |
+| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 62,959 | 8,006 | +73.7 |
+| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 61,544 | 7,267 | +108.3 |
+| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 60,954 | 7,688 | +12.6 |
+| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 60,888 | 4,613 | +126.0 |
+| [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 60,734 | 9,294 | +67.5 |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 60,658 | 5,278 | +108.1 |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 60,102 | 5,093 | +65.8 |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59,462 | 4,705 | +225.8 |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 58,938 | 4,095 | +201.1 |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ⚠️ | 56,847 | 2,261 | +1079.1 |
+| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 56,141 | 6,418 | +30.0 |
+| [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) 💤 | 55,616 | 25,082 | +1.6 |
+| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 55,575 | 4,469 | +141.8 |
+| [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 54,096 | 11,241 | +20.4 |
+| [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 53,562 | 13,154 | +51.8 |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 51,561 | 7,515 | +59.1 |
+| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 50,777 | 8,824 | +21.8 |
+| [Aider-AI/aider](https://github.com/Aider-AI/aider) | 50,479 | 5,183 | +11.3 |
+| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 50,049 | 4,166 | +44.3 |
+| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 49,952 | 5,312 | +84.2 |
+| [yetone/magpie](https://github.com/yetone/magpie) | 49,133 | 4,615 | +389.2 |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 48,466 | 3,826 | +47.7 |
+| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 48,350 | 10,472 | +13.4 |
+| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 48,252 | 9,967 | +35.5 |
+| [chatanywhere/GPT_API_free](https://github.com/chatanywhere/GPT_API_free) | 47,689 | 2,784 | +50.9 |
+| [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | 47,525 | 10,351 | +44.1 |
+| [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) | 47,490 | 1,841 | +49.4 |
+| [p-e-w/heretic](https://github.com/p-e-w/heretic) | 47,291 | 9,922 | +218.4 |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 46,365 | 8,067 | +44.7 |
+| [wshobson/agents](https://github.com/wshobson/agents) | 43,707 | 4,626 | +37.8 |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,707 | 3,698 | +46.8 |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 43,345 | 5,729 | +115.1 |
+| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | 43,185 | 4,250 | +15.7 |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 42,893 | 15,426 | +1017.3 |
+| [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | 42,765 | 4,424 | +13.9 |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,162 | 5,589 | +31.6 |
+| [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 41,369 | 3,686 | +17.0 |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) 💤 | 41,265 | 3,589 | +2.7 |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 41,209 | 4,901 | +68.0 |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 41,193 | 2,726 | +234.2 |
+| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 41,158 | 6,061 | +63.3 |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 41,147 | 2,957 | +71.1 |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 40,400 | 4,340 | +77.5 |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40,099 | 6,508 | +57.7 |
+| [mindsdb/mindshub](https://github.com/mindsdb/mindshub) 💤 | 39,915 | 6,227 | +1.8 |
+| [google/langextract](https://github.com/google/langextract) | 39,709 | 2,797 | +12.9 |
+| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 39,529 | 5,654 | +66.4 |
+| [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | 39,065 | 3,505 | +20.3 |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 38,714 | 3,611 | +561.1 |
+| [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 38,403 | 3,370 | +19.6 |
+| [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 37,622 | 4,616 | +46.5 |
+| [songquanpeng/one-api](https://github.com/songquanpeng/one-api) 💤 | 37,566 | 6,882 | +4.3 |
+| [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 35,958 | 4,651 | +202.1 |
+| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) 💤 | 35,948 | 2,648 | — |
+| [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | 34,874 | 3,661 | +18.5 |
+| [Twigpine/openclaude](https://github.com/Twigpine/openclaude) | 34,808 | 9,142 | +13.7 |
+| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | 34,563 | 2,613 | +76.1 |
+| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 34,064 | 2,343 | +23.8 |
+| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,788 | 5,094 | +13.7 |
+| [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 33,500 | 3,272 | +79.6 |
+| [decolua/9router](https://github.com/decolua/9router) | 33,473 | 6,529 | +32.2 |
+| [t8y2/dbx](https://github.com/t8y2/dbx) | 33,386 | 3,015 | +96.2 |
+| [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | 33,180 | 3,019 | +12.9 |
+| [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 32,966 | 3,941 | +95.5 |
+| [googleworkspace/cli](https://github.com/googleworkspace/cli) | 32,788 | 2,047 | +15.0 |
+| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 32,022 | 4,556 | +23.2 |
+| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31,511 | 3,104 | +19.1 |
+| [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) | 30,945 | 2,766 | +18.1 |
+| [every-app/open-seo](https://github.com/every-app/open-seo) | 30,730 | 4,482 | +94.5 |
+| [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | 30,609 | 3,391 | +101.2 |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 30,051 | 3,990 | +429.0 |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 29,803 | 2,716 | +114.8 |
+| [alibaba/page-agent](https://github.com/alibaba/page-agent) 💤 | 29,792 | 2,640 | +3.2 |
+| [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) 💤 | 29,398 | 1,363 | +6.1 |
+| [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29,200 | 2,741 | +13.5 |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 29,084 | 2,185 | +153.1 |
+| [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) 💤 | 29,004 | 3,095 | +9.9 |
+| [voideditor/void](https://github.com/voideditor/void) 💤 | 28,686 | 2,664 | — |
+| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28,596 | 2,362 | +17.0 |
+| [xerj-org/xerj](https://github.com/xerj-org/xerj) | 27,364 | 1,398 | +274.0 |
+| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 27,296 | 2,041 | +195.4 |
+| [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,211 | 3,144 | +69.9 |
+| [zai-org/Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) 💤 | 26,786 | 4,071 | +5.9 |
+| [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 26,770 | 3,672 | +164.0 |
+| [pascalorg/editor](https://github.com/pascalorg/editor) | 26,239 | 3,282 | +23.1 |
+| [jundot/omlx](https://github.com/jundot/omlx) | 25,800 | 2,519 | +71.2 |
+| [toon-format/toon](https://github.com/toon-format/toon) 💤 | 25,720 | 1,131 | +2.9 |
+| [different-ai/openwork](https://github.com/different-ai/openwork) | 24,789 | 2,540 | +8.9 |
+| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 23,878 | 2,487 | +52.5 |
+| [steipete/CodexBar](https://github.com/steipete/CodexBar) | 23,758 | 2,329 | +19.2 |
+| [pranshuparmar/witr](https://github.com/pranshuparmar/witr) | 23,645 | 832 | +20.9 |
+| [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 22,746 | 3,617 | +20.8 |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 22,630 | 2,673 | +27.3 |
+| [winfunc/opcode](https://github.com/winfunc/opcode) 💤 | 22,497 | 1,705 | +1.5 |
+| [NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production) 💤 | 22,077 | 2,915 | +5.5 |
+| [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) 💤 | 21,852 | 3,147 | +1.3 |
+| [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools) | 21,669 | 1,988 | +54.2 |
+| [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) | 20,954 | 2,618 | +34.9 |
+| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 20,913 | 1,655 | +54.0 |
+| [datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe) 💤 | 20,668 | 1,994 | +7.7 |
+| [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) | 20,040 | 696 | +23.4 |
+| [tanweai/pua](https://github.com/tanweai/pua) 💤 | 19,998 | 1,222 | +4.9 |
+| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 19,982 | 2,001 | +101.6 |
+| [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server) 💤 | 19,864 | 8,563 | — |
+| [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) | 19,852 | 2,902 | +10.3 |
+| [browser-use/browser-harness](https://github.com/browser-use/browser-harness) | 19,503 | 1,937 | +13.5 |
+| [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) 💤 | 19,116 | 1,747 | +5.2 |
+| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | 19,076 | 1,603 | +15.3 |
+| [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | 18,604 | 4,570 | +33.8 |
+| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | 18,461 | 1,841 | +27.5 |
+| [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | 18,403 | 2,340 | +185.7 |
+| [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) 💤 | 18,305 | 2,278 | +1.8 |
 | [tradecatlabs/vibe-coding-cn](https://github.com/tradecatlabs/vibe-coding-cn) | 17,751 | 1,791 | +36.1 |
-| [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | 17,711 | 2,587 | +19.7 |
-| [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) 💤 | 17,593 | 1,846 | +9.2 |
-| [Evolink-AI/awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts) | 17,476 | 1,754 | +2.1 |
-| [xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire) | 17,456 | 2,541 | +10.9 |
-| [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | 17,427 | 1,577 | +37.6 |
-| [cft0808/edict](https://github.com/cft0808/edict) 💤 | 17,170 | 1,780 | +3.4 |
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 16,755 | 1,423 | +343.8 |
-| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | 16,746 | 1,862 | +54.3 |
-| [Anionex/banana-slides](https://github.com/Anionex/banana-slides) 💤 | 16,225 | 1,806 | +7.5 |
-| [miuuyy/codex-chatgpt-web](https://github.com/miuuyy/codex-chatgpt-web) | 16,175 | 1,255 | +14.6 |
-| [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) | 15,838 | 8,618 | +13.7 |
-| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) 💤 | 15,506 | 1,605 | +6.6 |
-| [kyegomez/OpenMythos](https://github.com/kyegomez/OpenMythos) 💤 | 14,927 | 3,260 | +0.1 |
-| [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 14,869 | 1,992 | +84.4 |
-| [openai/codex-security](https://github.com/openai/codex-security) | 14,729 | 1,190 | +44.0 |
-| [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU) 💤 | 14,671 | 1,112 | +1.6 |
-| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 14,479 | 3,049 | +29.9 |
-| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14,384 | 2,941 | +21.0 |
-| [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) 💤 | 14,109 | 1,001 | +6.5 |
-| [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) 💤 | 13,814 | 1,482 | +1.0 |
-| [sirmalloc/ccstatusline](https://github.com/sirmalloc/ccstatusline) 💤 | 13,786 | 630 | +6.3 |
-| [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13,549 | 1,904 | +50.4 |
-| [MemTensor/MemOS](https://github.com/MemTensor/MemOS) 💤 | 12,641 | 1,145 | +8.1 |
-| [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | 12,235 | 2,241 | +98.0 |
-| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | 12,110 | 940 | +10.3 |
-| [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) 💤 | 12,000 | 1,485 | +7.7 |
-| [Nasiko-Labs/nasiko](https://github.com/Nasiko-Labs/nasiko) 💤 | 11,868 | 3,213 | — |
-| [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | 11,795 | 1,054 | +17.6 |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 11,781 | 930 | +435.6 |
-| [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | 11,470 | 1,040 | +17.9 |
-| [holaboss-ai/holaOS](https://github.com/holaboss-ai/holaOS) 💤 | 11,317 | 719 | — |
-| [makecindy/cindy](https://github.com/makecindy/cindy) | 11,228 | 1,527 | +37.6 |
-| [aden-hive/hive](https://github.com/aden-hive/hive) 💤 | 11,216 | 5,627 | +1.8 |
-| [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup) | 11,198 | 1,854 | +22.1 |
-| [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,085 | 826 | +22.9 |
-| [ValueCell-ai/valuecell](https://github.com/ValueCell-ai/valuecell) 💤 | 11,079 | 1,804 | +0.9 |
-| [pixel-agents-hq/pixel-agents](https://github.com/pixel-agents-hq/pixel-agents) | 10,668 | 1,815 | +14.2 |
-| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 10,560 | 2,735 | +220.0 |
-| [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips) 💤 | 10,441 | 832 | +3.3 |
-| [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) | 10,396 | 908 | +3.2 |
-| [open-slide/open-slide](https://github.com/open-slide/open-slide) | 10,374 | 749 | +20.2 |
-| [Kuberwastaken/claurst](https://github.com/Kuberwastaken/claurst) 💤 | 10,368 | 7,610 | +0.7 |
-| [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman) 💤 | 10,230 | 1,118 | +3.6 |
-| [modem-dev/hunk](https://github.com/modem-dev/hunk) 💤 | 10,030 | 360 | +6.7 |
-| [frankbria/ralph-claude-code](https://github.com/frankbria/ralph-claude-code) 💤 | 9,752 | 724 | +0.7 |
-| [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) | 9,258 | 1,137 | +16.2 |
-| [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | 9,145 | 668 | +54.3 |
-| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | 9,036 | 1,182 | +34.2 |
-| [vercel-labs/ui](https://github.com/vercel-labs/ui) | 9,034 | 331 | +66.1 |
-| [iflytek/astron-agent](https://github.com/iflytek/astron-agent) 💤 | 8,951 | 919 | +0.7 |
-| [EvoMap/evolver](https://github.com/EvoMap/evolver) 💤 | 8,771 | 850 | +1.0 |
-| [rorkai/App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI) | 8,652 | 757 | +10.2 |
-| [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | 8,593 | 566 | +11.8 |
-| [MiroMindAI/MiroThinker](https://github.com/MiroMindAI/MiroThinker) 💤 | 8,466 | 651 | +0.4 |
-| [OpenCoworkAI/open-codesign](https://github.com/OpenCoworkAI/open-codesign) | 8,350 | 899 | +4.8 |
-| [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | 8,263 | 771 | +89.1 |
-| [mmulet/term.everything](https://github.com/mmulet/term.everything) 💤 | 8,136 | 200 | +0.3 |
-| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 7,788 | 666 | +48.0 |
-| [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | 7,615 | 661 | +12.9 |
+| [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | 17,738 | 2,591 | +19.6 |
+| [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) 💤 | 17,602 | 1,855 | +8.8 |
+| [Evolink-AI/awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts) | 17,476 | 1,754 | +2.0 |
+| [xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire) | 17,466 | 2,529 | +10.5 |
+| [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | 17,454 | 1,579 | +37.5 |
+| [cft0808/edict](https://github.com/cft0808/edict) 💤 | 17,167 | 1,780 | +3.0 |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 16,928 | 1,439 | +311.6 |
+| [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) | 16,797 | 1,865 | +50.4 |
+| [Anionex/banana-slides](https://github.com/Anionex/banana-slides) 💤 | 16,226 | 1,805 | +7.1 |
+| [miuuyy/codex-chatgpt-web](https://github.com/miuuyy/codex-chatgpt-web) | 16,187 | 1,255 | +13.9 |
+| [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) | 15,850 | 8,614 | +12.8 |
+| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) 💤 | 15,512 | 1,604 | +6.3 |
+| [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 14,981 | 2,001 | +84.8 |
+| [kyegomez/OpenMythos](https://github.com/kyegomez/OpenMythos) 💤 | 14,928 | 3,260 | — |
+| [openai/codex-security](https://github.com/openai/codex-security) | 14,750 | 1,198 | +35.9 |
+| [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU) 💤 | 14,676 | 1,112 | +1.7 |
+| [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 14,503 | 3,057 | +28.6 |
+| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14,421 | 2,942 | +20.7 |
+| [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) 💤 | 14,099 | 998 | +5.8 |
+| [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) 💤 | 13,813 | 1,483 | +0.9 |
+| [sirmalloc/ccstatusline](https://github.com/sirmalloc/ccstatusline) 💤 | 13,792 | 629 | +6.1 |
+| [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13,539 | 1,914 | +47.5 |
+| [MemTensor/MemOS](https://github.com/MemTensor/MemOS) 💤 | 12,650 | 1,144 | +7.8 |
+| [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | 12,360 | 2,255 | +95.2 |
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 12,289 | 984 | +254.0 |
+| [getagentseal/codeburn](https://github.com/getagentseal/codeburn) 💤 | 12,122 | 939 | +9.6 |
+| [EKKOLearnAI/ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) 💤 | 12,010 | 1,485 | +7.6 |
+| [Nasiko-Labs/nasiko](https://github.com/Nasiko-Labs/nasiko) 💤 | 11,867 | 3,214 | — |
+| [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) | 11,804 | 1,055 | +16.6 |
+| [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) | 11,470 | 1,040 | +17.3 |
+| [holaboss-ai/holaOS](https://github.com/holaboss-ai/holaOS) 💤 | 11,250 | 719 | — |
+| [makecindy/cindy](https://github.com/makecindy/cindy) | 11,240 | 1,542 | +34.2 |
+| [aden-hive/hive](https://github.com/aden-hive/hive) 💤 | 11,218 | 5,629 | +1.9 |
+| [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup) | 11,207 | 1,854 | +21.0 |
+| [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,098 | 828 | +21.0 |
+| [ValueCell-ai/valuecell](https://github.com/ValueCell-ai/valuecell) 💤 | 11,078 | 1,804 | +0.7 |
+| [pixel-agents-hq/pixel-agents](https://github.com/pixel-agents-hq/pixel-agents) | 10,679 | 1,820 | +13.1 |
+| [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | 10,621 | 2,754 | +30.5 |
+| [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips) 💤 | 10,443 | 833 | +3.2 |
+| [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) | 10,390 | 908 | +2.7 |
+| [open-slide/open-slide](https://github.com/open-slide/open-slide) | 10,381 | 749 | +19.8 |
+| [Kuberwastaken/claurst](https://github.com/Kuberwastaken/claurst) 💤 | 10,370 | 7,611 | +0.9 |
+| [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman) 💤 | 10,236 | 1,118 | +3.8 |
+| [modem-dev/hunk](https://github.com/modem-dev/hunk) 💤 | 10,047 | 362 | +7.0 |
+| [frankbria/ralph-claude-code](https://github.com/frankbria/ralph-claude-code) 💤 | 9,749 | 724 | +0.5 |
+| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | 9,381 | 1,203 | +172.5 |
+| [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | 9,289 | 678 | +55.8 |
+| [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) | 9,270 | 1,141 | +16.0 |
+| [vercel-labs/ui](https://github.com/vercel-labs/ui) | 9,058 | 331 | +59.4 |
+| [iflytek/astron-agent](https://github.com/iflytek/astron-agent) 💤 | 8,954 | 920 | +0.6 |
+| [EvoMap/evolver](https://github.com/EvoMap/evolver) 💤 | 8,720 | 850 | — |
+| [rorkai/App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI) 💤 | 8,659 | 757 | +9.9 |
+| [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | 8,607 | 569 | +10.2 |
+| [MiroMindAI/MiroThinker](https://github.com/MiroMindAI/MiroThinker) 💤 | 8,465 | 652 | +0.4 |
+| [OpenCoworkAI/open-codesign](https://github.com/OpenCoworkAI/open-codesign) | 8,350 | 899 | +4.3 |
+| [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | 8,343 | 783 | +84.8 |
+| [mmulet/term.everything](https://github.com/mmulet/term.everything) 💤 | 8,136 | 200 | +0.4 |
+| [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 8,134 | 681 | +173.0 |
+| [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) | 7,617 | 661 | +12.1 |
+| [n8n-io/nod](https://github.com/n8n-io/nod) | 7,588 | 1,122 | +128.0 |
 | [ValueCell-ai/ClawX](https://github.com/ValueCell-ai/ClawX) 💤 | 7,579 | 1,134 | — |
-| [n8n-io/nod](https://github.com/n8n-io/nod) | 7,553 | 1,116 | +143.8 |
-| [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) 💤 | 7,276 | 572 | +3.6 |
-| [TokenRhythm/opensquilla](https://github.com/TokenRhythm/opensquilla) 💤 | 7,183 | 602 | +1.2 |
-| [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) | 7,109 | 2,447 | +1.5 |
-| [Andyyyy64/whichllm](https://github.com/Andyyyy64/whichllm) 💤 | 6,930 | 386 | +3.2 |
-| [steipete/summarize](https://github.com/steipete/summarize) 💤 | 6,907 | 478 | +3.5 |
+| [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) 💤 | 7,281 | 572 | +3.7 |
+| [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) | 7,110 | 2,447 | +1.4 |
+| [TokenRhythm/opensquilla](https://github.com/TokenRhythm/opensquilla) 💤 | 7,109 | 597 | — |
+| [Andyyyy64/whichllm](https://github.com/Andyyyy64/whichllm) 💤 | 6,932 | 386 | +3.1 |
+| [steipete/summarize](https://github.com/steipete/summarize) 💤 | 6,909 | 477 | +2.3 |
 | [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) | 6,674 | 650 | +0.1 |
-| [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) 💤 | 6,661 | 255 | +1.9 |
-| [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) | 6,497 | 296 | +9.2 |
-| [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) | 6,496 | 954 | +3.6 |
-| [wuyoscar/GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill) | 6,347 | 504 | +8.4 |
-| [microsoft/fara](https://github.com/microsoft/fara) 💤 | 6,262 | 609 | +0.2 |
-| [UfoMiao/zcf](https://github.com/UfoMiao/zcf) 💤 | 6,060 | 419 | — |
-| [heartleo/zlib](https://github.com/heartleo/zlib) | 5,948 | 492 | +118.5 |
-| [sandbox-quantum/switch](https://github.com/sandbox-quantum/switch) | 5,356 | 436 | +31.4 |
-| [Continuum-AI-Corp/OrcaRouter-Lite](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) | 4,361 | 519 | +39.4 |
-| [CookSleep/gpt_image_playground](https://github.com/CookSleep/gpt_image_playground) | 4,247 | 1,038 | +6.0 |
-| [cpamp-hq/cpamp](https://github.com/cpamp-hq/cpamp) | 4,149 | 473 | +2.1 |
+| [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) 💤 | 6,661 | 255 | +1.8 |
+| [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) | 6,501 | 960 | +3.4 |
+| [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) | 6,433 | 299 | +5.6 |
+| [wuyoscar/GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill) | 6,354 | 503 | +7.8 |
+| [microsoft/fara](https://github.com/microsoft/fara) 💤 | 6,262 | 610 | +0.2 |
+| [UfoMiao/zcf](https://github.com/UfoMiao/zcf) 💤 | 6,059 | 419 | — |
+| [heartleo/zlib](https://github.com/heartleo/zlib) | 6,002 | 500 | +107.1 |
+| [sandbox-quantum/switch](https://github.com/sandbox-quantum/switch) | 5,366 | 436 | +29.1 |
+| [Continuum-AI-Corp/OrcaRouter-Lite](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) | 4,284 | 501 | +22.1 |
+| [CookSleep/gpt_image_playground](https://github.com/CookSleep/gpt_image_playground) | 4,250 | 1,038 | +5.4 |
+| [cpamp-hq/cpamp](https://github.com/cpamp-hq/cpamp) | 4,154 | 473 | +2.2 |
 | [re4/LibreCode](https://github.com/re4/LibreCode) 💤 | 84 | 4 | — |
 <!-- AUTOGEN-REPOS-END -->
 
