@@ -2112,5 +2112,35 @@
       "twitter",
       "youtube"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "stars": 85239,
+    "forks": 7708,
+    "watchers": 247,
+    "open_issues": 62,
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "topics": [
+      "agent-skills",
+      "artificial-intelligence",
+      "automation",
+      "bot",
+      "codex",
+      "command-line",
+      "data-science",
+      "dsh",
+      "dsh-plugin",
+      "golang",
+      "instagram",
+      "llms",
+      "nlp",
+      "osint",
+      "python3",
+      "reddit",
+      "terminal",
+      "tiktok",
+      "twitter",
+      "youtube"
+    ]
   }
 ]

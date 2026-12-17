@@ -205,5 +205,28 @@
       "request-monitoring",
       "usage-tracking"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "stars": 4156,
+    "forks": 475,
+    "watchers": 2,
+    "open_issues": 33,
+    "description": "A self-hosted CPA / CLIProxyAPI management panel and AI gateway observability dashboard for requests, usage, cost, quota, failures, and account health.",
+    "topics": [
+      "ai-gateway",
+      "claude-code",
+      "cliproxyapi",
+      "codex",
+      "cost-analysis",
+      "cpa",
+      "gateway-monitoring",
+      "observability",
+      "openai",
+      "openai-compatible",
+      "quota-management",
+      "request-monitoring",
+      "usage-tracking"
+    ]
   }
 ]

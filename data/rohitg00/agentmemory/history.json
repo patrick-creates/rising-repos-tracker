@@ -2021,5 +2021,32 @@
       "opencode",
       "pi"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "stars": 30968,
+    "forks": 2771,
+    "watchers": 81,
+    "open_issues": 324,
+    "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
+    "topics": [
+      "agentmemory",
+      "agents",
+      "ai",
+      "claude",
+      "claudecode",
+      "codex",
+      "copilot",
+      "cursor",
+      "dsh-plugin",
+      "genai",
+      "harness",
+      "hermes",
+      "memory",
+      "omp",
+      "openclaw",
+      "opencode",
+      "pi"
+    ]
   }
 ]

@@ -1533,5 +1533,26 @@
       "python",
       "skills"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "stars": 7109,
+    "forks": 596,
+    "watchers": 126,
+    "open_issues": 300,
+    "description": "OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence density",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-agents",
+      "deep-learning",
+      "foundation-models",
+      "llm",
+      "mcp",
+      "memory",
+      "openclaw",
+      "python",
+      "skills"
+    ]
   }
 ]

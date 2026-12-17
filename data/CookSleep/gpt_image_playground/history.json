@@ -362,5 +362,31 @@
       "vite",
       "xai"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "stars": 4258,
+    "forks": 1037,
+    "watchers": 7,
+    "open_issues": 2,
+    "description": "GPT Image Playground — 支持 GPT Image、Gemini（Nano Banana）、Grok 和 Seedream 的图片生成与编辑工具，提供 Web 与 Windows 端，支持自定义供应商、画板标注、遮罩编辑与 Agent 多轮对话，本地存储。 | AI image generation & editing for Web & Windows — custom APIs, canvas/mask editing, Agent mode & local storage.",
+    "topics": [
+      "ai-image-generator",
+      "fal-ai",
+      "gemini",
+      "gpt-image",
+      "gpt-image-playground",
+      "grok",
+      "image-editing",
+      "image-generation",
+      "nano-banana",
+      "openai",
+      "react",
+      "seedream",
+      "tailwindcss",
+      "typescript",
+      "vite",
+      "xai"
+    ]
   }
 ]

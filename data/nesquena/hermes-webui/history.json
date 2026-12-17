@@ -1595,5 +1595,20 @@
       "hermes-agent",
       "nous-research"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "stars": 19863,
+    "forks": 2901,
+    "watchers": 65,
+    "open_issues": 1190,
+    "description": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
+    "topics": [
+      "agent",
+      "ai-agents",
+      "hermes",
+      "hermes-agent",
+      "nous-research"
+    ]
   }
 ]

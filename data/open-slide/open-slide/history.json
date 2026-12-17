@@ -1149,5 +1149,18 @@
       "react",
       "slides"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "stars": 10392,
+    "forks": 750,
+    "watchers": 16,
+    "open_issues": 142,
+    "description": "A slide framework built for agents.",
+    "topics": [
+      "agent",
+      "react",
+      "slides"
+    ]
   }
 ]
