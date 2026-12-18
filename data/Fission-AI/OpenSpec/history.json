@@ -2030,5 +2030,25 @@
       "spec-driven-development",
       "specification"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "stars": 77353,
+    "forks": 5299,
+    "watchers": 281,
+    "open_issues": 260,
+    "description": "Spec-driven development (SDD) for AI coding assistants.",
+    "topics": [
+      "ai",
+      "context-engineering",
+      "engineering",
+      "planning",
+      "prd",
+      "sdd",
+      "sdlc",
+      "spec",
+      "spec-driven-development",
+      "specification"
+    ]
   }
 ]

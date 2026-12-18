@@ -2002,5 +2002,24 @@
       "llm",
       "openai"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "stars": 95814,
+    "forks": 12885,
+    "watchers": 508,
+    "open_issues": 1456,
+    "description": "🙌 OpenHands: AI-Driven Development",
+    "topics": [
+      "agent",
+      "artificial-intelligence",
+      "chatgpt",
+      "claude-ai",
+      "cli",
+      "developer-tools",
+      "gpt",
+      "llm",
+      "openai"
+    ]
   }
 ]

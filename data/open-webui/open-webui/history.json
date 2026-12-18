@@ -2210,5 +2210,30 @@
       "ui",
       "webui"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "stars": 161410,
+    "forks": 23392,
+    "watchers": 686,
+    "open_issues": 178,
+    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+    "topics": [
+      "ai",
+      "llm",
+      "llm-ui",
+      "llm-webui",
+      "llms",
+      "mcp",
+      "ollama",
+      "ollama-webui",
+      "open-webui",
+      "openai",
+      "openapi",
+      "rag",
+      "self-hosted",
+      "ui",
+      "webui"
+    ]
   }
 ]

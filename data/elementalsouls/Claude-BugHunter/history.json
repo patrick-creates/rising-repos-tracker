@@ -414,5 +414,31 @@
       "security-tools",
       "web-security"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "stars": 39341,
+    "forks": 3635,
+    "watchers": 136,
+    "open_issues": 17,
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "topics": [
+      "ai-security",
+      "anthropic",
+      "application-security",
+      "bug-bounty",
+      "bugbounty",
+      "bugcrowd",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "ethical-hacking",
+      "hackerone",
+      "offensive-security",
+      "pentesting",
+      "red-team",
+      "security-tools",
+      "web-security"
+    ]
   }
 ]
