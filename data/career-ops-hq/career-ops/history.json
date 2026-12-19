@@ -2340,5 +2340,35 @@
       "open-source",
       "resume"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "stars": 89430,
+    "forks": 16236,
+    "watchers": 246,
+    "open_issues": 733,
+    "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "ai-job-search",
+      "ats",
+      "career-ops",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-plugin",
+      "cover-letter",
+      "gemini-cli-extension",
+      "good-first-issue",
+      "interview-preparation",
+      "job-application",
+      "job-board",
+      "job-hunting",
+      "job-search",
+      "job-search-tools",
+      "mcp",
+      "open-source",
+      "resume"
+    ]
   }
 ]

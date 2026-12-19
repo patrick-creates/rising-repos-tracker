@@ -1975,5 +1975,34 @@
       "video-generation",
       "video-production"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "stars": 89620,
+    "forks": 12276,
+    "watchers": 411,
+    "open_issues": 395,
+    "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "ai",
+      "claude",
+      "copilot",
+      "cursor",
+      "elevenlabs",
+      "ffmpeg",
+      "flux",
+      "image-generation",
+      "open-source",
+      "openai",
+      "python",
+      "remotion",
+      "stable-diffusion",
+      "text-to-speech",
+      "text-to-video",
+      "video-generation",
+      "video-production"
+    ]
   }
 ]

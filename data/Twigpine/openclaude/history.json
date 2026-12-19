@@ -1793,5 +1793,20 @@
       "cli",
       "coding"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "stars": 34832,
+    "forks": 9142,
+    "watchers": 220,
+    "open_issues": 17,
+    "description": "runs anywhere. uses anything",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-tools",
+      "cli",
+      "coding"
+    ]
   }
 ]

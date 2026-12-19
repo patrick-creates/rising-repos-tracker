@@ -478,5 +478,25 @@
       "slides",
       "vibe-coding"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "stars": 34753,
+    "forks": 2618,
+    "watchers": 126,
+    "open_issues": 72,
+    "description": "Create beautiful slides on the web using a coding agent's frontend skills",
+    "topics": [
+      "ai-slides",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-skill",
+      "generative-ui",
+      "html",
+      "presentation",
+      "slides",
+      "vibe-coding"
+    ]
   }
 ]

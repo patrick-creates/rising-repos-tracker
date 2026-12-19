@@ -440,5 +440,31 @@
       "prompt-engineering",
       "spec-driven-development"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "stars": 27606,
+    "forks": 2058,
+    "watchers": 82,
+    "open_issues": 129,
+    "description": "Open-source plugin for designing and reviewing software with agents",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "codex-plugin",
+      "coding-agents",
+      "context-engineering",
+      "developer-tools",
+      "gemini",
+      "llm",
+      "multi-agent",
+      "prompt-engineering",
+      "spec-driven-development"
+    ]
   }
 ]

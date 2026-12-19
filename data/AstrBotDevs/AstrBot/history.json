@@ -2141,5 +2141,32 @@
       "qqbot",
       "telegram"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "stars": 48577,
+    "forks": 3842,
+    "watchers": 101,
+    "open_issues": 1356,
+    "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
+    "topics": [
+      "agent",
+      "ai",
+      "astrbot",
+      "chatbot",
+      "chatgpt",
+      "discord",
+      "docker",
+      "gemini",
+      "gpt",
+      "llama",
+      "llm",
+      "mcp",
+      "openai",
+      "python",
+      "qq",
+      "qqbot",
+      "telegram"
+    ]
   }
 ]

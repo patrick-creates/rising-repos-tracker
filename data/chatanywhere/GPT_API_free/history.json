@@ -1936,5 +1936,23 @@
       "grok",
       "llm-agents"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "stars": 47910,
+    "forks": 2783,
+    "watchers": 187,
+    "open_issues": 11,
+    "description": "免费大模型API，支持免费调用GPT、DeepSeek等主流模型，免费额度10000点，每日刷新！另付费价格最低官方1-2折！",
+    "topics": [
+      "api",
+      "chatgpt",
+      "claude",
+      "deepseek",
+      "gemini",
+      "gpt",
+      "grok",
+      "llm-agents"
+    ]
   }
 ]

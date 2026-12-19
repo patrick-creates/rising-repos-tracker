@@ -1542,5 +1542,21 @@
       "harness",
       "repository-level-context"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "stars": 59655,
+    "forks": 4722,
+    "watchers": 168,
+    "open_issues": 340,
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "code-review",
+      "code-review-assistant",
+      "harness",
+      "repository-level-context"
+    ]
   }
 ]

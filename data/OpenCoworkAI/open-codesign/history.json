@@ -718,5 +718,35 @@
       "typescript",
       "ui-generator"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "stars": 8359,
+    "forks": 896,
+    "watchers": 33,
+    "open_issues": 93,
+    "description": "Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.",
+    "topics": [
+      "ai-design",
+      "anthropic",
+      "byok",
+      "claude",
+      "claude-code",
+      "claude-design",
+      "claude-design-alternative",
+      "deepseek",
+      "design-to-code",
+      "desktop-app",
+      "electron",
+      "figma-alternative",
+      "gemini",
+      "local-first",
+      "multi-model",
+      "ollama",
+      "openai",
+      "openrouter",
+      "typescript",
+      "ui-generator"
+    ]
   }
 ]
