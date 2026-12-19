@@ -1,0 +1,22 @@
+name: Tests
+
+on:
+  push:                 # every branch; pushes by the bot's GITHUB_TOKEN start no workflow, so daily data commits run nothing
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - name: node --test
+        run: node --test scripts/*.test.js    # picks up new test files without editing this workflow
