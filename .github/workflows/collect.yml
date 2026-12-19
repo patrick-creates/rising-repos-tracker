@@ -45,12 +45,15 @@ jobs:
         run: node scripts/collect.js
 
       - name: Update README
+        if: ${{ !cancelled() }}   # collect.js fails on stale repos after writing data: still commit it
         run: node scripts/update-readme.js
 
       - name: Weekly report
+        if: ${{ !cancelled() }}   # collect.js fails on stale repos after writing data: still commit it
         run: node scripts/weekly-report.js   # writes last ISO week once, on the first run after Monday's snapshot
 
       - name: Commit updated data
+        if: ${{ !cancelled() }}   # collect.js fails on stale repos after writing data: still commit it
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

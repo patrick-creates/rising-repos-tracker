@@ -91,3 +91,14 @@ test("velocity: only the last 30 days count, so long and short histories compare
     ({ date: new Date(Date.UTC(2026, 9, 1 + 60 + i)).toISOString().slice(0, 10), stars: e.stars }))].filter((e, i) => i !== 61);
   assert.strictEqual(calcVelocity(h), 10);
 });
+
+const { staleRepos } = require("./collect");
+
+test("staleRepos: only non-gone repos whose last snapshot is over 3 days old", () => {
+  const last = { a: "2026-12-03", b: "2026-11-30", c: "2026-11-29", d: "2026-10-25", e: undefined };
+  const entries = ["a", "b", "c", "d", "e"].map((repo) => ({ owner: "o", repo }));
+  entries.push({ owner: "o", repo: "d2", status: "gone" });
+  last.d2 = "2026-10-25";
+  const stale = staleRepos(entries, "2026-12-03", (r) => last[r.repo]).map((r) => r.repo);
+  assert.deepStrictEqual(stale, ["c", "d"]); // b is exactly 3 days: one missed run more is tolerated; e has no history yet
+});

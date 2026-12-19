@@ -110,7 +110,7 @@ function fmt(n) {
 }
 
 function main() {
-  const enriched = repos.map((meta) => {
+  const enriched = repos.filter((meta) => meta.status !== "gone").map((meta) => {
     const history = loadHistory(meta.owner, meta.repo);
     const latest = history?.length ? history[history.length - 1] : null;
     return {
