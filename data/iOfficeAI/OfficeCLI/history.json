@@ -1798,5 +1798,29 @@
       "word",
       "xlsx"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "stars": 34167,
+    "forks": 2356,
+    "watchers": 87,
+    "open_issues": 159,
+    "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
+    "topics": [
+      "agent",
+      "ai",
+      "claude-code",
+      "cli",
+      "codex",
+      "docx",
+      "excel",
+      "office",
+      "openclaw",
+      "pptx",
+      "presentation",
+      "skills",
+      "word",
+      "xlsx"
+    ]
   }
 ]

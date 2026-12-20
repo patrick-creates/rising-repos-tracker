@@ -886,5 +886,21 @@
       "pi-coding-agent",
       "research"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "stars": 10253,
+    "forks": 1117,
+    "watchers": 34,
+    "open_issues": 3,
+    "description": "The open source AI research agent.",
+    "topics": [
+      "ai-agent",
+      "arxiv",
+      "cli",
+      "literature-review",
+      "pi-coding-agent",
+      "research"
+    ]
   }
 ]

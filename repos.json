@@ -1764,7 +1764,8 @@
     "notes": "Vibe Coding 从入门到精通教程｜AI 结对编程工作流｜Prompt、Skill、Workflow、上下文管理、codex实战指南",
     "stars_at_add": 16776,
     "stars_per_day_at_add": 54.3,
-    "created_at": "2025-11-23"
+    "created_at": "2025-11-23",
+    "status": "gone"
   },
   {
     "owner": "EKKOLearnAI",
@@ -1935,7 +1936,7 @@
   },
   {
     "owner": "ZSeven-W",
-    "repo": "openpencil",
+    "repo": "op-studio",
     "added": "2026-10-26",
     "notes": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
     "stars_at_add": 6694,

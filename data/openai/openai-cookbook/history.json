@@ -1890,5 +1890,19 @@
       "openai",
       "openai-api"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "stars": 78526,
+    "forks": 13199,
+    "watchers": 1017,
+    "open_issues": 508,
+    "description": "Examples and guides for using the OpenAI API",
+    "topics": [
+      "chatgpt",
+      "gpt-4",
+      "openai",
+      "openai-api"
+    ]
   }
 ]
