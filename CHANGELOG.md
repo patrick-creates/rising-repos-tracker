@@ -12,6 +12,7 @@ All notable changes to the tracker code and docs are documented here. Daily data
 - Dashboard: filter the repo table by age (created in the last 90 or 180 days).
 - `scripts/tracker.test.js`: tests for velocity and for merging data of renamed repos. All tests: `node --test scripts/tracker.test.js scripts/weekly-report.test.js`.
 
+- Tests workflow: runs `node --test scripts/*.test.js` on every push.
 - Dependabot version updates for GitHub Actions, monthly and grouped.
 - Collect workflow fails once the CI Node version is end-of-life.
 - Repo status, recomputed on every collect run and stored as `status` in `repos.json`: `stalled` 💤 (under 300 stars in the last 30 days; history is kept and the repo is still collected) and `spike` ⚠️ (1,000+ stars/day over its lifetime and the last week; marked, not removed). README and dashboard show the marks, count stalled repos and leave them out of the top 5 and "fastest growing".
