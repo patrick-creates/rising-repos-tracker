@@ -371,6 +371,7 @@ graph LR
 - Discovers new trending repos automatically every Monday using the GitHub Search API
 - Shows each repo's GitHub description and topics in the dashboard, refreshed with every daily snapshot
 - Writes a weekly report every Monday to [`reports/`](./reports/README.md): top 10 by stars gained, top 10 by growth rate, newly tracked repos; unusual jumps (over 50% in a week or 25% in a day) are marked ⚠️
+- Fails the run when no repo could be collected (bad token, no network), and checks the live dashboard layout at 1440, 1024, 768 and 390 px after each collect
 - Stores all history as plain JSON — no database, no backend
 - Renders a live dashboard via GitHub Pages — updates daily, zero maintenance
 
