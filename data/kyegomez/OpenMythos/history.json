@@ -2058,5 +2058,33 @@
       "sonnet",
       "torch"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "stars": 14937,
+    "forks": 3255,
+    "watchers": 182,
+    "open_issues": 57,
+    "description": "A theoretical reconstruction of the Claude Mythos architecture, built from first principles using the available research literature.",
+    "topics": [
+      "ai",
+      "anthropic",
+      "attention",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-mythos",
+      "claude-sonnet",
+      "deepmind",
+      "gpt-5",
+      "gpt-7",
+      "jax",
+      "looped-transformers",
+      "ml",
+      "pytorch",
+      "sonnet",
+      "torch"
+    ]
   }
 ]

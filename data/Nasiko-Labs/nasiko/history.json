@@ -1057,5 +1057,26 @@
       "tokenomics",
       "tokenops"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "stars": 11852,
+    "forks": 3198,
+    "watchers": 19,
+    "open_issues": 118,
+    "description": "The Open Runtime for AI Agents",
+    "topics": [
+      "agent-security",
+      "ai",
+      "ai-agents",
+      "cli",
+      "hacktoberfest",
+      "llms",
+      "mcp-gateway",
+      "multi-agent",
+      "rust",
+      "tokenomics",
+      "tokenops"
+    ]
   }
 ]

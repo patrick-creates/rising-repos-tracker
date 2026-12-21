@@ -2232,5 +2232,35 @@
       "twitter",
       "youtube"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "stars": 86355,
+    "forks": 7832,
+    "watchers": 249,
+    "open_issues": 24,
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "artificial-intelligence",
+      "automation",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "instagram",
+      "llms",
+      "mcp-server",
+      "openclaw",
+      "osint",
+      "python3",
+      "reddit",
+      "tiktok",
+      "twitter",
+      "youtube"
+    ]
   }
 ]

@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2026-12-21",
+    "stars": 11188,
+    "forks": 1318,
+    "watchers": 27,
+    "open_issues": 669,
+    "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+    "topics": [
+      "agents",
+      "api-keys",
+      "cli",
+      "credentials",
+      "developer-tools",
+      "dsh-plugin",
+      "mcp",
+      "proxy",
+      "python",
+      "registry",
+      "secrets"
+    ]
+  }
+]

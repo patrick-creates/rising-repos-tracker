@@ -1169,5 +1169,26 @@
       "seo-tools",
       "site-audit"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "stars": 31097,
+    "forks": 4576,
+    "watchers": 99,
+    "open_issues": 103,
+    "description": "Open source alternative to Semrush and Ahrefs",
+    "topics": [
+      "backlink-analysis",
+      "google-search-console-mcp",
+      "keyword-research",
+      "mcp",
+      "seo",
+      "seo-agent",
+      "seo-audit",
+      "seo-automation",
+      "seo-skills",
+      "seo-tools",
+      "site-audit"
+    ]
   }
 ]

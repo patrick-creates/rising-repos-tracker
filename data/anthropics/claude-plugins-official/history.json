@@ -1761,5 +1761,18 @@
       "mcp",
       "skills"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "stars": 50335,
+    "forks": 5383,
+    "watchers": 290,
+    "open_issues": 1391,
+    "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+    "topics": [
+      "claude-code",
+      "mcp",
+      "skills"
+    ]
   }
 ]

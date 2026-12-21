@@ -2245,5 +2245,30 @@
       "tui",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "stars": 71615,
+    "forks": 5866,
+    "watchers": 218,
+    "open_issues": 2408,
+    "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "claude",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "gemini",
+      "ide",
+      "openai",
+      "opencode",
+      "orchestration",
+      "tui",
+      "typescript"
+    ]
   }
 ]

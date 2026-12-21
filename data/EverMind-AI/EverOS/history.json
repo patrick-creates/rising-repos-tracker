@@ -1971,5 +1971,35 @@
       "rag",
       "skills"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "stars": 14125,
+    "forks": 1006,
+    "watchers": 107,
+    "open_issues": 102,
+    "description": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 30+ more.",
+    "topics": [
+      "agent-memory",
+      "agentic-ai",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "context-engineering",
+      "cursor",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "llm",
+      "local-first",
+      "long-term-memory",
+      "markdown",
+      "mcp",
+      "memory",
+      "memory-management",
+      "openclaw",
+      "rag",
+      "skills"
+    ]
   }
 ]

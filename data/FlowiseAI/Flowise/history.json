@@ -2307,5 +2307,32 @@
       "typescript",
       "workflow-automation"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "stars": 55626,
+    "forks": 25070,
+    "watchers": 391,
+    "open_issues": 1030,
+    "description": "Build AI Agents, Visually",
+    "topics": [
+      "agentic-ai",
+      "agentic-workflow",
+      "agents",
+      "artificial-intelligence",
+      "chatbot",
+      "chatgpt",
+      "javascript",
+      "langchain",
+      "large-language-models",
+      "low-code",
+      "multiagent-systems",
+      "no-code",
+      "openai",
+      "rag",
+      "react",
+      "typescript",
+      "workflow-automation"
+    ]
   }
 ]
