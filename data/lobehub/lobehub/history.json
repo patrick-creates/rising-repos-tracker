@@ -2142,5 +2142,25 @@
       "super-agent",
       "task-management"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "stars": 86844,
+    "forks": 16481,
+    "watchers": 347,
+    "open_issues": 1430,
+    "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+    "topics": [
+      "agent",
+      "agent-collaboration",
+      "agent-harness",
+      "loop-engineering",
+      "mcp",
+      "personal-assistant",
+      "proactive-agent",
+      "skills",
+      "super-agent",
+      "task-management"
+    ]
   }
 ]

@@ -2222,5 +2222,32 @@
       "qqbot",
       "telegram"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "stars": 48693,
+    "forks": 3855,
+    "watchers": 101,
+    "open_issues": 1371,
+    "description": "在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
+    "topics": [
+      "agent",
+      "ai",
+      "astrbot",
+      "chatbot",
+      "chatgpt",
+      "discord",
+      "docker",
+      "gemini",
+      "gpt",
+      "llama",
+      "llm",
+      "mcp",
+      "openai",
+      "python",
+      "qq",
+      "qqbot",
+      "telegram"
+    ]
   }
 ]

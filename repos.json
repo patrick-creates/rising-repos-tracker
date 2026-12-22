@@ -2358,7 +2358,8 @@
     "notes": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "stars_at_add": 37540,
     "stars_per_day_at_add": 6256.7,
-    "created_at": "2026-12-15"
+    "created_at": "2026-12-15",
+    "status": "spike"
   },
   {
     "owner": "wrong-nebula",

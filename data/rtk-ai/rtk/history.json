@@ -2206,5 +2206,28 @@
       "rust",
       "token-optimization"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "stars": 90731,
+    "forks": 5911,
+    "watchers": 210,
+    "open_issues": 1788,
+    "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+    "topics": [
+      "agentic-coding",
+      "ai-coding",
+      "anthropic",
+      "claude-code",
+      "cli",
+      "command-line-tool",
+      "cost-reduction",
+      "developer-tools",
+      "llm",
+      "open-source",
+      "productivity",
+      "rust",
+      "token-optimization"
+    ]
   }
 ]

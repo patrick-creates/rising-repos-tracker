@@ -2094,5 +2094,35 @@
       "vps-agent",
       "web-automation"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "stars": 19563,
+    "forks": 1939,
+    "watchers": 51,
+    "open_issues": 483,
+    "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.",
+    "topics": [
+      "ai-agent",
+      "browser-agent",
+      "browser-automation",
+      "browser-infrastructure",
+      "browser-use",
+      "browser-use-box",
+      "browser-use-cloud",
+      "cdp",
+      "chrome",
+      "chrome-devtools-protocol",
+      "claude-code",
+      "cloud-browser",
+      "codex",
+      "cursor",
+      "llm",
+      "mcp",
+      "persistent-browser",
+      "real-browser",
+      "vps-agent",
+      "web-automation"
+    ]
   }
 ]

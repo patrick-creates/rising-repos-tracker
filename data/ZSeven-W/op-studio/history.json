@@ -1142,5 +1142,35 @@
       "vibecoding",
       "vibedesign"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "stars": 7844,
+    "forks": 679,
+    "watchers": 46,
+    "open_issues": 22,
+    "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+    "topics": [
+      "agent",
+      "agent-team",
+      "ai",
+      "claude",
+      "claude-code",
+      "codex",
+      "dsh-plugin",
+      "fimga",
+      "flutter",
+      "mcp",
+      "opencode",
+      "openpencil",
+      "pencil",
+      "react",
+      "react-native",
+      "rust",
+      "skill",
+      "ui",
+      "vibecoding",
+      "vibedesign"
+    ]
   }
 ]
