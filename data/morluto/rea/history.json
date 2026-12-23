@@ -1284,5 +1284,35 @@
       "touhou",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "stars": 508446,
+    "forks": 121128,
+    "watchers": 1882,
+    "open_issues": 1214,
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "android",
+      "claude-code",
+      "cli",
+      "cpp",
+      "dsh-plugin",
+      "html",
+      "java",
+      "javascript",
+      "linux",
+      "mcp",
+      "nodejs",
+      "python",
+      "rea",
+      "react",
+      "rust",
+      "security",
+      "touhou",
+      "typescript"
+    ]
   }
 ]

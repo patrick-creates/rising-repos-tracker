@@ -2362,5 +2362,35 @@
       "self-hosted",
       "workflow-automation"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "stars": 188683,
+    "forks": 45763,
+    "watchers": 1520,
+    "open_issues": 885,
+    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+    "topics": [
+      "agentic-ai",
+      "agentic-workflow",
+      "agents",
+      "ai",
+      "ai-agent-builder",
+      "ai-agents",
+      "artificial-intelligence",
+      "automation",
+      "autonomous-agents",
+      "claude",
+      "gpt",
+      "llm",
+      "mcp",
+      "mcp-client",
+      "n8n-alternative",
+      "no-code",
+      "openai",
+      "python",
+      "self-hosted",
+      "workflow-automation"
+    ]
   }
 ]

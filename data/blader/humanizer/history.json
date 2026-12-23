@@ -1165,5 +1165,28 @@
       "prompt-engineering",
       "writing-tools"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "stars": 83762,
+    "forks": 6680,
+    "watchers": 314,
+    "open_issues": 15,
+    "description": "Agent skill that removes signs of AI-generated writing from text",
+    "topics": [
+      "agent-skills",
+      "ai-humanizer",
+      "ai-writing",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "cursor",
+      "humanize-ai-text",
+      "humanizer",
+      "llm",
+      "prompt-engineering",
+      "writing-tools"
+    ]
   }
 ]

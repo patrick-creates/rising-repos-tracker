@@ -373,5 +373,30 @@
       "orcarouter",
       "portkey"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "stars": 4537,
+    "forks": 497,
+    "watchers": 317,
+    "open_issues": 58,
+    "description": "Self-hosted LLM router with a managed safety net. OpenAI-compatible. BYOK. Single-workspace. Streaming. For more advanced routing choose hosted OrcaRouter",
+    "topics": [
+      "ai-gateway",
+      "ai-gateways",
+      "ai-model-gateway",
+      "anthropic-api",
+      "byok",
+      "gemini-api",
+      "litellm",
+      "llm-router",
+      "llm-router-server",
+      "one-api",
+      "openai",
+      "openai-api",
+      "openai-compatible",
+      "orcarouter",
+      "portkey"
+    ]
   }
 ]

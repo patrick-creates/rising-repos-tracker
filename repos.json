@@ -1710,7 +1710,8 @@
     "notes": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
     "stars_at_add": 6207,
     "stars_per_day_at_add": 200.2,
-    "created_at": "2026-08-13"
+    "created_at": "2026-08-13",
+    "status": "stalled"
   },
   {
     "owner": "genspark-ai",
@@ -2025,7 +2026,7 @@
     "stars_at_add": 24445,
     "stars_per_day_at_add": 1111.1,
     "created_at": "2026-10-25",
-    "status": "spike"
+    "status": "gone"
   },
   {
     "owner": "lemomo-ai",
@@ -2115,7 +2116,8 @@
     "notes": "GPT-Image-2 API and Prompts",
     "stars_at_add": 17431,
     "stars_per_day_at_add": 79.6,
-    "created_at": "2026-04-18"
+    "created_at": "2026-04-18",
+    "status": "stalled"
   },
   {
     "owner": "opensandbox-group",
@@ -2133,7 +2135,8 @@
     "notes": "🚀 World's largest GPT Image 2 prompt library, updated daily — 2000+ curated prompts with preview images, 16 languages. OpenAI's next-gen image model with pixel-perfect text rendering, cross-image consistency, and commercial-grade illustration. Free & open source.",
     "stars_at_add": 10328,
     "stars_per_day_at_add": 46.7,
-    "created_at": "2026-04-16"
+    "created_at": "2026-04-16",
+    "status": "stalled"
   },
   {
     "owner": "OpenCoworkAI",
@@ -2142,7 +2145,8 @@
     "notes": "Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.",
     "stars_at_add": 8250,
     "stars_per_day_at_add": 37.7,
-    "created_at": "2026-04-18"
+    "created_at": "2026-04-18",
+    "status": "stalled"
   },
   {
     "owner": "sandbox-quantum",
@@ -2160,7 +2164,8 @@
     "notes": "The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
     "stars_at_add": 6303,
     "stars_per_day_at_add": 33.9,
-    "created_at": "2026-05-21"
+    "created_at": "2026-05-21",
+    "status": "stalled"
   },
   {
     "owner": "erkamyaman",
