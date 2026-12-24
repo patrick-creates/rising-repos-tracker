@@ -21,10 +21,6 @@ async function searchGitHub(query) {
   return ghFetch(url);
 }
 
-async function getRepoDetails(owner, repo) {
-  return ghFetch(`https://api.github.com/repos/${owner}/${repo}`);
-}
-
 // at least 1 day, so a repo created today does not divide by zero
 const ageDays = (repo) => Math.max(1, Math.floor((Date.now() - new Date(repo.created_at)) / 86400000));
 const starsPerDay = (repo) => repo.stargazers_count / ageDays(repo);
