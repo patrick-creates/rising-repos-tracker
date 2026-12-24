@@ -2154,5 +2154,35 @@
       "tui",
       "windows"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "stars": 23744,
+    "forks": 839,
+    "watchers": 53,
+    "open_issues": 9,
+    "description": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. ",
+    "topics": [
+      "cli",
+      "containers",
+      "devops",
+      "docker",
+      "freebsd",
+      "go",
+      "golang",
+      "incident-response",
+      "kubernetes",
+      "linux",
+      "macos",
+      "monitoring",
+      "observability",
+      "process-management",
+      "sysadmin",
+      "systemd",
+      "terminal",
+      "troubleshooting",
+      "tui",
+      "windows"
+    ]
   }
 ]

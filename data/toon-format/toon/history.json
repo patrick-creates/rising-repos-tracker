@@ -1778,5 +1778,19 @@
       "serialization",
       "tokenization"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "stars": 25770,
+    "forks": 1132,
+    "watchers": 111,
+    "open_issues": 4,
+    "description": "🎒 Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts. TypeScript SDK, CLI, benchmarks.",
+    "topics": [
+      "data-format",
+      "llm",
+      "serialization",
+      "tokenization"
+    ]
   }
 ]

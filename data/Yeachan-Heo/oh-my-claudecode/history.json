@@ -2094,5 +2094,25 @@
       "parallel-execution",
       "vibe-coding"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "stars": 41417,
+    "forks": 3685,
+    "watchers": 112,
+    "open_issues": 213,
+    "description": "Teams-first Multi-agent orchestration for Claude Code",
+    "topics": [
+      "agentic-coding",
+      "ai-agents",
+      "automation",
+      "claude",
+      "claude-code",
+      "multi-agent-systems",
+      "oh-my-opencode",
+      "opencode",
+      "parallel-execution",
+      "vibe-coding"
+    ]
   }
 ]

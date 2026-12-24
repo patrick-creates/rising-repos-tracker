@@ -1232,5 +1232,26 @@
       "dshdesktop",
       "harness"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "stars": 19024,
+    "forks": 678,
+    "watchers": 56,
+    "open_issues": 203,
+    "description": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
+    "topics": [
+      "agent",
+      "apps",
+      "deepseek",
+      "deepseek-harness",
+      "deepseek-harness-desktop",
+      "desktop",
+      "dsh-desktop",
+      "dsh-plugin",
+      "dsh-plugin-desktop",
+      "dshdesktop",
+      "harness"
+    ]
   }
 ]

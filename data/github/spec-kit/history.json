@@ -2088,5 +2088,22 @@
       "spec",
       "spec-driven"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "stars": 156756,
+    "forks": 14050,
+    "watchers": 758,
+    "open_issues": 227,
+    "description": "💫 Toolkit to help you get started with SDD or any other process!",
+    "topics": [
+      "ai",
+      "copilot",
+      "development",
+      "engineering",
+      "prd",
+      "spec",
+      "spec-driven"
+    ]
   }
 ]

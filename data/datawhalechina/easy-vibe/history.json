@@ -2266,5 +2266,35 @@
       "vscode",
       "workflow"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "stars": 20731,
+    "forks": 1998,
+    "watchers": 68,
+    "open_issues": 17,
+    "description": "💻  Vibe Coding 101｜Your First Course For AI Product Builders.",
+    "topics": [
+      "agent",
+      "ai",
+      "coding",
+      "course",
+      "deepseek",
+      "gemini",
+      "genai",
+      "gpt",
+      "llm",
+      "low-code",
+      "mcp",
+      "nextjs",
+      "no-code",
+      "openai",
+      "programming",
+      "tutorial",
+      "vibe-coding",
+      "vibecoding",
+      "vscode",
+      "workflow"
+    ]
   }
 ]

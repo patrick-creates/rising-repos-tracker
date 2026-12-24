@@ -1858,5 +1858,23 @@
       "typescript",
       "web"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "stars": 29813,
+    "forks": 2637,
+    "watchers": 95,
+    "open_issues": 113,
+    "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-agents",
+      "browser-automation",
+      "javascript",
+      "mcp",
+      "typescript",
+      "web"
+    ]
   }
 ]

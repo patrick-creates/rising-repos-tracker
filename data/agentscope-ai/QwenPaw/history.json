@@ -2130,5 +2130,31 @@
       "super-agent",
       "webui"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "stars": 38710,
+    "forks": 3382,
+    "watchers": 111,
+    "open_issues": 1312,
+    "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
+    "topics": [
+      "agent",
+      "agent-harness",
+      "agentscope",
+      "ai-agent",
+      "ai-agents",
+      "chatbot",
+      "harness-engineering",
+      "llm-tools",
+      "llms",
+      "loop-engineering",
+      "mcp",
+      "personal-ai-assistant",
+      "self-hosted",
+      "skills",
+      "super-agent",
+      "webui"
+    ]
   }
 ]

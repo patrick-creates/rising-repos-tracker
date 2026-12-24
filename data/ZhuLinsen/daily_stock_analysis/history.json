@@ -2032,5 +2032,30 @@
       "taiwan-stock",
       "us-stock"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "stars": 78682,
+    "forks": 60381,
+    "watchers": 293,
+    "open_issues": 62,
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "topics": [
+      "a-stock",
+      "ai-agent",
+      "aigc",
+      "desktop-app",
+      "electron",
+      "equity-research",
+      "hk-stock",
+      "llm",
+      "mcp",
+      "quant",
+      "quantitative-finance",
+      "quantitative-trading",
+      "stock-analysis",
+      "taiwan-stock",
+      "us-stock"
+    ]
   }
 ]

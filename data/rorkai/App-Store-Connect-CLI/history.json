@@ -1424,5 +1424,30 @@
       "testflight",
       "xcode"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "stars": 8708,
+    "forks": 775,
+    "watchers": 16,
+    "open_issues": 0,
+    "description": "Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more",
+    "topics": [
+      "app-store-connect",
+      "apple",
+      "automation",
+      "cicd",
+      "cli",
+      "command-line-tool",
+      "developer-tools",
+      "devops",
+      "go",
+      "golang",
+      "ios",
+      "macos",
+      "swift",
+      "testflight",
+      "xcode"
+    ]
   }
 ]

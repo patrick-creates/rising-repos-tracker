@@ -2214,5 +2214,34 @@
       "orca-plugin",
       "pi"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "stars": 31091,
+    "forks": 2789,
+    "watchers": 80,
+    "open_issues": 291,
+    "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
+    "topics": [
+      "agentmemory",
+      "agents",
+      "ai",
+      "claude",
+      "claudecode",
+      "codex",
+      "copilot",
+      "cursor",
+      "dsh-plugin",
+      "genai",
+      "harness",
+      "hermes",
+      "memory",
+      "omp",
+      "openclaw",
+      "opencode",
+      "orca-plugin",
+      "pi",
+      "rex-plugin"
+    ]
   }
 ]
