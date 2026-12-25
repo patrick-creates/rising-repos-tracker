@@ -11,6 +11,7 @@ All notable changes to the tracker code and docs are documented here. Daily data
 - First report: `reports/2026-W42.md`.
 - Weekly report marks unusual growth (over 50% in a week or 25% in a day) with ⚠️ and a note; README explains that star counts are taken from the GitHub API as they are.
 - Dashboard: filter the repo table by age (created in the last 90 or 180 days).
+- Dashboard: maker link in the subtitle, as in the README.
 - `scripts/tracker.test.js`: tests for velocity and for merging data of renamed repos. All tests: `node --test scripts/tracker.test.js scripts/weekly-report.test.js`.
 
 - Tests workflow: runs `node --test scripts/*.test.js` on every push.
