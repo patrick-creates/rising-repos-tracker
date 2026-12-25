@@ -13,28 +13,28 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
 
       - name: Cache Puppeteer browser
-        uses: actions/cache@v6
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.cache/puppeteer
-          key: puppeteer-${{ runner.os }}-v23
+          key: puppeteer-${{ runner.os }}-v26.3.0
 
       - name: Cache node_modules
-        uses: actions/cache@v6
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         id: npm-cache
         with:
           path: node_modules
-          key: npm-${{ runner.os }}-puppeteer-v23
+          key: npm-${{ runner.os }}-puppeteer-v26.3.0
 
       - name: Install Puppeteer
         if: steps.npm-cache.outputs.cache-hit != 'true'
-        run: npm install puppeteer@23
+        run: npm install puppeteer@26.3.0
 
       - name: Wait for CDN to propagate
         run: sleep 60
