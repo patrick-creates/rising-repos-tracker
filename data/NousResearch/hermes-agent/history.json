@@ -2315,5 +2315,28 @@
       "nous-research",
       "openai"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "stars": 276105,
+    "forks": 63339,
+    "watchers": 1045,
+    "open_issues": 59017,
+    "description": "The agent that grows with you",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "hermes",
+      "hermes-agent",
+      "llm",
+      "nous-research",
+      "openai"
+    ]
   }
 ]

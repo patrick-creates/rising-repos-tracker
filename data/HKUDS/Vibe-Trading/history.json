@@ -1834,5 +1834,25 @@
       "quantitative-finance",
       "trading"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "stars": 43623,
+    "forks": 6858,
+    "watchers": 186,
+    "open_issues": 107,
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "topics": [
+      "ai-agent",
+      "algorithmic-trading",
+      "backtesting",
+      "fintech",
+      "llm",
+      "mcp",
+      "multi-agent",
+      "python",
+      "quantitative-finance",
+      "trading"
+    ]
   }
 ]

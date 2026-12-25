@@ -735,5 +735,24 @@
       "reverse-engineering",
       "saas"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "stars": 12936,
+    "forks": 2366,
+    "watchers": 122,
+    "open_issues": 64,
+    "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "app-clone",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "indie-hacker",
+      "reverse-engineering",
+      "saas"
+    ]
   }
 ]

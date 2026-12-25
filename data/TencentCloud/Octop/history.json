@@ -889,5 +889,27 @@
       "local-first",
       "long-term-memory"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "stars": 14003,
+    "forks": 1972,
+    "watchers": 84,
+    "open_issues": 735,
+    "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+    "topics": [
+      "agent",
+      "agent-memory",
+      "agentic-ai",
+      "docker",
+      "harness",
+      "knowledge-base",
+      "local-first",
+      "long-term-memory",
+      "multi-agent",
+      "openclaw",
+      "python",
+      "self-hosted"
+    ]
   }
 ]

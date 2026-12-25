@@ -840,5 +840,27 @@
       "mcp",
       "rust"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "stars": 29562,
+    "forks": 2224,
+    "watchers": 63,
+    "open_issues": 143,
+    "description": "Computer use CLI for AI agents",
+    "topics": [
+      "accessibility",
+      "accessibility-api",
+      "ai-agents",
+      "automation",
+      "cli",
+      "computer-use",
+      "computer-use-agent",
+      "computer-use-agents",
+      "desktop-automation",
+      "macos",
+      "mcp",
+      "rust"
+    ]
   }
 ]

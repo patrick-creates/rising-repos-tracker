@@ -2030,5 +2030,21 @@
       "transformer",
       "whisper"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "stars": 56439,
+    "forks": 6451,
+    "watchers": 430,
+    "open_issues": 401,
+    "description": "Port of OpenAI's Whisper model in C/C++",
+    "topics": [
+      "inference",
+      "openai",
+      "speech-recognition",
+      "speech-to-text",
+      "transformer",
+      "whisper"
+    ]
   }
 ]

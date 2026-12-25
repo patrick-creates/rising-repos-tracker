@@ -1722,5 +1722,25 @@
       "terminal",
       "tui"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "stars": 10089,
+    "forks": 370,
+    "watchers": 12,
+    "open_issues": 199,
+    "description": "Review-first terminal diff viewer for agentic coders",
+    "topics": [
+      "agents",
+      "cli",
+      "code-review",
+      "diff",
+      "git",
+      "jj",
+      "jujutsu",
+      "sapling",
+      "terminal",
+      "tui"
+    ]
   }
 ]

@@ -70,5 +70,23 @@
       "rust",
       "step"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "stars": 37958,
+    "forks": 2917,
+    "watchers": 109,
+    "open_issues": 237,
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "topics": [
+      "3d",
+      "3mf",
+      "ai-agents",
+      "cad",
+      "gltf",
+      "mcp",
+      "rust",
+      "step"
+    ]
   }
 ]

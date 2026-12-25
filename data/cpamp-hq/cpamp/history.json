@@ -392,5 +392,29 @@
       "sqlite",
       "usage-tracking"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "stars": 4171,
+    "forks": 475,
+    "watchers": 2,
+    "open_issues": 39,
+    "description": "Self-hosted AI gateway observability, token cost analytics, and operations control plane for CPA / CLIProxyAPI v8 — SQLite request tracing, redacted diagnosis, and zero prompt capture.",
+    "topics": [
+      "ai-gateway",
+      "cliproxyapi",
+      "cost-analysis",
+      "cpa",
+      "developer-tools",
+      "gateway-monitoring",
+      "go",
+      "observability",
+      "openai-compatible",
+      "react",
+      "request-monitoring",
+      "self-hosted",
+      "sqlite",
+      "usage-tracking"
+    ]
   }
 ]
