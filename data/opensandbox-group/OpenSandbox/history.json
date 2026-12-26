@@ -494,5 +494,21 @@
       "kubernetes",
       "sandbox"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 18629,
+    "forks": 1889,
+    "watchers": 66,
+    "open_issues": 325,
+    "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
+    "topics": [
+      "aaif",
+      "ai",
+      "ai-agent",
+      "ai-infra",
+      "kubernetes",
+      "sandbox"
+    ]
   }
 ]

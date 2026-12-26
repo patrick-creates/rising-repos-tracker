@@ -1658,5 +1658,18 @@
       "mcp-server",
       "xiaohongshu-mcp"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 17970,
+    "forks": 2628,
+    "watchers": 39,
+    "open_issues": 106,
+    "description": "MCP for xiaohongshu.com",
+    "topics": [
+      "mcp",
+      "mcp-server",
+      "xiaohongshu-mcp"
+    ]
   }
 ]

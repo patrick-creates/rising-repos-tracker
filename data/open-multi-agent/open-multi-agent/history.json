@@ -694,5 +694,34 @@
       "self-hosted",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 7202,
+    "forks": 2454,
+    "watchers": 57,
+    "open_issues": 19,
+    "description": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
+    "topics": [
+      "agent-framework",
+      "agent-orchestration",
+      "agentic-ai",
+      "ai-agents",
+      "ai-governance",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "deepseek",
+      "gemini",
+      "llm",
+      "local-llm",
+      "mcp",
+      "multi-agent",
+      "observability",
+      "ollama",
+      "openai",
+      "self-hosted",
+      "typescript"
+    ]
   }
 ]

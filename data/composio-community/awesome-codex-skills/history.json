@@ -1646,5 +1646,27 @@
       "llm",
       "skills"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 17675,
+    "forks": 1905,
+    "watchers": 45,
+    "open_issues": 467,
+    "description": "A curated list of practical Codex skills for automating workflows across the Codex CLI and API.",
+    "topics": [
+      "awesome",
+      "awesome-lists",
+      "awesome-resources",
+      "codex",
+      "codex-cli",
+      "codex-skills",
+      "coding-agent-skills",
+      "coding-agents",
+      "gpt-5-1-codex",
+      "gpt-5-codex",
+      "llm",
+      "skills"
+    ]
   }
 ]

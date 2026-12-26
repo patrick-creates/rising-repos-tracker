@@ -138,5 +138,33 @@
       "voice-control",
       "windows"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 44019,
+    "forks": 7309,
+    "watchers": 162,
+    "open_issues": 2598,
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "topics": [
+      "ai-agent",
+      "claude",
+      "computer-use",
+      "desktop-agent",
+      "gemini",
+      "linux",
+      "llm",
+      "macos",
+      "mcp",
+      "open-source",
+      "openai",
+      "screen-agent",
+      "skydive-alternative",
+      "swift",
+      "swiftui",
+      "voice-assistant",
+      "voice-control",
+      "windows"
+    ]
   }
 ]

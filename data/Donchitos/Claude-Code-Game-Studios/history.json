@@ -680,5 +680,27 @@
       "unity",
       "unreal-engine"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 44506,
+    "forks": 5910,
+    "watchers": 290,
+    "open_issues": 107,
+    "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+    "topics": [
+      "ai-agents",
+      "ai-assisted-development",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "game-design",
+      "game-development",
+      "gamedev",
+      "godot",
+      "indie-game-dev",
+      "unity",
+      "unreal-engine"
+    ]
   }
 ]

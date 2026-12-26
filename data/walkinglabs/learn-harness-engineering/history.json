@@ -1870,5 +1870,27 @@
       "harness-framework",
       "llm"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 27576,
+    "forks": 3179,
+    "watchers": 137,
+    "open_issues": 25,
+    "description": "Harness engineering beginner tutorial, from 0 to 1",
+    "topics": [
+      "agent",
+      "agentic",
+      "agentic-ai",
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "dsh",
+      "dsh-plugin",
+      "harness",
+      "harness-engineering",
+      "harness-framework",
+      "llm"
+    ]
   }
 ]

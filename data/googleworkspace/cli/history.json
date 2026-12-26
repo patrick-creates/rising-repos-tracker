@@ -2294,5 +2294,31 @@
       "oauth2",
       "rust"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 32935,
+    "forks": 2066,
+    "watchers": 96,
+    "open_issues": 137,
+    "description": " Community CLI for Google Workspace APIs.",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "automation",
+      "cli",
+      "discovery-api",
+      "gemini-cli-extension",
+      "google-admin",
+      "google-api",
+      "google-calendar",
+      "google-chat",
+      "google-docs",
+      "google-drive",
+      "google-sheets",
+      "google-workspace",
+      "oauth2",
+      "rust"
+    ]
   }
 ]

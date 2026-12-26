@@ -328,5 +328,35 @@
       "video-generation",
       "windows"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 10418,
+    "forks": 1331,
+    "watchers": 81,
+    "open_issues": 92,
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "topics": [
+      "agent",
+      "ai-chat",
+      "ai-studio",
+      "all-in-one",
+      "coding-agent",
+      "desktop-app",
+      "flux",
+      "image-generation",
+      "linux",
+      "llm",
+      "local-ai",
+      "local-llm",
+      "open-source",
+      "privacy",
+      "self-hosted",
+      "stable-diffusion",
+      "uncensored",
+      "uncensored-ai",
+      "video-generation",
+      "windows"
+    ]
   }
 ]

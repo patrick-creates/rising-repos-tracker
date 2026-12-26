@@ -266,5 +266,33 @@
       "static-site",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 11240,
+    "forks": 2900,
+    "watchers": 30,
+    "open_issues": 21,
+    "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "topics": [
+      "ai-art",
+      "character-design",
+      "character-reference",
+      "character-sheet",
+      "chinese",
+      "cloudflare-pages",
+      "cloudflare-workers",
+      "comfyui",
+      "gallery",
+      "gemini",
+      "gpt-image",
+      "i18n",
+      "openai",
+      "pose",
+      "react",
+      "reference-images",
+      "static-site",
+      "typescript"
+    ]
   }
 ]

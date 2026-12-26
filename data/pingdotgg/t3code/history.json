@@ -662,5 +662,23 @@
       "code",
       "vibe-coding"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 112804,
+    "forks": 18558,
+    "watchers": 161,
+    "open_issues": 2860,
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "topics": [
+      "agent-orchestration",
+      "agents",
+      "ai",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "code",
+      "vibe-coding"
+    ]
   }
 ]

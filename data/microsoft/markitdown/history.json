@@ -2122,5 +2122,22 @@
       "openai",
       "pdf"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 204522,
+    "forks": 15732,
+    "watchers": 628,
+    "open_issues": 1021,
+    "description": "Python tool for converting files and office documents to Markdown.",
+    "topics": [
+      "autogen",
+      "autogen-extension",
+      "langchain",
+      "markdown",
+      "microsoft-office",
+      "openai",
+      "pdf"
+    ]
   }
 ]

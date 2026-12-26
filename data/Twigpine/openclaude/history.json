@@ -1898,5 +1898,20 @@
       "cli",
       "coding"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "stars": 34882,
+    "forks": 9132,
+    "watchers": 221,
+    "open_issues": 61,
+    "description": "Open terminal for any LLM",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-tools",
+      "cli",
+      "coding"
+    ]
   }
 ]
