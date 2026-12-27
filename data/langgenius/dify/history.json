@@ -2581,5 +2581,33 @@
       "skills",
       "workflow"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "stars": 163798,
+    "forks": 25999,
+    "watchers": 896,
+    "open_issues": 1755,
+    "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "agentic-framework",
+      "agentic-workflow",
+      "ai",
+      "automation",
+      "claude",
+      "deepseek",
+      "genai",
+      "gpt",
+      "llm",
+      "low-code",
+      "mcp",
+      "no-code",
+      "openai",
+      "python",
+      "skills",
+      "workflow"
+    ]
   }
 ]

@@ -858,8 +858,7 @@
     "notes": "The absolute trainer to light up AI agents.",
     "stars_at_add": 17310,
     "stars_per_day_at_add": 47.8,
-    "created_at": "2025-06-18",
-    "status": "stalled"
+    "created_at": "2025-06-18"
   },
   {
     "owner": "JCodesMore",
@@ -1072,7 +1071,8 @@
     "notes": "Why is this running?",
     "stars_at_add": 18032,
     "stars_per_day_at_add": 94.9,
-    "created_at": "2025-12-20"
+    "created_at": "2025-12-20",
+    "status": "stalled"
   },
   {
     "owner": "browser-use",
@@ -1788,8 +1788,7 @@
     "notes": "The open source AI research agent.",
     "stars_at_add": 9813,
     "stars_per_day_at_add": 51.1,
-    "created_at": "2026-03-19",
-    "status": "stalled"
+    "created_at": "2026-03-19"
   },
   {
     "owner": "Nasiko-Labs",
@@ -1873,7 +1872,8 @@
     "notes": "Reverse engineer anything with agents, from app behavior down to native binaries.",
     "stars_at_add": 132693,
     "stars_per_day_at_add": 733.1,
-    "created_at": "2026-04-14"
+    "created_at": "2026-04-14",
+    "status": "spike"
   },
   {
     "owner": "TencentCloud",

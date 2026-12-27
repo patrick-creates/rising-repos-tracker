@@ -2176,5 +2176,23 @@
       "mcp",
       "productivity"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "stars": 330043,
+    "forks": 48089,
+    "watchers": 1602,
+    "open_issues": 292,
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "developer-tools",
+      "llm",
+      "mcp",
+      "productivity"
+    ]
   }
 ]

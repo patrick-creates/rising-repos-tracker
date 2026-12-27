@@ -1912,5 +1912,23 @@
       "operating-system",
       "rust"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "stars": 18289,
+    "forks": 2273,
+    "watchers": 130,
+    "open_issues": 140,
+    "description": "Open-source Agent Operating System",
+    "topics": [
+      "agent-framework",
+      "ai-agents",
+      "llm",
+      "mcp",
+      "open-source",
+      "openclaw",
+      "operating-system",
+      "rust"
+    ]
   }
 ]
