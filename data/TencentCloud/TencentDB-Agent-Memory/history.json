@@ -1744,5 +1744,24 @@
       "openclaw-plugin",
       "vector-search"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "stars": 31721,
+    "forks": 3144,
+    "watchers": 94,
+    "open_issues": 698,
+    "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
+    "topics": [
+      "agent",
+      "ai-agent",
+      "embedding",
+      "llm",
+      "local-first",
+      "long-term-memory",
+      "memory",
+      "openclaw-plugin",
+      "vector-search"
+    ]
   }
 ]

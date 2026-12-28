@@ -2274,5 +2274,35 @@
       "terminal",
       "worktrees"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "stars": 17755,
+    "forks": 1617,
+    "watchers": 34,
+    "open_issues": 1480,
+    "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
+    "topics": [
+      "ade",
+      "agent",
+      "agent-orchestration",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "conductor",
+      "cursor-agent",
+      "developer-tools",
+      "devtools",
+      "ide",
+      "macos",
+      "opencode",
+      "orchestration",
+      "parallel-agents",
+      "terminal",
+      "worktrees"
+    ]
   }
 ]

@@ -1,0 +1,17 @@
+[
+  {
+    "date": "2026-12-28",
+    "stars": 18635,
+    "forks": 769,
+    "watchers": 106,
+    "open_issues": 3651,
+    "description": "A stupidly fast language for building anything.",
+    "topics": [
+      "blood",
+      "cli",
+      "compiler",
+      "programming-language",
+      "refinement-types"
+    ]
+  }
+]

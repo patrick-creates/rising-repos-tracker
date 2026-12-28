@@ -1410,5 +1410,27 @@
       "second-brain",
       "tauri"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "stars": 43358,
+    "forks": 4247,
+    "watchers": 193,
+    "open_issues": 329,
+    "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "ai-assistant",
+      "desktop",
+      "llm",
+      "local-first",
+      "mcp",
+      "personal-ai",
+      "privacy",
+      "rust",
+      "second-brain",
+      "tauri"
+    ]
   }
 ]

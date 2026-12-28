@@ -2,6 +2,7 @@
 
 One report per ISO week: fastest-growing repos by stars gained and by growth rate, plus newly tracked repos. Written automatically every Monday.
 
+- [2026-W52](./2026-W52.md)
 - [2026-W51](./2026-W51.md)
 - [2026-W50](./2026-W50.md)
 - [2026-W49](./2026-W49.md)

@@ -2046,5 +2046,29 @@
       "self-hosted",
       "self-improving"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "stars": 11255,
+    "forks": 5623,
+    "watchers": 230,
+    "open_issues": 1148,
+    "description": "Multi-Agent Harness for Production AI",
+    "topics": [
+      "agent",
+      "agent-framework",
+      "agent-skills",
+      "anthropic",
+      "automation",
+      "autonomous-agents",
+      "claude",
+      "harness",
+      "harness-engineering",
+      "human-in-the-loop",
+      "openai",
+      "python",
+      "self-hosted",
+      "self-improving"
+    ]
   }
 ]
