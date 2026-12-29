@@ -166,5 +166,26 @@
       "registry",
       "secrets"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "stars": 11680,
+    "forks": 1398,
+    "watchers": 28,
+    "open_issues": 677,
+    "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+    "topics": [
+      "agents",
+      "api-keys",
+      "cli",
+      "credentials",
+      "developer-tools",
+      "dsh-plugin",
+      "mcp",
+      "proxy",
+      "python",
+      "registry",
+      "secrets"
+    ]
   }
 ]

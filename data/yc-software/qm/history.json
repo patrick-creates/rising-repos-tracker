@@ -12,5 +12,19 @@
       "harness",
       "qm"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "stars": 16736,
+    "forks": 2078,
+    "watchers": 76,
+    "open_issues": 1479,
+    "description": "Multiplayer agent harness for teams",
+    "topics": [
+      "ai",
+      "assistant",
+      "harness",
+      "qm"
+    ]
   }
 ]

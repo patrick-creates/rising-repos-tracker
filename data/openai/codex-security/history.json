@@ -1829,5 +1829,30 @@
       "typescript",
       "vulnerability-scanning"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "stars": 14929,
+    "forks": 1266,
+    "watchers": 59,
+    "open_issues": 207,
+    "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
+    "topics": [
+      "ai-security",
+      "application-security",
+      "cli",
+      "code-scanning",
+      "codex",
+      "codex-security",
+      "cybersecurity",
+      "devsecops",
+      "nodejs",
+      "npm",
+      "openai",
+      "sdk",
+      "security",
+      "typescript",
+      "vulnerability-scanning"
+    ]
   }
 ]

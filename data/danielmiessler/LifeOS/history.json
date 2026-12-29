@@ -1931,5 +1931,24 @@
       "personal-ai",
       "productivity"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "stars": 21132,
+    "forks": 2627,
+    "watchers": 196,
+    "open_issues": 456,
+    "description": "⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.",
+    "topics": [
+      "ai",
+      "ai-harness",
+      "augmentation",
+      "coding",
+      "humans",
+      "intent-engineering",
+      "lifeos",
+      "personal-ai",
+      "productivity"
+    ]
   }
 ]

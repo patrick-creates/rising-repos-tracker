@@ -678,5 +678,25 @@
       "responses-api",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "stars": 16297,
+    "forks": 1249,
+    "watchers": 47,
+    "open_issues": 15,
+    "description": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images.",
+    "topics": [
+      "chatgpt",
+      "chatgpt-pro",
+      "codex",
+      "free-ai",
+      "mcp",
+      "openai",
+      "playwright",
+      "quickstart",
+      "responses-api",
+      "typescript"
+    ]
   }
 ]

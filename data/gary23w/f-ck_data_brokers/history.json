@@ -23,5 +23,30 @@
       "privacy-tools",
       "python"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "stars": 14200,
+    "forks": 994,
+    "watchers": 89,
+    "open_issues": 21,
+    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "topics": [
+      "ccpa",
+      "cli",
+      "data-brokers",
+      "data-deletion",
+      "gdpr",
+      "lgpd",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "opt-out",
+      "personal-data",
+      "pipeda",
+      "privacy",
+      "privacy-tools",
+      "python"
+    ]
   }
 ]

@@ -2233,5 +2233,26 @@
       "python",
       "structured-data"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "stars": 40090,
+    "forks": 2840,
+    "watchers": 169,
+    "open_issues": 210,
+    "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+    "topics": [
+      "gemini",
+      "gemini-ai",
+      "gemini-api",
+      "gemini-flash",
+      "gemini-pro",
+      "information-extration",
+      "large-language-models",
+      "llm",
+      "nlp",
+      "python",
+      "structured-data"
+    ]
   }
 ]

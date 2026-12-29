@@ -1568,5 +1568,19 @@
       "summarize",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "stars": 6928,
+    "forks": 477,
+    "watchers": 16,
+    "open_issues": 6,
+    "description": "Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension.",
+    "topics": [
+      "ai",
+      "cli",
+      "summarize",
+      "typescript"
+    ]
   }
 ]
