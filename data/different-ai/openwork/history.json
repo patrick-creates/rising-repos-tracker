@@ -526,5 +526,29 @@
       "opencode",
       "self-hosted"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "stars": 24929,
+    "forks": 2568,
+    "watchers": 91,
+    "open_issues": 450,
+    "description": "The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)",
+    "topics": [
+      "ai-agent",
+      "ai-agents",
+      "claude-cowork",
+      "claude-cowork-alternative",
+      "claude-desktop",
+      "desktop-app",
+      "local-llm",
+      "mcp",
+      "mcp-apps",
+      "mcp-client",
+      "ollama",
+      "open-source",
+      "opencode",
+      "self-hosted"
+    ]
   }
 ]

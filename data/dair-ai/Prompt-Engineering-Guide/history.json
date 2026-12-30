@@ -2310,5 +2310,26 @@
       "prompt-engineering",
       "rag"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "stars": 81101,
+    "forks": 8846,
+    "watchers": 759,
+    "open_issues": 302,
+    "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+    "topics": [
+      "agent",
+      "agents",
+      "ai-agents",
+      "chatgpt",
+      "deep-learning",
+      "generative-ai",
+      "language-model",
+      "llms",
+      "openai",
+      "prompt-engineering",
+      "rag"
+    ]
   }
 ]

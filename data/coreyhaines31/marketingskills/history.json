@@ -2558,5 +2558,35 @@
       "seo",
       "skill-md"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "stars": 69615,
+    "forks": 10447,
+    "watchers": 425,
+    "open_issues": 124,
+    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-seo",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "codex",
+      "content-marketing",
+      "conversion-rate-optimization",
+      "copywriting",
+      "cursor",
+      "email-marketing",
+      "generative-engine-optimization",
+      "growth-marketing",
+      "marketing",
+      "marketing-automation",
+      "saas-marketing",
+      "seo",
+      "skill-md"
+    ]
   }
 ]

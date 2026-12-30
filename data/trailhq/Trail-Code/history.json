@@ -1598,5 +1598,30 @@
       "openai",
       "tree-sitter"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "stars": 11895,
+    "forks": 1082,
+    "watchers": 34,
+    "open_issues": 303,
+    "description": "Run 10x more Claude Code/Codex sessions without losing track. Answer them all from one place. Share a live session with a teammate when you need help. Team memory saves past decisions, so agents don't ask twice.",
+    "topics": [
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "context-engineering",
+      "developer-tools",
+      "human-in-the-loop",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "multi-agent",
+      "open-source",
+      "openai"
+    ]
   }
 ]

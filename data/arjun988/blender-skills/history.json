@@ -313,5 +313,26 @@
       "game-development",
       "mcp"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "stars": 10350,
+    "forks": 855,
+    "watchers": 41,
+    "open_issues": 3,
+    "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+    "topics": [
+      "3d-models",
+      "agent",
+      "agent-skills",
+      "blender",
+      "blender-addon",
+      "blender-mcp",
+      "claude-code",
+      "claude-skills",
+      "cursor-ai",
+      "game-development",
+      "mcp"
+    ]
   }
 ]

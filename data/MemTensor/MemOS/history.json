@@ -2294,5 +2294,34 @@
       "skills",
       "token-savings"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "stars": 12730,
+    "forks": 1159,
+    "watchers": 56,
+    "open_issues": 195,
+    "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "ai",
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "deepseek-harness",
+      "dsh-plugin",
+      "hermes",
+      "llm",
+      "long-term-memory",
+      "mcp",
+      "memory",
+      "memory-management",
+      "openclaw",
+      "rag",
+      "self-evolving",
+      "skills",
+      "token-savings"
+    ]
   }
 ]

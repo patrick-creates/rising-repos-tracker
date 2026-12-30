@@ -2670,5 +2670,34 @@
       "uikit",
       "windsurf-ai"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "stars": 176266,
+    "forks": 18222,
+    "watchers": 647,
+    "open_issues": 264,
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "topics": [
+      "ai-skills",
+      "antigravity",
+      "claude",
+      "claude-code",
+      "codex",
+      "command-line",
+      "copilot",
+      "cursor-ai",
+      "html5",
+      "kiro",
+      "landing-page",
+      "mobile-ui",
+      "qoder",
+      "react",
+      "tailwindcss",
+      "trae",
+      "ui-design",
+      "uikit",
+      "windsurf-ai"
+    ]
   }
 ]

@@ -28,5 +28,20 @@
       "programming-language",
       "refinement-types"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "stars": 26177,
+    "forks": 1238,
+    "watchers": 145,
+    "open_issues": 4051,
+    "description": "A stupidly fast language for building anything.",
+    "topics": [
+      "blood",
+      "cli",
+      "compiler",
+      "programming-language",
+      "refinement-types"
+    ]
   }
 ]

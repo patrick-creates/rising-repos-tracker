@@ -2310,5 +2310,33 @@
       "python",
       "rag"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "stars": 47018,
+    "forks": 8218,
+    "watchers": 198,
+    "open_issues": 576,
+    "description": "Build resilient agents.",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "chatgpt",
+      "deepagents",
+      "enterprise",
+      "framework",
+      "gemini",
+      "generative-ai",
+      "langchain",
+      "langgraph",
+      "llm",
+      "multiagent",
+      "open-source",
+      "openai",
+      "pydantic",
+      "python",
+      "rag"
+    ]
   }
 ]
