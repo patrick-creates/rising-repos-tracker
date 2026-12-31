@@ -2260,5 +2260,27 @@
       "vscode",
       "vscode-extension"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 28675,
+    "forks": 2669,
+    "watchers": 2,
+    "open_issues": 12,
+    "description": null,
+    "topics": [
+      "chatgpt",
+      "claude",
+      "copilot",
+      "cursor",
+      "developer-tools",
+      "editor",
+      "llm",
+      "open-source",
+      "openai",
+      "visual-studio-code",
+      "vscode",
+      "vscode-extension"
+    ]
   }
 ]

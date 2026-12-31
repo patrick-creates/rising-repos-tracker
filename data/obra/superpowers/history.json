@@ -1928,5 +1928,23 @@
       "subagent-driven-development",
       "superpowers"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 346432,
+    "forks": 30689,
+    "watchers": 1229,
+    "open_issues": 256,
+    "description": "An agentic skills framework & software development methodology that works.",
+    "topics": [
+      "ai",
+      "brainstorming",
+      "coding",
+      "obra",
+      "sdlc",
+      "skills",
+      "subagent-driven-development",
+      "superpowers"
+    ]
   }
 ]

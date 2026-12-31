@@ -2413,5 +2413,28 @@
       "palantir",
       "situation"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 96628,
+    "forks": 14802,
+    "watchers": 528,
+    "open_issues": 425,
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "topics": [
+      "agent",
+      "ai",
+      "dashboard",
+      "gemini-cli-extension",
+      "geopolitics",
+      "mcp",
+      "mcp-server",
+      "monitoring",
+      "news",
+      "opensource",
+      "osint",
+      "palantir",
+      "situation"
+    ]
   }
 ]

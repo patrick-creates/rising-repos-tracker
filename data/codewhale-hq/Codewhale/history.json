@@ -2562,5 +2562,33 @@
       "terminal",
       "tui"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 41312,
+    "forks": 3629,
+    "watchers": 157,
+    "open_issues": 149,
+    "description": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
+    "topics": [
+      "agent-client-protocol",
+      "agent-orchestration",
+      "ai-agent",
+      "ai-coding",
+      "cli",
+      "coding-agent",
+      "deepseek",
+      "developer-tools",
+      "llm",
+      "local-llm",
+      "mcp",
+      "multi-agent",
+      "ollama",
+      "open-source",
+      "openai-compatible",
+      "rust",
+      "terminal",
+      "tui"
+    ]
   }
 ]

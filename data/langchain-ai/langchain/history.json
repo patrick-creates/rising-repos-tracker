@@ -2740,5 +2740,35 @@
       "rag",
       "typescript"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 151392,
+    "forks": 25426,
+    "watchers": 966,
+    "open_issues": 902,
+    "description": "The agent engineering platform.",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "deepagents",
+      "enterprise",
+      "framework",
+      "gemini",
+      "generative-ai",
+      "langchain",
+      "langgraph",
+      "llm",
+      "multiagent",
+      "open-source",
+      "openai",
+      "pydantic",
+      "python",
+      "rag",
+      "typescript"
+    ]
   }
 ]

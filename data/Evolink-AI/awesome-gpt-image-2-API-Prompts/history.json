@@ -1078,5 +1078,35 @@
       "text-to-image",
       "visual-ai"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 17486,
+    "forks": 1747,
+    "watchers": 58,
+    "open_issues": 6,
+    "description": "GPT-Image-2 API and Prompts",
+    "topics": [
+      "ai-art",
+      "api",
+      "awesome-list",
+      "awesome-lists",
+      "chatgpt",
+      "creative-tools",
+      "generative-ai",
+      "gpt-image-2",
+      "gpt-image-2-api",
+      "gpt-image-2-prompts",
+      "gptimage2",
+      "image-generation",
+      "image-models",
+      "image-prompt",
+      "image-to-image",
+      "openai",
+      "prompt-collection",
+      "prompt-engineering",
+      "text-to-image",
+      "visual-ai"
+    ]
   }
 ]

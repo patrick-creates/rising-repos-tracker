@@ -1468,5 +1468,35 @@
       "project-management",
       "workflow-automation"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 125851,
+    "forks": 20934,
+    "watchers": 552,
+    "open_issues": 6800,
+    "description": "The open-source app everyone uses to manage agents at work",
+    "topics": [
+      "acpx",
+      "agent-orchestration",
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "ai-engineering",
+      "ai-governance",
+      "ai-tools",
+      "autonomous-agents",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "hermes",
+      "llm",
+      "mcp",
+      "multi-agent",
+      "openclaw",
+      "project-management",
+      "workflow-automation"
+    ]
   }
 ]

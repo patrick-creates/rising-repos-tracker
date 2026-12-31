@@ -2700,5 +2700,35 @@
       "ui",
       "unsloth"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 86153,
+    "forks": 8090,
+    "watchers": 406,
+    "open_issues": 1100,
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "topics": [
+      "agent",
+      "ai",
+      "chatgpt",
+      "deepseek",
+      "fine-tuning",
+      "gemma",
+      "image-generation",
+      "llama",
+      "llm",
+      "llms",
+      "openai",
+      "python",
+      "qwen",
+      "reinforcement-learning",
+      "self-hosted",
+      "stable-diffusion",
+      "text-to-speech",
+      "tts",
+      "ui",
+      "unsloth"
+    ]
   }
 ]

@@ -2010,5 +2010,28 @@
       "sandbox",
       "skills"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 14702,
+    "forks": 1114,
+    "watchers": 61,
+    "open_issues": 192,
+    "description": "Open-source personal memory for AI agents. One long-term memory shared by Claude Code, Codex, Cursor, OpenClaw and more.",
+    "topics": [
+      "agent-memory",
+      "ai-agents",
+      "ai-memory",
+      "claude-skills",
+      "harness",
+      "long-term-memory",
+      "loop-engineering",
+      "mcp",
+      "memory",
+      "openclaw",
+      "openclaw-skills",
+      "sandbox",
+      "skills"
+    ]
   }
 ]

@@ -1405,7 +1405,8 @@
     "notes": "The end of web parsing. The beginning of scalable pixel-native search. link: https://pixelrag.ai/",
     "stars_at_add": 6584,
     "stars_per_day_at_add": 146.3,
-    "created_at": "2026-05-29"
+    "created_at": "2026-05-29",
+    "status": "stalled"
   },
   {
     "owner": "steipete",
@@ -1854,7 +1855,8 @@
     "notes": "runs anywhere. uses anything",
     "stars_at_add": 33645,
     "stars_per_day_at_add": 179.9,
-    "created_at": "2026-04-01"
+    "created_at": "2026-04-01",
+    "status": "stalled"
   },
   {
     "owner": "rocketride-org",

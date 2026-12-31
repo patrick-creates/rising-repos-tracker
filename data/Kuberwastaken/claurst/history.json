@@ -1872,5 +1872,23 @@
       "rust",
       "tui"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 10385,
+    "forks": 7588,
+    "watchers": 102,
+    "open_issues": 47,
+    "description": "Agentic Coding for Builders who Ship",
+    "topics": [
+      "claude",
+      "claude-code",
+      "claurst",
+      "cli",
+      "codex",
+      "gemini",
+      "rust",
+      "tui"
+    ]
   }
 ]

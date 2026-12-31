@@ -2267,5 +2267,34 @@
       "workflow",
       "workflow-engine"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 8965,
+    "forks": 922,
+    "watchers": 77,
+    "open_issues": 38,
+    "description": "Enterprise-grade, commercial-friendly agentic workflow platform for building next-generation SuperAgents.",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "agentic-workflow",
+      "ai",
+      "enterprise",
+      "enterprise-automation",
+      "iflytek-astron",
+      "llm",
+      "llm-ops",
+      "low-code",
+      "mcp",
+      "multi-agent",
+      "next-gen",
+      "orchestration",
+      "python",
+      "rpa",
+      "superagent",
+      "workflow",
+      "workflow-engine"
+    ]
   }
 ]

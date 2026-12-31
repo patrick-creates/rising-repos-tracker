@@ -1013,5 +1013,28 @@
       "vibe-coding",
       "vibecoding"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 8664,
+    "forks": 574,
+    "watchers": 23,
+    "open_issues": 344,
+    "description": "ThinkRail is the agentic IDE that gets better every time you use it",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "agentic-ai",
+      "agentic-workflow",
+      "ai-coding",
+      "ai-tools",
+      "pi-agent",
+      "pi-agent-extension",
+      "spec-driven",
+      "spec-driven-coding",
+      "spec-driven-development",
+      "vibe-coding",
+      "vibecoding"
+    ]
   }
 ]

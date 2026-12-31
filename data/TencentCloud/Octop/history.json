@@ -1021,5 +1021,27 @@
       "python",
       "self-hosted"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 14148,
+    "forks": 1985,
+    "watchers": 85,
+    "open_issues": 790,
+    "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+    "topics": [
+      "agent",
+      "agent-memory",
+      "agentic-ai",
+      "docker",
+      "harness",
+      "knowledge-base",
+      "local-first",
+      "long-term-memory",
+      "multi-agent",
+      "openclaw",
+      "python",
+      "self-hosted"
+    ]
   }
 ]

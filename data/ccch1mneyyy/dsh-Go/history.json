@@ -854,5 +854,26 @@
       "flutter",
       "llm"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "stars": 86853,
+    "forks": 3579,
+    "watchers": 166,
+    "open_issues": 2299,
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "topics": [
+      "ai-agent",
+      "android",
+      "android-app",
+      "coding-agent",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "dsh-tui",
+      "flutter",
+      "llm"
+    ]
   }
 ]
