@@ -898,5 +898,35 @@
       "sqlite",
       "typescript"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 61431,
+    "forks": 22193,
+    "watchers": 357,
+    "open_issues": 335,
+    "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "artex",
+      "autonomous-agents",
+      "bug-bounty",
+      "docker",
+      "golang",
+      "linux",
+      "llm",
+      "mcp",
+      "nextjs",
+      "offensive-security",
+      "penetration-testing",
+      "pentest",
+      "postgresql",
+      "rea",
+      "red-team",
+      "security",
+      "security-automation",
+      "typescript"
+    ]
   }
 ]

@@ -2338,5 +2338,35 @@
       "worktrees",
       "yc-backed"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 229192,
+    "forks": 15014,
+    "watchers": 264,
+    "open_issues": 15270,
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "topics": [
+      "ade",
+      "agent-ide",
+      "ai-agents",
+      "automation",
+      "bot",
+      "claude-code",
+      "codex",
+      "ghostty",
+      "grok-bot",
+      "hermes-agent",
+      "mobile-app",
+      "openclaw",
+      "opencode",
+      "orchestration",
+      "pi",
+      "runtime",
+      "swarm",
+      "terminal",
+      "worktrees",
+      "yc-backed"
+    ]
   }
 ]

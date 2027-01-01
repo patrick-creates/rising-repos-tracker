@@ -2436,5 +2436,32 @@
       "xiaohongshu",
       "youtube-transcript"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 132002,
+    "forks": 11854,
+    "watchers": 390,
+    "open_issues": 339,
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "topics": [
+      "agent-infrastructure",
+      "ai-agent",
+      "ai-search",
+      "automation",
+      "bilibili",
+      "claude-code",
+      "cli",
+      "cursor",
+      "free-api",
+      "llm-tools",
+      "mcp",
+      "python",
+      "reddit-scraper",
+      "twitter-scraper",
+      "web-scraper",
+      "xiaohongshu",
+      "youtube-transcript"
+    ]
   }
 ]

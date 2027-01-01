@@ -2686,5 +2686,33 @@
       "prompts-chat",
       "typescript"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 181914,
+    "forks": 22985,
+    "watchers": 1690,
+    "open_issues": 133,
+    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "topics": [
+      "ai",
+      "artificial-intelligence",
+      "awesome-list",
+      "chatgpt",
+      "chatgpt-prompts",
+      "claude",
+      "gemini",
+      "gpt",
+      "gpt-4",
+      "llm",
+      "machine-learning",
+      "nextjs",
+      "open-source",
+      "openai",
+      "prompt-engineering",
+      "prompts",
+      "prompts-chat",
+      "typescript"
+    ]
   }
 ]

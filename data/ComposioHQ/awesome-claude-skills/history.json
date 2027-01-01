@@ -2604,5 +2604,32 @@
       "skill",
       "workflow-automation"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 82608,
+    "forks": 10701,
+    "watchers": 485,
+    "open_issues": 2021,
+    "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "automation",
+      "claude",
+      "claude-code",
+      "codex",
+      "composio",
+      "cursor",
+      "developer-tools",
+      "gemini-cli",
+      "mcp",
+      "openai-codex",
+      "rube",
+      "saas",
+      "skill",
+      "workflow-automation"
+    ]
   }
 ]

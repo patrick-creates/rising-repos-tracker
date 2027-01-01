@@ -2224,5 +2224,22 @@
       "own-your-data",
       "personal"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 397241,
+    "forks": 83363,
+    "watchers": 1684,
+    "open_issues": 10164,
+    "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "topics": [
+      "ai",
+      "assistant",
+      "crustacean",
+      "molty",
+      "openclaw",
+      "own-your-data",
+      "personal"
+    ]
   }
 ]

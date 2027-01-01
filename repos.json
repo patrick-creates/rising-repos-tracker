@@ -530,8 +530,7 @@
     "notes": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
     "stars_at_add": 31675,
     "stars_per_day_at_add": 293.3,
-    "created_at": "2026-02-13",
-    "status": "stalled"
+    "created_at": "2026-02-13"
   },
   {
     "owner": "coreyhaines31",
@@ -1081,7 +1080,8 @@
     "notes": "Browser Harness | Self-healing harness that enables LLMs to complete any task.",
     "stars_at_add": 15478,
     "stars_per_day_at_add": 212,
-    "created_at": "2026-04-17"
+    "created_at": "2026-04-17",
+    "status": "stalled"
   },
   {
     "owner": "HKUDS",

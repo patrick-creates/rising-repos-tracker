@@ -2520,5 +2520,34 @@
       "rag",
       "tutorials"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 22219,
+    "forks": 2913,
+    "watchers": 230,
+    "open_issues": 5,
+    "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
+    "topics": [
+      "agent",
+      "agent-framework",
+      "agentic-ai",
+      "agents",
+      "ai-agents",
+      "deployment",
+      "genai",
+      "generative-ai",
+      "langgraph",
+      "llm",
+      "llms",
+      "mcp",
+      "mlops",
+      "multi-agent-systems",
+      "observability",
+      "production",
+      "python",
+      "rag",
+      "tutorials"
+    ]
   }
 ]

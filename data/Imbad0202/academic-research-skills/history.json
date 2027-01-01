@@ -1666,5 +1666,23 @@
       "peer-review",
       "prompt-engineering"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 62339,
+    "forks": 4732,
+    "watchers": 159,
+    "open_issues": 57,
+    "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+    "topics": [
+      "academic-pipeline",
+      "academic-writing",
+      "ai-research",
+      "claude",
+      "claude-code",
+      "literature-review",
+      "peer-review",
+      "prompt-engineering"
+    ]
   }
 ]

@@ -2254,5 +2254,33 @@
       "tui",
       "workspace-manager"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 57098,
+    "forks": 4586,
+    "watchers": 115,
+    "open_issues": 587,
+    "description": "the runtime your coding agents live on",
+    "topics": [
+      "agent",
+      "agent-orchestration",
+      "ai",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "devtools",
+      "multiplexer",
+      "rust",
+      "terminal",
+      "terminal-multiplexer",
+      "terminal-ui",
+      "tmux",
+      "tui",
+      "workspace-manager"
+    ]
   }
 ]

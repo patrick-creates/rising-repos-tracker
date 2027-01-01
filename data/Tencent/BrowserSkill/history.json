@@ -952,5 +952,18 @@
       "browser-use",
       "dsh-plugin"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 11324,
+    "forks": 857,
+    "watchers": 30,
+    "open_issues": 136,
+    "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
+    "topics": [
+      "agent",
+      "browser-use",
+      "dsh-plugin"
+    ]
   }
 ]

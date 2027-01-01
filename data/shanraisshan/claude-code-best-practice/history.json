@@ -2730,5 +2730,35 @@
       "pakistani-developer",
       "vibe-coding"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "stars": 77464,
+    "forks": 7433,
+    "watchers": 526,
+    "open_issues": 94,
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "topics": [
+      "agentic-ai",
+      "agentic-coding",
+      "agentic-engineering",
+      "agentic-workflow",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "best-practices",
+      "boris",
+      "claude",
+      "claude-ai",
+      "claude-code",
+      "claude-code-agents",
+      "claude-code-best-practices",
+      "claude-code-commands",
+      "claude-code-skills",
+      "context-engineering",
+      "pakistan",
+      "pakistani-developer",
+      "vibe-coding"
+    ]
   }
 ]
