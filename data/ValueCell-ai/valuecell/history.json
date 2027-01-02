@@ -2080,5 +2080,27 @@
       "react",
       "stock-market"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 11086,
+    "forks": 1800,
+    "watchers": 83,
+    "open_issues": 77,
+    "description": "ValueCell is a community-driven, multi-agent platform for financial applications.",
+    "topics": [
+      "agentic-ai",
+      "agents",
+      "ai",
+      "assitant",
+      "crypto",
+      "equity",
+      "finance",
+      "investment",
+      "mcp",
+      "python",
+      "react",
+      "stock-market"
+    ]
   }
 ]

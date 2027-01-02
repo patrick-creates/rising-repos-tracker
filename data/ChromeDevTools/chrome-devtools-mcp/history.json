@@ -2244,5 +2244,23 @@
       "mcp-server",
       "puppeteer"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 65155,
+    "forks": 4641,
+    "watchers": 253,
+    "open_issues": 0,
+    "description": "Chrome DevTools for coding agents",
+    "topics": [
+      "browser",
+      "chrome",
+      "chrome-devtools",
+      "debugging",
+      "devtools",
+      "mcp",
+      "mcp-server",
+      "puppeteer"
+    ]
   }
 ]

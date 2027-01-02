@@ -2330,5 +2330,25 @@
       "skill",
       "tokens"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 129990,
+    "forks": 7641,
+    "watchers": 271,
+    "open_issues": 249,
+    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+    "topics": [
+      "ai",
+      "anthropic",
+      "caveman",
+      "claude",
+      "claude-code",
+      "llm",
+      "meme",
+      "prompt-engineering",
+      "skill",
+      "tokens"
+    ]
   }
 ]

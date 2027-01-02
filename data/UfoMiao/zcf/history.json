@@ -2312,5 +2312,35 @@
       "workflow",
       "zcf"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 6066,
+    "forks": 421,
+    "watchers": 26,
+    "open_issues": 39,
+    "description": "Zero-Config Code Flow for Claude code & Codex",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-agent",
+      "bmad-method",
+      "ccr",
+      "claude",
+      "claude-4",
+      "claude-ai",
+      "claude-code",
+      "cli",
+      "gpt",
+      "gpt-5",
+      "llm",
+      "llm-code",
+      "nodejs",
+      "openai",
+      "prompt",
+      "typescript",
+      "workflow",
+      "zcf"
+    ]
   }
 ]

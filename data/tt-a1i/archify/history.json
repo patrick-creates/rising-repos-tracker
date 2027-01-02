@@ -1640,5 +1640,35 @@
       "system-design",
       "visualization"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 117049,
+    "forks": 8034,
+    "watchers": 254,
+    "open_issues": 365,
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-diagram",
+      "claude-code",
+      "claude-skills",
+      "code-analysis",
+      "codex",
+      "coding-agents",
+      "cursor",
+      "deepseek-harness",
+      "developer-tools",
+      "diagrams",
+      "diagrams-as-code",
+      "excalidraw",
+      "flowchart",
+      "mcp-server",
+      "mermaid",
+      "opencode",
+      "software-architecture",
+      "system-design"
+    ]
   }
 ]

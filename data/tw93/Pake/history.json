@@ -2674,5 +2674,33 @@
       "windows",
       "youtube"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 64942,
+    "forks": 13222,
+    "watchers": 274,
+    "open_issues": 2,
+    "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
+    "topics": [
+      "chatgpt",
+      "claude",
+      "cli",
+      "desktop",
+      "desktop-app",
+      "electron-alternative",
+      "gemini",
+      "linux",
+      "macos",
+      "nativefier",
+      "no-electron",
+      "rust",
+      "tauri",
+      "web-to-desktop",
+      "website-to-app",
+      "webview",
+      "windows",
+      "youtube"
+    ]
   }
 ]

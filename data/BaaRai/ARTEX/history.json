@@ -928,5 +928,35 @@
       "security-automation",
       "typescript"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 62276,
+    "forks": 22496,
+    "watchers": 361,
+    "open_issues": 332,
+    "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "artex",
+      "autonomous-agents",
+      "bug-bounty",
+      "docker",
+      "golang",
+      "linux",
+      "llm",
+      "mcp",
+      "nextjs",
+      "offensive-security",
+      "penetration-testing",
+      "pentest",
+      "postgresql",
+      "rea",
+      "red-team",
+      "security",
+      "security-automation",
+      "typescript"
+    ]
   }
 ]

@@ -2097,5 +2097,30 @@
       "mcp",
       "mindsdb"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 39928,
+    "forks": 6223,
+    "watchers": 433,
+    "open_issues": 11,
+    "description": "The unified workspace where open-source models get things done for you.",
+    "topics": [
+      "agents",
+      "ai",
+      "anton",
+      "artificial-inteligence",
+      "claude",
+      "claude-cowork",
+      "codex",
+      "cowork",
+      "deepseek",
+      "glm",
+      "hermes",
+      "hermes-agent",
+      "kimi",
+      "mcp",
+      "mindsdb"
+    ]
   }
 ]

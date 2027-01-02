@@ -2226,5 +2226,33 @@
       "tmux",
       "workspace-manager"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 29384,
+    "forks": 2800,
+    "watchers": 39,
+    "open_issues": 16959,
+    "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+    "topics": [
+      "amp",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "gemini",
+      "ghostty",
+      "macos",
+      "multiplexer",
+      "multitasking",
+      "opencode",
+      "organization",
+      "parallel-agents",
+      "programmability",
+      "terminal",
+      "terminal-multiplexer",
+      "tmux",
+      "workspace-manager"
+    ]
   }
 ]

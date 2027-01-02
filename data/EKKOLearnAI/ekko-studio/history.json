@@ -2325,5 +2325,34 @@
       "web-ui",
       "workflow-automation"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 12203,
+    "forks": 1518,
+    "watchers": 49,
+    "open_issues": 670,
+    "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
+    "topics": [
+      "agent",
+      "ai-agent",
+      "chat-ui",
+      "coding-agents",
+      "dashboard",
+      "ekko-studio",
+      "hermes",
+      "hermes-agent",
+      "hermes-studio",
+      "hermes-web-ui",
+      "llm",
+      "multi-agent",
+      "multi-model",
+      "multi-platform",
+      "self-hosted",
+      "typescript",
+      "vue3",
+      "web-ui",
+      "workflow-automation"
+    ]
   }
 ]

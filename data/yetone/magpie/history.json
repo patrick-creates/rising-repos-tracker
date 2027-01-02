@@ -1185,5 +1185,30 @@
       "macos",
       "windows"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 54321,
+    "forks": 5214,
+    "watchers": 72,
+    "open_issues": 8087,
+    "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+    "topics": [
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "gemini-cli",
+      "github-copilot",
+      "glm",
+      "kimi",
+      "linux",
+      "llm",
+      "llm-gateway",
+      "macos",
+      "windows"
+    ]
   }
 ]

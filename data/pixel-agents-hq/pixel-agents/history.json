@@ -494,5 +494,21 @@
       "pixel-art",
       "vscode-extension"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 10862,
+    "forks": 1837,
+    "watchers": 39,
+    "open_issues": 123,
+    "description": "A playful way to manage your AI workforce",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "developer-tools",
+      "pixel-art",
+      "vscode-extension"
+    ]
   }
 ]

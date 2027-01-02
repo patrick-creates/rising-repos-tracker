@@ -1761,5 +1761,30 @@
       "watermarking",
       "watermarks"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 31643,
+    "forks": 3488,
+    "watchers": 137,
+    "open_issues": 27,
+    "description": "A privacy-first app that strips AI watermarks from content you own.",
+    "topics": [
+      "agent-skill",
+      "ai",
+      "anthropic",
+      "c2pa",
+      "chatgpt",
+      "claude",
+      "gemini",
+      "openai",
+      "provenance",
+      "synthid",
+      "watermark",
+      "watermark-detection",
+      "watermark-tools",
+      "watermarking",
+      "watermarks"
+    ]
   }
 ]

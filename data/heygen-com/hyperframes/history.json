@@ -2567,5 +2567,35 @@
       "video-editor",
       "video-generation"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 118560,
+    "forks": 11701,
+    "watchers": 273,
+    "open_issues": 211,
+    "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+    "topics": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "ai-video",
+      "ai-video-editor",
+      "animation",
+      "claude-code",
+      "ffmpeg",
+      "gsap",
+      "html",
+      "html-to-video",
+      "mcp",
+      "motion-graphics",
+      "puppeteer",
+      "remotion-alternative",
+      "rendering",
+      "typescript",
+      "video-editing",
+      "video-editor",
+      "video-generation"
+    ]
   }
 ]

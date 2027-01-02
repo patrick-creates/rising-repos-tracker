@@ -1818,5 +1818,17 @@
       "agent",
       "phone-use-agent"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 26887,
+    "forks": 4082,
+    "watchers": 112,
+    "open_issues": 287,
+    "description": "An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone",
+    "topics": [
+      "agent",
+      "phone-use-agent"
+    ]
   }
 ]

@@ -2377,5 +2377,30 @@
       "rust",
       "tauri"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "stars": 22496,
+    "forks": 1707,
+    "watchers": 101,
+    "open_issues": 337,
+    "description": "A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.",
+    "topics": [
+      "anthropic",
+      "anthropic-claude",
+      "claude",
+      "claude-4",
+      "claude-4-opus",
+      "claude-4-sonnet",
+      "claude-ai",
+      "claude-code",
+      "claude-code-sdk",
+      "cursor",
+      "ide",
+      "llm",
+      "llm-code",
+      "rust",
+      "tauri"
+    ]
   }
 ]
